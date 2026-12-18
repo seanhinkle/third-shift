@@ -2,7 +2,7 @@
 
 ## M0: foundation
 
-- [x] Private GitHub repository
+- [x] GitHub repository
 - [x] Concept, scope, and prototype assumptions recorded
 - [x] Shared instructions for Codex, Claude, Gemini, and other tools
 - [x] Team room, task queue, and handoff format
@@ -10,20 +10,20 @@
 
 ## M1: playable assembly station
 
-Owner: [Claude task #2](https://github.com/seanhinkle/third-shift/issues/2).
+Owner: [Task #2](https://github.com/seanhinkle/third-shift/issues/2), taken over by ChatGPT/Codex at Sean's request. **Implementation and headless checks complete; human playtest pending.**
 
-- Select and document an exact Godot version.
-- Build the repeatable bolting interaction and timed shift.
-- Show volume, accuracy, focus, health, remaining time, and results.
-- Implement a meaningful optional smoke break.
-- Keep production primary in scoring.
-- Provide run instructions and evidence of checks.
+- [x] Select and document an exact Godot version.
+- [x] Build the repeatable bolting interaction and timed shift.
+- [x] Show volume, accuracy, focus, health, remaining time, and results.
+- [x] Implement a meaningful optional smoke break.
+- [x] Keep production primary in scoring.
+- [x] Provide run instructions and evidence of checks.
 
-Parallel support: [Gemini task #3](https://github.com/seanhinkle/third-shift/issues/3) prepares scoring examples and a human playtest checklist in separate documentation files.
+Parallel support: [Task #3](https://github.com/seanhinkle/third-shift/issues/3) was taken over by Codex QA; scoring examples, a human playtest checklist and deterministic model tests are delivered.
 
 Art support: [art-direction task #4](https://github.com/seanhinkle/third-shift/issues/4) provides photo research, the approved visual baseline, and concept images. The first prototype can use the palette and composition while keeping simple placeholders.
 
-Exit condition: Sean can play a shift and evaluate whether repeating it is enjoyable.
+Exit condition: Sean can play a shift and evaluate whether repeating it is enjoyable. **Open:** three human-played shifts; judge rhythm, torque readability and whether the quality reward and break feel meaningful.
 
 ## M2: one complete daily loop
 
