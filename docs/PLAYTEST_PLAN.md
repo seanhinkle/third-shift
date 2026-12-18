@@ -51,6 +51,6 @@ Record specific moments and the associated output/quality, rather than only a ge
 
 ## Validation record
 
-QA's isolated copy of the M1 model and balance file ran the command above with Godot 4.8.stable.official.6b1d9928d: **155 checks, 0 failures; exit 0**. This was an automated model-only check, not a rendered scene test. The coordinator should rerun it against the integrated project and record the actual integrated results in the implementation handoff.
+QA's isolated copy of the M1 model and balance file ran the command above with Godot 4.8.stable.official.6b1d9928d: **155 checks, 0 failures; exit 0**. This was an automated model-only check, not a rendered scene test. The coordinator reran it against the integrated project: **155 checks, 0 failures**. A separate scene event-routing test (`godot --headless --path . --script res://tests/test_station_input.gd`) passed **16 checks, 0 failures**, including keyboard/mouse event injection, break, pause and restart. Godot editor import and 10-frame headless scene startup also succeeded. These are not visual or human-playtest results.
 
 The human cases above remain **Not run** until an actual player performs and records them.
