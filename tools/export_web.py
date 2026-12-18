@@ -23,6 +23,8 @@ def main():
         if not (output / name).is_file() or (output / name).stat().st_size == 0:
             raise RuntimeError(f"Export is missing {name}.")
     shutil.copy2(root / "tools" / "serve_web.py", output / "serve_web.py")
+    for name in ("GODOT-LICENSE.txt", "GODOT-COPYRIGHT.txt"):
+        shutil.copy2(root / "licenses" / name, output / name)
     (output / "PLAY.command").write_text('#!/bin/sh\ncd -- "$(dirname -- "$0")" || exit 1\npython3 serve_web.py\n', encoding="utf-8")
     (output / "PLAY.command").chmod(0o755)
     (output / "README.txt").write_text(
@@ -41,7 +43,9 @@ def main():
         "Quota AND accuracy are required for the quality bonus.\n"
         "Numbers and graphics are provisional; this is not the complete daily loop.\n",
         encoding="utf-8")
-    print(f"Web playtest ready: {output}")
+    bundle = root / "build" / "third-shift-web-playtest"
+    shutil.make_archive(str(bundle), "zip", root_dir=output.parent, base_dir=output.name)
+    print(f"Web playtest ready: {bundle}.zip")
 
 
 if __name__ == "__main__":

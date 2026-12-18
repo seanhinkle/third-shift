@@ -41,13 +41,6 @@ jobs:
           "$godot_bin" --headless --path . --script res://tests/test_station_input.gd
       - name: Export browser playtest
         run: python3 tools/export_web.py --godot Godot_v4.8-stable_linux.x86_64
-      - name: Include engine license notices
-        shell: bash
-        run: |
-          set -euo pipefail
-          base=https://raw.githubusercontent.com/godotengine/godot/4.8-stable
-          curl --fail --location --retry 3 "$base/LICENSE.txt" -o build/web/GODOT-LICENSE.txt
-          curl --fail --location --retry 3 "$base/COPYRIGHT.txt" -o build/web/GODOT-COPYRIGHT.txt
       - name: Install browser test tools
         run: |
           python3 -m pip install playwright pillow
@@ -64,6 +57,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: third-shift-web-playtest
-          path: build/web/
+          path: build/third-shift-web-playtest.zip
           if-no-files-found: error
           retention-days: 30

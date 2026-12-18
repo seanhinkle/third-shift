@@ -6,12 +6,13 @@ Run with Playwright + Chromium and Pillow installed, after exporting the project
 """
 
 from pathlib import Path
+import os
 import subprocess
 import sys
 import time
 import urllib.request
 
-from PIL import Image
+from PIL import Image, ImageChops
 from playwright.sync_api import sync_playwright
 
 
@@ -22,6 +23,7 @@ errors = []
 
 
 def capture(page, name):
+    page.wait_for_timeout(100)  # Allow the game's next rendered frame after input.
     path = OUTPUT / f"{name}.png"
     page.screenshot(path=str(path))
     with Image.open(path) as image:
@@ -29,7 +31,22 @@ def capture(page, name):
         colors = image.convert("RGB").getcolors(image.width * image.height)
         if colors is None or len(colors) < 20:
             raise AssertionError(f"Canvas looks blank: {name}")
+        result = image.convert("RGB")
     print(f"Captured {path.name}", flush=True)
+    return result
+
+
+def changed(before, after, box, label, minimum=20):
+    difference = ImageChops.difference(before.crop(box), after.crop(box))
+    pixels = sum(1 for pixel in difference.getdata() if max(pixel) > 10)
+    if pixels < minimum:
+        raise AssertionError(f"Expected visible state change: {label} ({pixels} pixels)")
+    print(f"Verified {label}", flush=True)
+
+
+def pixel_is(image, point, expected, label):
+    if max(abs(a - b) for a, b in zip(image.getpixel(point), expected)) > 3:
+        raise AssertionError(f"Expected {label} at {point}; got {image.getpixel(point)}")
 
 
 server = subprocess.Popen([sys.executable, str(ROOT / "tools" / "serve_web.py"),
@@ -48,65 +65,89 @@ try:
     else:
         raise RuntimeError("The local Web server did not start.")
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader"])
+        launch = {"args": ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"]}
+        if os.environ.get("CHROMIUM_EXECUTABLE"):
+            launch["executable_path"] = os.environ["CHROMIUM_EXECUTABLE"]
+        browser = playwright.chromium.launch(**launch)
         page = browser.new_page(viewport={"width": 960, "height": 540}, device_scale_factor=1)
         page.on("pageerror", lambda error: errors.append(str(error)))
         page.on("console", lambda message: errors.append(message.text)
                 if message.type == "error" or "Third Shift: balance.json" in message.text else None)
         page.goto("http://127.0.0.1:8765/", wait_until="networkidle")
-        page.wait_for_function("document.querySelector('#status')?.style.display === 'none'", timeout=90000)
+        # Godot 4.8 removes its loading overlay after engine startup.
+        page.locator("#status").wait_for(state="detached", timeout=90000)
         page.wait_for_timeout(500)
-        capture(page, "01-clock-in")
+        ready = capture(page, "01-clock-in")
         page.keyboard.press("Enter")
+        page.wait_for_timeout(100)
+        work = capture(page, "02-working")
+        changed(ready, work, (235, 125, 725, 435), "clock-in closes the instruction panel", 1000)
         for bolt in range(4):
             page.keyboard.down("Space")
             page.wait_for_timeout(620)
             page.keyboard.up("Space")
             page.wait_for_timeout(100)
-        capture(page, "02-keyboard-part")
+        keyboard = capture(page, "03-keyboard-part")
+        changed(work, keyboard, (685, 112, 785, 155), "keyboard bolts ship a part")
         page.mouse.move(224, 242)
         page.mouse.down()
         page.wait_for_timeout(620)
         page.mouse.up()
-        capture(page, "03-mouse-bolt")
+        mouse = capture(page, "04-mouse-bolt")
+        changed(keyboard, mouse, (190, 208, 260, 277), "mouse release fastens the first bolt")
         page.keyboard.press("b")
         page.wait_for_timeout(600)
-        capture(page, "04-smoke-break")
+        smoke = capture(page, "05-smoke-break")
+        pixel_is(smoke, (180, 170), (166, 154, 103), "smoke-break side door")
         page.keyboard.press("b")
         page.wait_for_timeout(3700)
-        capture(page, "05-smoke-remark")
+        remark = capture(page, "06-smoke-remark")
+        changed(smoke, remark, (140, 320, 620, 348), "second smoke remark")
         page.wait_for_timeout(4000)
         page.keyboard.press("p")
-        capture(page, "06-paused")
+        paused = capture(page, "07-paused")
+        pixel_is(paused, (270, 190), (197, 160, 68), "pause panel")
+        page.wait_for_timeout(600)
+        still_paused = capture(page, "08-pause-clock")
+        if paused.crop((835, 17, 938, 59)).tobytes() != still_paused.crop((835, 17, 938, 59)).tobytes():
+            raise AssertionError("The displayed clock changed while paused")
         page.keyboard.press("Enter")
         page.set_viewport_size({"width": 640, "height": 360})
         page.wait_for_timeout(250)
+        small_before = capture(page, "09-small-before")
         page.mouse.move(454 * 2 / 3, 242 * 2 / 3)
         page.mouse.down()
         page.wait_for_timeout(620)
         page.mouse.up()
-        capture(page, "07-minimum-size")
+        small_after = capture(page, "10-minimum-size")
+        changed(small_before, small_after, (280, 138, 325, 184), "scaled mouse coordinates fasten bolt two")
         page.set_viewport_size({"width": 1100, "height": 720})
         page.wait_for_timeout(250)
+        letterbox_before = capture(page, "11-letterbox-before")
         scale = 1100 / 960
         offset_y = (720 - 540 * scale) / 2
         page.mouse.move(224 * scale, 336 * scale + offset_y)
         page.mouse.down()
         page.wait_for_timeout(620)
         page.mouse.up()
-        capture(page, "08-letterbox")
+        letterbox_after = capture(page, "12-letterbox")
+        changed(letterbox_before, letterbox_after, (220, 395, 298, 476), "letterboxed mouse coordinates fasten bolt three")
         page.set_viewport_size({"width": 960, "height": 540})
         # Let the real clock reach the bell; do not install a runtime time-skip.
         for _ in range(3):
             page.wait_for_timeout(40000)
-        capture(page, "09-results")
+        results = capture(page, "13-results")
+        pixel_is(results, (240, 103), (197, 160, 68), "results panel")
         page.keyboard.press("Enter")
         page.wait_for_timeout(200)
-        capture(page, "10-restarted")
+        restarted = capture(page, "14-restarted")
+        changed(results, restarted, (235, 125, 725, 435), "restart closes the results panel", 1000)
+        if restarted.crop((685, 112, 785, 155)).tobytes() != work.crop((685, 112, 785, 155)).tobytes():
+            raise AssertionError("Restart did not restore the zero-output display")
         browser.close()
     if errors:
         raise AssertionError("Web runtime errors:\n" + "\n".join(errors))
-    print("Web startup and input walkthrough completed without runtime errors. Screenshots need visual review.")
+    print("Web startup, visible input transitions, pause clock and restart verified without runtime errors. Screenshots still need visual review.")
 finally:
     server.terminate()
     try:
