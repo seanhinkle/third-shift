@@ -262,7 +262,7 @@ static func _valid_config(candidate: Dictionary) -> bool:
 		if not (screen.get("choices") is Array):
 			return false
 		var options: Array = screen["choices"]
-		if key != "SHIFT" and options.is_empty():
+		if key != "SHIFT" and (options.is_empty() or options.size() > 3):
 			return false
 		if key == "SHIFT" and not options.is_empty():
 			return false
