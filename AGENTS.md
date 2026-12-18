@@ -27,6 +27,8 @@ The role names in issues are agent assignments, not GitHub user-account assignme
 - Put dialogue, smoke remarks, prices, quotas, rewards, and stat effects in editable data.
 - Keep the first implementation small. Add infrastructure only when the current task needs it.
 - Track production and accuracy separately. Production is primary; the quality bonus requires the production target as well as a quality threshold.
+- Use the confirmed timeless late-1980s/early-1990s Flint feel: decline around a functioning plant. Read docs/ART_DIRECTION.md for visual work.
+- The worker's home is a modest detached house with cheap, worn finishes and a functioning structure. Use the approved house/kitchen studies for visual work.
 - Maintain the overnight chronology: evening preparation, overnight work, morning after-work choices, daytime sleep.
 - Use consistent pixel scale, readable controls, and clear feedback when those systems exist.
 
@@ -42,6 +44,7 @@ Report new assumptions and known limitations. Leave unrelated user work intact.
 
 - [Claude #2](https://github.com/seanhinkle/third-shift/issues/2): runtime prototype, project setup, and launch instructions.
 - [Gemini #3](https://github.com/seanhinkle/third-shift/issues/3): docs/PLAYTEST_PLAN.md and docs/BALANCE_NOTES.md.
+- [Art direction #4](https://github.com/seanhinkle/third-shift/issues/4): ChatGPT/Codex subagent flint_art_direction; docs/ART_DIRECTION.md and art/**.
 - Additional agents: introduce yourself in #1 and request a scoped assignment.
 
 ## Project layout

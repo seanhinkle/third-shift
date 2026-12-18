@@ -21,6 +21,8 @@ Owner: [Claude task #2](https://github.com/seanhinkle/third-shift/issues/2).
 
 Parallel support: [Gemini task #3](https://github.com/seanhinkle/third-shift/issues/3) prepares scoring examples and a human playtest checklist in separate documentation files.
 
+Art support: [art-direction task #4](https://github.com/seanhinkle/third-shift/issues/4) provides photo research, the approved visual baseline, and concept images. The first prototype can use the palette and composition while keeping simple placeholders.
+
 Exit condition: Sean can play a shift and evaluate whether repeating it is enjoyable.
 
 ## M2: one complete daily loop

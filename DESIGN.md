@@ -2,11 +2,13 @@
 
 ## Sean's concept
 
-This section records the game Sean described. Detailed numbers, historical period, employer, diner story, and specific endings remain open.
+This section records the game Sean described. Detailed numbers, employer, diner story, and specific endings remain open.
 
 ### Setting and tone
 
 - Flint, Michigan; a car plant; the player works an assembly line on third shift.
+- Timeless with a late-1980s/early-1990s feel. Flint is already in decline, but the plant still functions.
+- The worker lives in a modest detached house: cheap and worn, with dated finishes, but structurally intact and serviceable. Ownership or rental status remains open.
 - Pixel art, with Papers, Please as a visual reference for restrained presentation and readable work interactions.
 - Grounded working-life routine, strange remarks, dark humor, accidents, and possible horror. Supernatural elements are unspecified.
 
@@ -14,7 +16,7 @@ This section records the game Sean described. Detailed numbers, historical perio
 
 | Time | Activity |
 | --- | --- |
-| Evening | Wake up and choose preparations that affect stats |
+| Evening | Wake up in the house and choose preparations that affect stats |
 | Before the overnight shift | Optional stop at a 24/7 diner for breakfast and coffee |
 | Overnight | Work the main assembly minigame and optionally take smoke breaks |
 | Morning after work | Choose the liquor store, bar, or home |
@@ -60,6 +62,10 @@ These are implementation starting points, not additional story canon. Keep them 
 
 ## Open decisions
 
-Historical period; shift length; quotas and scoring numbers; long-term stat recovery; treatment of defective parts; upgrade types; promotion structure; accident probabilities; diner and bar stories; exact endings; final base resolution and palette.
+Shift length; quotas and scoring numbers; long-term stat recovery; treatment of defective parts; upgrade types; promotion structure; accident probabilities; diner and bar stories; exact endings; final base resolution and palette.
 
 Use the current prototype to answer mechanical questions. Sean directs story and tone.
+
+## Visual baseline
+
+Sean approved the Flint-inspired factory studies and the modest-house exterior and kitchen studies. See [ART_DIRECTION.md](docs/ART_DIRECTION.md) for the photo references, atmosphere, palette, composition rules and example images. Final production assets and base resolution remain to be developed.

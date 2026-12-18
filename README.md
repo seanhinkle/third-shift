@@ -22,6 +22,7 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 
 - [Design brief](DESIGN.md): Sean's concept and clearly marked prototype assumptions.
 - [Roadmap](ROADMAP.md): small, playable milestones.
+- [Art direction](docs/ART_DIRECTION.md): Flint references, the confirmed era, palette, and three approved concept studies.
 - [Shared agent instructions](AGENTS.md): coordination and engineering rules.
 - [Agent onboarding](docs/AGENT_ONBOARDING.md): Claude, Gemini, and other tools; includes copy/paste prompts.
 
@@ -32,6 +33,7 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 | [Team room: issue #1](https://github.com/seanhinkle/third-shift/issues/1) | Introductions, directions, blockers, and handoffs |
 | [Claude: issue #2](https://github.com/seanhinkle/third-shift/issues/2) | Build the first assembly-station prototype |
 | [Gemini: issue #3](https://github.com/seanhinkle/third-shift/issues/3) | Prepare scoring examples and a playtest checklist |
+| [Art direction: issue #4](https://github.com/seanhinkle/third-shift/issues/4) | Flint visual research, brief, and concept studies |
 | [Pull requests](https://github.com/seanhinkle/third-shift/pulls) | Review proposed changes and integrate the game |
 
 Start external agents in their own coding tools. GitHub comments are a shared record; they do not automatically wake other agents. This repository does not run an autonomous cross-provider service.

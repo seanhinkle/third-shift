@@ -1,0 +1,141 @@
+# Third Shift: Flint art direction
+
+## Approved direction
+
+Sean confirmed: **timeless, with a late-1980s/early-1990s feel; Flint is already in decline, but the plant still functions.** He approved the first three studies as the visual baseline, then approved the modest-house exterior and kitchen studies.
+
+The emotional target is a familiar place continuing to work while the surrounding city gradually thins out. The plant is staffed, loud, repetitive, and necessary. Outside it, wear accumulates. Coffee, coworkers, the diner, and smoke breaks provide familiarity and dry humor.
+
+Art-direction role: ChatGPT/Codex subagent flint_art_direction, coordinated through [task #4](https://github.com/seanhinkle/third-shift/issues/4). This role owns visual research, this brief, and art/**. Runtime code remains with Claude; the playtest documents remain with Gemini.
+
+## What the real references establish
+
+| Place / source | Observed or documented reference | Use in the game |
+| --- | --- | --- |
+| Flint Assembly, 3100 Van Slyke | GM's exterior photo shows buff brick, a rounded entrance with tall vertical window divisions, low industrial wings, flagpoles, fencing and a roadside institutional sign | Broad horizontal scale, brick and window rhythms, small people against a very large workplace |
+| Flint Engine Operations, 2100 Bristol | GM identifies gas/diesel engine assembly and machining; a current floor photo shows workers at fixtures, metal components, conveyors and yellow safety hardware | The relationship between hands, engine part, fixture, parts bins and tooling |
+| Flint Metal Center, G-2238 Bristol | GM identifies a stamping facility | Nearby industrial mass and the broader manufacturing district |
+| GM directions sheet | Street-front and overhead photographs show the large building and parking footprint, entrances and security/check-in infrastructure | Arrival route and the long walk from lot to door |
+
+The current Engine Operations building opened in **2002**, according to GM. It is not a literal late-1980s/early-1990s location. Our factory is a fictional local composite. Modern pictures inform material and spatial relationships; they do not prove an exact historical layout.
+
+## Atmosphere
+
+- **Decline through accumulated wear:** patched asphalt, faded parking stripes, repaired brickwork, mismatched paint, sun-faded signs, empty shopfronts and fenced gaps along the wider route.
+- **An operating plant:** occupied parking spaces, warm entrance windows, workers with lunchboxes, maintained equipment, ongoing production, fresh repairs over older surfaces.
+- **Human warmth:** thermoses, coffee cups, coat hooks, paperback books, cassette radios, softball photographs and handwritten notices.
+- **Scale and repetition:** long walls, repeated fixtures, overhead trusses, a line that keeps arriving. Make the worker's small area of control feel clear and finite.
+- **Quiet unease:** ordinary places seen at the wrong hour, the flat morning light after a shift, the same route taken again.
+
+The night sky, wet pavement, predawn haze and seasonal atmosphere in the studies are artistic choices. The principal exterior reference is a sunny modern photograph.
+
+## Era and props
+
+| Area | Preferred language |
+| --- | --- |
+| Vehicles | Boxy sedans, station wagons, square-bodied pickups, older work vans; modest trim |
+| Work station | Pushbuttons, selector switches, dial gauges, simple seven-segment counters or a small CRT, grease-pencil marks, pneumatic tools |
+| Administration | Paper timecards, bulletin boards, worn desks, practical signs |
+| Worker | Plain work jacket, navy shirt, jeans/work trousers, boots, lunchbox or thermos |
+| Diner | Maroon vinyl, laminate counter, coffee machine, handwritten specials, warm bulbs, familiar clutter |
+| Home | Modest detached house; dated veneer, laminate and vinyl; inexpensive furniture, clock radio and daytime-sleeping curtains |
+
+Choose individual props for the period as production art is drawn. Contemporary touchscreens, sleek new cars and modern LED strips would change the intended feel.
+
+## Worker's house and neighborhood
+
+Sean confirmed that the worker lives in a **house**. It should be modest, intact and serviceable, with cheap, dated, worn finishes. He approved the exterior and kitchen studies below.
+
+The art director checked nearby residential references. The Westgate guide places the neighborhood beside Flint Assembly and describes primarily mid-century single-family housing. Inspected photographs show compact low houses, horizontal siding, small stoops and metal awnings, modest lawns, sidewalks, narrow side drives, mature trees and garages toward the rear. These are form and setting references; the game's household and its wear are fictional.
+
+### Exterior direction
+
+A small postwar detached ranch or bungalow is the working model. Use faded cream or pale green siding, dark trim, an intact shingled gable roof, a cheap storm door, short concrete steps and a tired metal awning. Add a patched side drive, an older boxy car, a small rear garage and some ordinary yard upkeep.
+
+Keep the roof, windows, doors, utilities and basic structure functioning. Make wear visible in finish, age, small repairs and deferred improvements. The worker's home is occupied and personal. The exact address and whether it is rented or owned remain open.
+
+### Interior direction
+
+- Kitchen: wood-veneer cabinets, dated laminate counter, worn patterned vinyl floor, cream top-freezer refrigerator, old coil range and a chrome-legged table with mismatched chairs.
+- Bedroom: worn carpet, inexpensive wood furniture, clock radio, work clothes, ordinary bed and curtains arranged for daytime sleeping.
+- Everyday interaction props: coffee maker, mug, food, thermos, paper bills and small ashtray. Keep the important objects readable.
+- Light: warm practical indoor bulbs against cool evening windows, then daylight leaking around sleeping curtains after work.
+
+The kitchen and bedroom finishes are period art proposals. Modern real-estate interiors are not evidence of how the home looked in 1990. The factory silhouette in the house study is a compositional shorthand for the nearby working district, not an exact documented view from a real house.
+
+## Palette
+
+A starting palette, not a hard engine-wide colour limit:
+
+| Colour | Hex | Role |
+| --- | --- | --- |
+| Coal | #1B2028 | Deep shadows and outlines |
+| Steel | #35454D | Industrial surfaces and night masses |
+| Shop green | #526861 | Bins, doors and older equipment |
+| Buff brick | #9A8064 | Exterior masonry |
+| Fluorescent cream | #D2D1AE | Main interior light |
+| Safety yellow | #C5A044 | Rails, fixtures and selected attention cues |
+| Ember | #B65C3B | Small warm accents |
+| Morning mist | #A6B1B4 | Predawn and morning air |
+
+Evening can carry muted mauve; overnight is deep blue and practical amber; the factory remains fluorescent and brighter than the outdoors; morning becomes flat blue-grey. The diner is the warmest social space.
+
+## Pixel-art and composition rules
+
+- Use fixed, readable scenes with strong silhouettes and intentional pixel clusters.
+- Keep the work surface the clearest area. Give the engine part and bolt targets strong separation from the repetitive background.
+- Make the background support the action through large shapes and a small range of values.
+- Prefer two or three deliberate tones per material, with texture concentrated where it communicates wear.
+- Animate selectively: a tool, a conveyor movement, a lit doorway, breath, cigarette smoke, a car headlight.
+- A 480 x 270 layout is a useful first study size. The final game resolution remains open and should be selected with UI/text readability tests.
+- The generated PNGs are composition and palette studies. Redraw or adapt selected elements to a consistent production grid before runtime use; the PNGs are not final sprite sheets or mechanically accurate assembly diagrams.
+
+## Example studies
+
+### 1. Clocking in
+
+![Clocking in at a Flint-inspired working factory](../art/concepts/01-clock-in.png)
+
+The rounded brick entrance and long low factory wings ground the scene. The lot and small workers make the workplace feel enormous; warm doors provide a destination.
+
+### 2. Assembly station
+
+![Assembly station with four clear bolt targets and pneumatic tool](../art/concepts/02-assembly-station.png)
+
+The engine cover, four bolt positions, gloves, yellow fixture and air tool establish a readable interaction area. Repeating equipment carries the pressure behind it. The finished UI will be built separately.
+
+### 3. Smoke break
+
+![Factory workers on a quiet smoke break before dawn](../art/concepts/03-smoke-break.png)
+
+An amber side-door light and cigarette ember bring warmth to the cold lot. Coworkers and the running factory preserve ordinary social life. Dialogue can sit over this scene later.
+
+### 4. Worker's house
+
+![Modest occupied Flint-inspired house at evening](../art/concepts/04-workers-house.png)
+
+A compact intact home with a tired awning, small stoop, narrow drive, rear garage and ordinary yard. Its cheapness comes through age and finish.
+
+### 5. Evening in the kitchen
+
+![Worn but serviceable kitchen in the worker's house](../art/concepts/05-house-kitchen.png)
+
+Coffee, food and an ashtray can support the pre-work choices. The room has working appliances, dated surfaces and familiar everyday clutter.
+
+## Source and provenance notes
+
+Only the original generated studies are stored in art/concepts/. The research photographs are linked as references.
+
+1. [GM 2023 exterior photograph](https://news.gm.com/dld/content/dam/Media/images/US/Release_Images/2023/JUN/0605-FlintInvestment/gm-flint-assembly-exterior-136.jpg), associated with [GM's Flint investment release](https://news.gm.com/home.detail.html/Pages/news/us/en/2023/jun/0605-flint.html). Actual image inspected; principal brick/entrance reference. Modern daylight photo.
+2. [GM operations list](https://www.gm.com/company/us-operations). Facility locations, functions, and opening years.
+3. [GM Flint Assembly directions PDF](https://media.gm.com/dld/content/media/us/en/gm/company_info/facilities/assembly/flint/jcr%3Acontent/rightpar/sectioncontainer_525/par/download_d2e/file.res/2021%20Directions%20North%20Lot%20Flint%20Assembly.pdf). Street-front and overhead photographs used for massing and circulation.
+4. [GM Flint Engine Operations floor photo, 2023 collection](https://news.gm.com/dld/content/dam/Media/images/US/Facilities/Plants/Powertrain/Flint/2023/0120-investment/GMFlintInvest03.jpg). Actual image inspected; workers, metal parts, fixtures and conveyors. Contemporary controls are not period models.
+5. [GM trim-shop hall photo](https://news.gm.com/dld/content/dam/Media/images/US/Facilities/Plants/Assembly/Flint/flint-asm-trim-shop-3.jpg). Actual image inspected; construction-stage hall with boom lifts. Used only for roof trusses, ducts and spatial scale.
+6. [GM employee-entrance rendering](https://news.gm.com/dld/content/dam/Media/images/US/Facilities/Plants/Assembly/Flint/GM-Flint-Assembly-Employe-Entrance.jpg). Architectural CGI, not a documentary photograph. It is not historical evidence.
+7. [Joseph Dennis / Flint Foto Factory, Heavy Duty, 18 February 2013](https://www.flickr.com/photos/41701540@N02/8541487595/). The photographer's caption places the view on Van Slyke north of Hemphill; the image download was not used.
+
+8. [Westgate neighborhood guide and original photographs](https://www.homes.com/local-guide/flint-genesee-county-mi/westgate-neighborhood/). Used for housing forms, side drives, stoops, tree cover and neighborhood relationship to the plant. Current reference, not a reconstruction of 1990.
+9. [Westgate house reference photo](https://images.homes.com/listings/117/1723112774-793377512/1436-berrywood-ln-flint-mi-primaryphoto.jpg?t=p) and [neighborhood aerial](https://imagescdn.homes.com/i2/FAYLmkQOPZC4-ws8c9GHimtlw_DbVctrjFEM1a1YQo0/114/westgate-flint-mi.jpg?p=1). Actual images inspected. The game's house is a composite; no real household or property condition is assigned to the character.
+10. [City of Flint 1977 comprehensive master plan](https://www.cityofflint.com/wp-content/uploads/2023/12/1977-Comprehensive-Master-Plan.pdf). Historical neighborhood and industrial-development context.
+
+The research and first five studies were prepared on 2026-12-18. Generation used the built-in image tool. Exact prompts and the era clarification are recorded in [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md).
