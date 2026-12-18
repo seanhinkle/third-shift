@@ -1,0 +1,174 @@
+{
+  "note": "M2 prototype proposals only. Prices, stat effects, times, and dialogue are fictional playtest values, not historical wage or price claims. Edit these values to tune the daily routine. The station still uses data/balance.json.",
+  "start": {
+    "day": 1,
+    "money": 12,
+    "focus": 55,
+    "health": 100
+  },
+  "new_day_feedback": "The clock radio goes off. Another evening, another shift.",
+  "shift_settled_feedback": "Clocked out. The pay is in your pocket.",
+  "screens": {
+    "HOME": {
+      "title": "Kitchen",
+      "time": "Evening · 9:40 PM",
+      "description": "The house is quiet except for the refrigerator. Work clothes on the chair, keys by the phone. There's a little time before you have to leave.",
+      "choices": [
+        {
+          "id": "coffee_toast",
+          "label": "Coffee and toast",
+          "description": "Something warm in your stomach before work.",
+          "cost": 2,
+          "focus_delta": 12,
+          "health_delta": 3,
+          "response": "The toast is a little burnt. You eat it anyway.",
+          "next": "COMMUTE"
+        },
+        {
+          "id": "coffee_cigarette",
+          "label": "Coffee and a cigarette",
+          "description": "A quicker lift, at the cost of your health.",
+          "cost": 1,
+          "focus_delta": 22,
+          "health_delta": -3,
+          "response": "You stub out the cigarette, grab your jacket, and lock the door.",
+          "next": "COMMUTE"
+        },
+        {
+          "id": "skip_prep",
+          "label": "Get going",
+          "description": "Save the money and leave without breakfast.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "You switch off the kitchen light on your way out.",
+          "next": "COMMUTE"
+        }
+      ]
+    },
+    "COMMUTE": {
+      "title": "On the road",
+      "time": "Before work · 10:20 PM",
+      "description": "The plant lights are visible across the rail crossing. The diner is still open; you could stop, or just get to work.",
+      "choices": [
+        {
+          "id": "diner",
+          "label": "Stop at the diner",
+          "description": "There is time for something to eat and a few words.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "A bell rattles when you push the diner door.",
+          "next": "DINER"
+        },
+        {
+          "id": "go_to_work",
+          "label": "Drive straight to work",
+          "description": "Skip the stop and head for the employee entrance.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "You pull into the lot and grab your lunchbox.",
+          "next": "SHIFT"
+        }
+      ]
+    },
+    "DINER": {
+      "title": "All-night diner",
+      "time": "Before work · 10:30 PM",
+      "description": "The waitress sets a menu in front of you. “Third shift again? Coffee's fresh. What'll it be?”",
+      "choices": [
+        {
+          "id": "breakfast",
+          "label": "Breakfast and coffee",
+          "description": "“Eggs and toast, please. Thanks.”",
+          "cost": 5,
+          "focus_delta": 15,
+          "health_delta": 4,
+          "response": "“You people sure have a funny idea of breakfast,” she says, refilling your cup.",
+          "next": "SHIFT"
+        },
+        {
+          "id": "just_coffee",
+          "label": "Just coffee",
+          "description": "“How's business been tonight?”",
+          "cost": 2,
+          "focus_delta": 8,
+          "health_delta": 0,
+          "response": "“Quiet. It'll pick up when your shift lets out. Same as always.”",
+          "next": "SHIFT"
+        },
+        {
+          "id": "leave_diner",
+          "label": "Leave without ordering",
+          "description": "“Sorry, I've got to get to work.”",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "“See you around, then.” The radio plays on behind the counter.",
+          "next": "SHIFT"
+        }
+      ]
+    },
+    "SHIFT": {
+      "title": "Assembly plant",
+      "time": "Overnight · 11 PM–7 AM",
+      "description": "The doors are open and the line is already moving.",
+      "choices": []
+    },
+    "MORNING": {
+      "title": "Clocked out",
+      "time": "Next morning · 7:05 AM",
+      "description": "The sun is coming up over the lot. Your ears are still ringing from the line. Where do you go?",
+      "choices": [
+        {
+          "id": "go_home",
+          "label": "Go home",
+          "description": "Head straight to bed.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "You let out a long breath when you get home.",
+          "next": "REST"
+        },
+        {
+          "id": "bar",
+          "label": "One drink at the bar",
+          "description": "Sit for a little while with the after-shift crowd.",
+          "cost": 4,
+          "focus_delta": -10,
+          "health_delta": -4,
+          "response": "Everyone talks about work, even now. You finish your drink and head home.",
+          "next": "REST"
+        },
+        {
+          "id": "liquor_store",
+          "label": "Stop at the liquor store",
+          "description": "Buy a drink and have it back at home.",
+          "cost": 6,
+          "focus_delta": -8,
+          "health_delta": -5,
+          "response": "You put the empty glass in the sink and pull the curtains.",
+          "next": "REST"
+        }
+      ]
+    },
+    "REST": {
+      "title": "Bedroom",
+      "time": "Daytime · 8:00 AM",
+      "description": "Daylight leaks around the curtains. You can hear traffic outside. Time to sleep.",
+      "choices": [
+        {
+          "id": "sleep",
+          "label": "Sleep until evening",
+          "description": "Recover some focus and health. Tomorrow's money and condition carry over.",
+          "cost": 0,
+          "focus_delta": 35,
+          "health_delta": 2,
+          "response": "The clock radio goes off. Another evening, another shift.",
+          "next": "HOME"
+        }
+      ]
+    }
+  }
+}
