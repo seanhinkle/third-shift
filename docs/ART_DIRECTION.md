@@ -2,7 +2,7 @@
 
 ## Approved direction
 
-Sean confirmed: **timeless, with a late-1980s/early-1990s feel; Flint is already in decline, but the plant still functions.** He approved the first three studies as the visual baseline.
+Sean confirmed: **timeless, with a late-1980s/early-1990s feel; Flint is already in decline, but the plant still functions.** He approved the first three studies as the visual baseline, then approved the modest-house exterior and kitchen studies.
 
 The emotional target is a familiar place continuing to work while the surrounding city gradually thins out. The plant is staffed, loud, repetitive, and necessary. Outside it, wear accumulates. Coffee, coworkers, the diner, and smoke breaks provide familiarity and dry humor.
 
@@ -38,9 +38,30 @@ The night sky, wet pavement, predawn haze and seasonal atmosphere in the studies
 | Administration | Paper timecards, bulletin boards, worn desks, practical signs |
 | Worker | Plain work jacket, navy shirt, jeans/work trousers, boots, lunchbox or thermos |
 | Diner | Maroon vinyl, laminate counter, coffee machine, handwritten specials, warm bulbs, familiar clutter |
-| Home | Modest furniture, analog alarm clock, curtains leaking daytime light, objects kept through years of use |
+| Home | Modest detached house; dated veneer, laminate and vinyl; inexpensive furniture, clock radio and daytime-sleeping curtains |
 
 Choose individual props for the period as production art is drawn. Contemporary touchscreens, sleek new cars and modern LED strips would change the intended feel.
+
+## Worker's house and neighborhood
+
+Sean confirmed that the worker lives in a **house**. It should be modest, intact and serviceable, with cheap, dated, worn finishes. He approved the exterior and kitchen studies below.
+
+The art director checked nearby residential references. The Westgate guide places the neighborhood beside Flint Assembly and describes primarily mid-century single-family housing. Inspected photographs show compact low houses, horizontal siding, small stoops and metal awnings, modest lawns, sidewalks, narrow side drives, mature trees and garages toward the rear. These are form and setting references; the game's household and its wear are fictional.
+
+### Exterior direction
+
+A small postwar detached ranch or bungalow is the working model. Use faded cream or pale green siding, dark trim, an intact shingled gable roof, a cheap storm door, short concrete steps and a tired metal awning. Add a patched side drive, an older boxy car, a small rear garage and some ordinary yard upkeep.
+
+Keep the roof, windows, doors, utilities and basic structure functioning. Make wear visible in finish, age, small repairs and deferred improvements. The worker's home is occupied and personal. The exact address and whether it is rented or owned remain open.
+
+### Interior direction
+
+- Kitchen: wood-veneer cabinets, dated laminate counter, worn patterned vinyl floor, cream top-freezer refrigerator, old coil range and a chrome-legged table with mismatched chairs.
+- Bedroom: worn carpet, inexpensive wood furniture, clock radio, work clothes, ordinary bed and curtains arranged for daytime sleeping.
+- Everyday interaction props: coffee maker, mug, food, thermos, paper bills and small ashtray. Keep the important objects readable.
+- Light: warm practical indoor bulbs against cool evening windows, then daylight leaking around sleeping curtains after work.
+
+The kitchen and bedroom finishes are period art proposals. Modern real-estate interiors are not evidence of how the home looked in 1990. The factory silhouette in the house study is a compositional shorthand for the nearby working district, not an exact documented view from a real house.
 
 ## Palette
 
@@ -89,6 +110,18 @@ The engine cover, four bolt positions, gloves, yellow fixture and air tool estab
 
 An amber side-door light and cigarette ember bring warmth to the cold lot. Coworkers and the running factory preserve ordinary social life. Dialogue can sit over this scene later.
 
+### 4. Worker's house
+
+![Modest occupied Flint-inspired house at evening](../art/concepts/04-workers-house.png)
+
+A compact intact home with a tired awning, small stoop, narrow drive, rear garage and ordinary yard. Its cheapness comes through age and finish.
+
+### 5. Evening in the kitchen
+
+![Worn but serviceable kitchen in the worker's house](../art/concepts/05-house-kitchen.png)
+
+Coffee, food and an ashtray can support the pre-work choices. The room has working appliances, dated surfaces and familiar everyday clutter.
+
 ## Source and provenance notes
 
 Only the original generated studies are stored in art/concepts/. The research photographs are linked as references.
@@ -101,4 +134,8 @@ Only the original generated studies are stored in art/concepts/. The research ph
 6. [GM employee-entrance rendering](https://news.gm.com/dld/content/dam/Media/images/US/Facilities/Plants/Assembly/Flint/GM-Flint-Assembly-Employe-Entrance.jpg). Architectural CGI, not a documentary photograph. It is not historical evidence.
 7. [Joseph Dennis / Flint Foto Factory, Heavy Duty, 18 February 2013](https://www.flickr.com/photos/41701540@N02/8541487595/). The photographer's caption places the view on Van Slyke north of Hemphill; the image download was not used.
 
-The research and first studies were prepared on 2026-12-18. Generation used the built-in image tool. Exact prompts and the era clarification are recorded in [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md).
+8. [Westgate neighborhood guide and original photographs](https://www.homes.com/local-guide/flint-genesee-county-mi/westgate-neighborhood/). Used for housing forms, side drives, stoops, tree cover and neighborhood relationship to the plant. Current reference, not a reconstruction of 1990.
+9. [Westgate house reference photo](https://images.homes.com/listings/117/1723112774-793377512/1436-berrywood-ln-flint-mi-primaryphoto.jpg?t=p) and [neighborhood aerial](https://imagescdn.homes.com/i2/FAYLmkQOPZC4-ws8c9GHimtlw_DbVctrjFEM1a1YQo0/114/westgate-flint-mi.jpg?p=1). Actual images inspected. The game's house is a composite; no real household or property condition is assigned to the character.
+10. [City of Flint 1977 comprehensive master plan](https://www.cityofflint.com/wp-content/uploads/2023/12/1977-Comprehensive-Master-Plan.pdf). Historical neighborhood and industrial-development context.
+
+The research and first five studies were prepared on 2026-12-18. Generation used the built-in image tool. Exact prompts and the era clarification are recorded in [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md).
