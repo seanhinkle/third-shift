@@ -100,7 +100,7 @@ func start() -> bool:
 ## one long frame crosses the end of the break. Focus decays only during work.
 ## At the bell, an unreleased wrench can never complete a bolt retrospectively.
 func advance(delta: float) -> void:
-	if paused or (phase != Phase.WORK and phase != Phase.BREAK) or delta <= 0.0:
+	if paused or (phase != Phase.WORK and phase != Phase.BREAK) or not is_finite(delta) or delta <= 0.0:
 		return
 	var elapsed := minf(delta, remaining)
 	remaining = maxf(0.0, remaining - elapsed)

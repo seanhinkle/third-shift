@@ -1,0 +1,69 @@
+name: Godot playtest
+
+on:
+  push:
+    branches: [main, feature/web-playtest]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: playtest-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Godot and Web templates
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          curl --fail --location --retry 3 "$base/Godot_v4.8-stable_linux.x86_64.zip" -o "$RUNNER_TEMP/godot.zip"
+          unzip -q "$RUNNER_TEMP/godot.zip" -d "$RUNNER_TEMP/godot"
+          chmod +x "$RUNNER_TEMP/godot/Godot_v4.8-stable_linux.x86_64"
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+          curl --fail --location --retry 3 "$base/Godot_v4.8-stable_export_templates.tpz" -o "$RUNNER_TEMP/templates.tpz"
+          target="$HOME/.local/share/godot/export_templates/4.8.stable"
+          mkdir -p "$target"
+          unzip -q -j "$RUNNER_TEMP/templates.tpz" 'templates/web_nothreads_release.zip' 'templates/web_nothreads_debug.zip' 'templates/version.txt' -d "$target"
+      - name: Import and run gameplay checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          godot_bin=Godot_v4.8-stable_linux.x86_64
+          "$godot_bin" --headless --editor --path . --import --quit
+          "$godot_bin" --headless --path . --script res://tests/test_shift_model.gd
+          "$godot_bin" --headless --path . --script res://tests/test_station_input.gd
+      - name: Export browser playtest
+        run: python3 tools/export_web.py --godot Godot_v4.8-stable_linux.x86_64
+      - name: Include engine license notices
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://raw.githubusercontent.com/godotengine/godot/4.8-stable
+          curl --fail --location --retry 3 "$base/LICENSE.txt" -o build/web/GODOT-LICENSE.txt
+          curl --fail --location --retry 3 "$base/COPYRIGHT.txt" -o build/web/GODOT-COPYRIGHT.txt
+      - name: Install browser test tools
+        run: |
+          python3 -m pip install playwright pillow
+          python3 -m playwright install --with-deps chromium
+      - name: Render and exercise the browser build
+        run: python3 tests/web_walkthrough.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: third-shift-browser-review
+          path: build/browser-review/
+          if-no-files-found: warn
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: third-shift-web-playtest
+          path: build/web/
+          if-no-files-found: error
+          retention-days: 30

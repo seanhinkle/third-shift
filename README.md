@@ -75,8 +75,23 @@ godot --headless --path . --script res://tests/test_station_input.gd
 godot --headless --path . --quit-after 10
 ```
 
-Coordinator integration checks on Godot 4.8.stable.official.6b1d9928d: editor import succeeded, station headless startup succeeded, **155 model checks and 16 synthetic station-input checks passed, zero failures**. The second runner exercises the scene's event routing, not physical hardware. No rendered visual or human playtest was performed because the execution environment was headless. See the [playtest plan](docs/PLAYTEST_PLAN.md) for what to evaluate on a real desktop.
+Coordinator integration checks on Godot 4.8.stable.official.6b1d9928d: editor import succeeded, station headless startup succeeded, **192 model checks and 26 synthetic station-input checks passed, zero failures**. The second runner exercises event routing, including focus-loss cancellation and explicit resume, not physical hardware. Human rhythm/enjoyment evaluation remains open in the [playtest plan](docs/PLAYTEST_PLAN.md).
+
+### Browser playtest
+
+The **Godot playtest** [Actions workflow](https://github.com/seanhinkle/third-shift/actions/workflows/playtest.yml) tests the game and exports a single-threaded Web build. On a successful run, download the `third-shift-web-playtest` artifact and unzip it. With Python 3 installed, run `python3 serve_web.py` in that folder (`py serve_web.py` on Windows). On macOS, `PLAY.command` is also provided. Keep the terminal open while playing; Ctrl+C stops the local server.
+
+The browser opens automatically. Do not double-click `index.html`: the exported WebAssembly must be served from localhost or HTTPS. The build needs WebGL 2; Chromium or Firefox is recommended. It does not need a Godot installation or special cross-origin headers.
+
+To create the same build locally, install the **4.8 stable export templates** through Godot's **Editor → Manage Export Templates**, then run:
+
+```sh
+python3 tools/export_web.py
+python3 tools/serve_web.py --directory build/web
+```
+
+The workflow also runs `tests/web_walkthrough.py` in Chromium and saves screenshots as `third-shift-browser-review`. This exercises the rendered Web export with keyboard/mouse input, the break, pause, two window sizes, results and restart. Screenshots and runtime error checks support review; they do not establish that the game is enjoyable or fully balanced. The walkthrough uses Playwright and Pillow, installed separately from the game.
 
 ### Prototype limitations
 
-The playable prototype is local desktop Godot source. A standalone executable or web export is not included. No controller support, finished sprites/audio, home/diner loop, promotion system or endings yet. Numbers are playtest proposals rather than a historical wage model. Edit `data/balance.json` for iterative tuning (the station currently has four bolt targets).
+The repository contains Godot source and a reproducible browser-export workflow; generated builds stay in workflow artifacts. No controller support, finished sprites/audio, home/diner loop, promotion system or endings yet. Numbers are playtest proposals rather than a historical wage model. Edit `data/balance.json` for iterative tuning (the station currently has four bolt targets).

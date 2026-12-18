@@ -17,10 +17,11 @@ func _check(condition: bool, description: String) -> void:
 		failures += 1
 		printerr("FAIL: ", description)
 
-func _key(code: Key, down: bool = true) -> void:
+func _key(code: Key, down: bool = true, repeated: bool = false) -> void:
 	var event := InputEventKey.new()
 	event.keycode = code
 	event.pressed = down
+	event.echo = repeated
 	station._input(event)
 
 func _mouse(position: Vector2, down: bool = true) -> void:
@@ -72,6 +73,38 @@ func _run() -> void:
 	_check(model.phase == Model.Phase.RESULTS and model.completed_parts == 1, "Bell brings up stable results")
 	_mouse(Vector2(480, 452))
 	_check(model.phase == Model.Phase.WORK and model.completed_parts == 0 and not model.break_used, "Results restart resets shift")
+	_key(KEY_SPACE)
+	model.advance(model.target_seconds() * 0.5)
+	station._notification(NOTIFICATION_APPLICATION_FOCUS_OUT)
+	_check(model.paused and model.active_bolt == -1 and station.source.is_empty(), "Losing application focus pauses and cancels input ownership")
+	remaining = model.remaining
+	model.advance(4.0)
+	_check(is_equal_approx(remaining, model.remaining), "Focus loss freezes the shift clock")
+	_key(KEY_SPACE, false)
+	_check(model.bolts[0] == -1 and model.completed_parts == 0, "A stale release after focus loss cannot fasten a bolt")
+	station._notification(NOTIFICATION_APPLICATION_FOCUS_IN)
+	_check(model.paused, "Regaining focus requires explicit resume")
+	_key(KEY_ENTER, true, true)
+	_check(model.paused, "Key-repeat echo cannot resume a paused shift")
+	_key(KEY_ENTER)
+	_key(KEY_SPACE, true, true)
+	_check(model.active_bolt == -1, "Key-repeat echo cannot begin a wrench hold")
+	_key(KEY_SPACE)
+	model.advance(model.target_seconds() * 0.5)
+	var held := model.held_seconds
+	_key(KEY_SPACE, true, true)
+	_check(is_equal_approx(held, model.held_seconds), "Key-repeat echo cannot restart a wrench timer")
+	model.advance(model.target_seconds() - model.held_seconds)
+	_key(KEY_SPACE, false)
+	_check(model.bolts[0] == 1, "Normal key release still fastens after ignored repeat input")
+	_key(KEY_B)
+	station._notification(NOTIFICATION_APPLICATION_FOCUS_OUT)
+	var break_remaining := model.break_remaining
+	model.advance(2.0)
+	_check(model.phase == Model.Phase.BREAK and model.paused and is_equal_approx(model.break_remaining, break_remaining), "Focus loss also freezes an in-progress smoke break")
+	_key(KEY_ENTER)
+	model.advance(break_remaining)
+	_check(model.phase == Model.Phase.WORK and not model.paused, "An explicitly resumed break returns to work normally")
 	print("Station input: %d checks, %d failures." % [checks, failures])
 	station.queue_free()
 	quit(0 if failures == 0 else 1)
