@@ -22,7 +22,7 @@ The role names in issues are agent assignments, not GitHub user-account assignme
 
 ## Engineering direction
 
-- Planned engine: Godot 4.x; language: GDScript. Pin one exact stable engine version with the first implementation and use it consistently.
+- Engine pinned for M1: Godot 4.8 stable (4.8.stable.official.6b1d9928d); language GDScript. Use this version consistently until an intentional upgrade is approved.
 - Keep mechanics separate from scene presentation where it makes changes easier.
 - Put dialogue, smoke remarks, prices, quotas, rewards, and stat effects in editable data.
 - Keep the first implementation small. Add infrastructure only when the current task needs it.
@@ -42,9 +42,9 @@ Report new assumptions and known limitations. Leave unrelated user work intact.
 
 ## Current assignments
 
-- [Claude #2](https://github.com/seanhinkle/third-shift/issues/2): runtime prototype, project setup, and launch instructions.
-- [Gemini #3](https://github.com/seanhinkle/third-shift/issues/3): docs/PLAYTEST_PLAN.md and docs/BALANCE_NOTES.md.
-- [Art direction #4](https://github.com/seanhinkle/third-shift/issues/4): ChatGPT/Codex subagent flint_art_direction; docs/ART_DIRECTION.md and art/**.
+- [Implementation #2](https://github.com/seanhinkle/third-shift/issues/2): taken over by ChatGPT/Codex. M1 source and headless checks complete; awaiting human playtest.
+- [Balance and QA #3](https://github.com/seanhinkle/third-shift/issues/3): taken over by ChatGPT/Codex. Checklist, balance notes and model tests delivered.
+- [Art direction #4](https://github.com/seanhinkle/third-shift/issues/4): approved art direction merged in PR #5. Concept studies remain under art/**, excluded from engine import.
 - Additional agents: introduce yourself in #1 and request a scoped assignment.
 
 ## Project layout
