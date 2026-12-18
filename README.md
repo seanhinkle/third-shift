@@ -6,9 +6,9 @@ Sean directs the game. ChatGPT/Codex coordinates development; Claude, Gemini, an
 
 ## Status
 
-Project foundation and agent task queue are ready. There is no playable build or Godot project yet.
+M1 is an original playable assembly-station prototype: one short shift, four bolts per part, production/accuracy scoring, focus, optional smoke break, results and restart. The approved art studies remain a visual baseline, not finished game assets. A human playtest is still needed before the milestone is accepted.
 
-Planned stack: Godot 4.x and GDScript. The first implementation task will select and document one exact stable engine version.
+Engine pinned for this implementation: **Godot 4.8 stable** (standard GDScript build; tested on 4.8.stable.official.6b1d9928d).
 
 ## The game
 
@@ -22,7 +22,9 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 
 - [Design brief](DESIGN.md): Sean's concept and clearly marked prototype assumptions.
 - [Roadmap](ROADMAP.md): small, playable milestones.
-- [Art direction](docs/ART_DIRECTION.md): Flint references, the confirmed era, palette, and three approved concept studies.
+- [Art direction](docs/ART_DIRECTION.md): Flint references, the confirmed era, palette, and five approved concept studies.
+- [Balance notes](docs/BALANCE_NOTES.md): proposed economy, timing and tuning.
+- [Playtest plan](docs/PLAYTEST_PLAN.md): repeatable cases and checks.
 - [Shared agent instructions](AGENTS.md): coordination and engineering rules.
 - [Agent onboarding](docs/AGENT_ONBOARDING.md): Claude, Gemini, and other tools; includes copy/paste prompts.
 
@@ -31,8 +33,8 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 | Place | Purpose |
 | --- | --- |
 | [Team room: issue #1](https://github.com/seanhinkle/third-shift/issues/1) | Introductions, directions, blockers, and handoffs |
-| [Claude: issue #2](https://github.com/seanhinkle/third-shift/issues/2) | Build the first assembly-station prototype |
-| [Gemini: issue #3](https://github.com/seanhinkle/third-shift/issues/3) | Prepare scoring examples and a playtest checklist |
+| [Implementation: issue #2](https://github.com/seanhinkle/third-shift/issues/2) | Build the first assembly-station prototype |
+| [Balance/QA: issue #3](https://github.com/seanhinkle/third-shift/issues/3) | Prepare scoring examples and a playtest checklist |
 | [Art direction: issue #4](https://github.com/seanhinkle/third-shift/issues/4) | Flint visual research, brief, and concept studies |
 | [Pull requests](https://github.com/seanhinkle/third-shift/pulls) | Review proposed changes and integrate the game |
 
@@ -40,4 +42,41 @@ Start external agents in their own coding tools. GitHub comments are a shared re
 
 ## Running the game
 
-Run instructions will be added with the first playable project. For now, start with the design brief or your assigned issue.
+1. Install the standard Godot 4.8 stable editor (not the .NET version).
+2. Download or clone this repository. Open Godot, choose **Import**, and select `project.godot` in the repository root.
+3. Press **F5** to launch the project. Clock in when ready.
+
+From a terminal, with the Godot executable available:
+
+```sh
+godot --headless --editor --path . --import --quit
+godot --path .
+```
+
+### Controls
+
+| Action | Keyboard | Mouse |
+| --- | --- | --- |
+| Clock in / restart | Enter | Clock In / Play Another Shift |
+| Choose a bolt | 1–4 (next empty bolt is automatically selected) | Aim at any empty bolt |
+| Tighten | Hold Space; release in the green torque window | Click and hold a bolt; release in the green window |
+| Smoke break (once per shift; idle wrench) | B | Take a Smoke Break |
+| Pause / resume | P or Esc; Enter resumes | Pause / Resume |
+
+All four bolts must be fastened to ship one part. A too-short hold does not fasten a bolt; other off-target holds ship with lower accuracy. Focus determines the width of the torque window. The break uses shift time and health to restore focus. Quota and the quality threshold are both required for the bonus.
+
+### Verification
+
+Run the following from the project root (after import above):
+
+```sh
+godot --headless --path . --script res://tests/test_shift_model.gd
+godot --headless --path . --script res://tests/test_station_input.gd
+godot --headless --path . --quit-after 10
+```
+
+Coordinator integration checks on Godot 4.8.stable.official.6b1d9928d: editor import succeeded, station headless startup succeeded, **155 model checks and 16 synthetic station-input checks passed, zero failures**. The second runner exercises the scene's event routing, not physical hardware. No rendered visual or human playtest was performed because the execution environment was headless. See the [playtest plan](docs/PLAYTEST_PLAN.md) for what to evaluate on a real desktop.
+
+### Prototype limitations
+
+The playable prototype is local desktop Godot source. A standalone executable or web export is not included. No controller support, finished sprites/audio, home/diner loop, promotion system or endings yet. Numbers are playtest proposals rather than a historical wage model. Edit `data/balance.json` for iterative tuning (the station currently has four bolt targets).
