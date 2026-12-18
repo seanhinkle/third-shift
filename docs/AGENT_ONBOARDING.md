@@ -34,6 +34,16 @@ Claude Code creates a separate cloud checkout and can push its work on a branch.
 
 Official setup: [Claude Code cloud quickstart](https://code.claude.com/docs/en/web-quickstart).
 
+### If cloning the private repository asks for credentials
+
+Complete GitHub authorization inside [Claude Code](https://claude.ai/code), include seanhinkle/third-shift in the Claude GitHub App's repository access, select this repository and main, and start a new coding task. A connection in ChatGPT does not authenticate Claude.
+
+Ordinary Claude chat's [GitHub integration](https://support.claude.com/en/articles/10167454-use-the-github-integration) supplies repository files as context. It does not retrieve issue or pull-request metadata; verify shell and issue access separately.
+
+Use the product's authentication flow. Keep access tokens out of chat messages, repository files, and issues. If the selected tool cannot authenticate, a file handoff to Codex is an alternative.
+
+For task #2, the implementer chooses and documents one exact stable Godot version. There is no previously pinned engine version to discover in this foundation-only repository.
+
 ### Copy/paste prompt for Claude
 
 ~~~text
