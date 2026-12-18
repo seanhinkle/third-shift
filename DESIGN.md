@@ -69,3 +69,18 @@ Use the current prototype to answer mechanical questions. Sean directs story and
 ## Visual baseline
 
 Sean approved the Flint-inspired factory studies and the modest-house exterior and kitchen studies. See [ART_DIRECTION.md](docs/ART_DIRECTION.md) for the photo references, atmosphere, palette, composition rules and example images. Final production assets and base resolution remain to be developed.
+
+
+## M2 implemented prototype assumptions (not additional story canon)
+
+The first daily loop starts on evening of day one with a small wallet and provisional health/focus values. The home preparation, optional diner, and morning routes use editable choices in `data/daily.json`. The chosen dialogue and prices are invented test content, not historical estimates.
+
+- Home: coffee and toast; coffee and cigarette; or leave without breakfast.
+- Commute: stop at a 24/7 diner or drive directly to the plant.
+- Diner: an unnamed waitress, one exchange, breakfast or coffee or leave. Preserving and expanding remembered conversations is future work.
+- Work: the existing M1 assembly station receives campaign health/focus. Shift results update the campaign once when acknowledged.
+- Morning: go straight home, have a drink at the bar, or buy a drink at the liquor store and have it at home. Those paid choices are presently narrative texture with a mechanical cost; a later comfort/story/relationship benefit is an open design question.
+- Rest: sleep restores limited focus/health; day and wallet carry forward. The campaign does not end at zero health yet.
+- Saves: phase-level checkpoints; quitting during the line restarts that shift from its initial stats. No mid-shift save or additional earnings. Exact story beats, historical accuracy, habit/long-term health consequences, promotion and endings remain open.
+
+The daily screens are distinct original pixel-cluster placeholders based on the approved Flint art direction. No final production art or external assets are claimed. See the [daily-loop playtest](docs/DAILY_PLAYTEST.md).
