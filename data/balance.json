@@ -1,0 +1,23 @@
+{
+  "shift_seconds": 120.0,
+  "bolts_per_part": 4,
+  "production_quota": 24,
+  "quality_threshold": 85.0,
+  "base_pay": 20,
+  "part_rate": 1,
+  "quality_bonus": 10,
+  "focus_start": 75.0,
+  "health_start": 100.0,
+  "focus_decay_per_second": 0.55,
+  "smoke_break_seconds": 8.0,
+  "smoke_focus_restore": 35.0,
+  "smoke_health_cost": 4.0,
+  "torque_target_seconds": 0.62,
+  "torque_minimum_seconds": 0.43,
+  "tolerance_at_zero_focus": 0.055,
+  "tolerance_at_full_focus": 0.155,
+  "smoke_lines": [
+    "OH god I needed this",
+    "Sharks are the king of the sea"
+  ]
+}
