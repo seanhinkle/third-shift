@@ -28,20 +28,25 @@ def main():
     (output / "PLAY.command").write_text('#!/bin/sh\ncd -- "$(dirname -- "$0")" || exit 1\npython3 serve_web.py\n', encoding="utf-8")
     (output / "PLAY.command").chmod(0o755)
     (output / "README.txt").write_text(
-        "THIRD SHIFT — assembly playtest\n\n"
+        "THIRD SHIFT — daily-loop playtest\n\n"
         "Unzip this entire folder. With Python 3 installed, run:\n"
         "  python3 serve_web.py\n"
         "On Windows: py serve_web.py\n"
         "On macOS you can also double-click PLAY.command.\n"
         "Your browser opens the game locally. Keep the terminal open. Ctrl+C stops it.\n"
         "Do not open index.html directly; WebAssembly needs the local server.\n\n"
-        "Enter: clock in / restart. Hold Space and release in the green window.\n"
+        "At home/diner/morning: choose 1–3 or click an option.\n"
+        "At work: Enter clocks in / continues to morning after results.\n"
+        "Hold Space and release in the green window.\n"
         "1–4: choose bolt (the next empty bolt is selected automatically).\n"
         "Mouse: hold a bolt and release in the green window.\n"
         "B: smoke break once per shift. P or Esc: pause / resume.\n\n"
         "Prototype: 120-second shift, four bolts per part. Output is the main reward.\n"
         "Quota AND accuracy are required for the quality bonus.\n"
-        "Numbers and graphics are provisional; this is not the complete daily loop.\n",
+        "After work, choose a morning stop, go to bed and sleep until evening.\n"
+        "Day, money and condition carry over. Safe checkpoints resume on reopening.\n"
+        "New Game asks for confirmation before replacing your progress.\n"
+        "Numbers, dialogue and graphics are provisional. Promotions/endings are future work.\n",
         encoding="utf-8")
     bundle = root / "build" / "third-shift-web-playtest"
     shutil.make_archive(str(bundle), "zip", root_dir=output.parent, base_dir=output.name)

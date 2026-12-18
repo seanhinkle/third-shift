@@ -39,6 +39,8 @@ jobs:
           "$godot_bin" --headless --editor --path . --import --quit
           "$godot_bin" --headless --path . --script res://tests/test_shift_model.gd
           "$godot_bin" --headless --path . --script res://tests/test_station_input.gd
+          "$godot_bin" --headless --path . --script res://tests/test_daily_model.gd
+          "$godot_bin" --headless --path . --script res://tests/test_daily_loop.gd
       - name: Export browser playtest
         run: python3 tools/export_web.py --godot Godot_v4.8-stable_linux.x86_64
       - name: Install browser test tools

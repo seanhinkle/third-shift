@@ -6,7 +6,7 @@ Sean directs the game. ChatGPT/Codex coordinates development; Claude, Gemini, an
 
 ## Status
 
-M1 is an original playable assembly-station prototype: one short shift, four bolts per part, production/accuracy scoring, focus, optional smoke break, results and restart. The approved art studies remain a visual baseline, not finished game assets. A human playtest is still needed before the milestone is accepted.
+M2 connects the original M1 assembly station to a repeatable day: evening at home, optional diner visit, timed shift, morning destination and daytime sleep. Day, money, focus and health persist across days and safe saved checkpoints. The approved art studies remain a visual baseline, not finished game assets. Human gameplay and visual testing remain pending for both milestones.
 
 Engine pinned for this implementation: **Godot 4.8 stable** (standard GDScript build; tested on 4.8.stable.official.6b1d9928d).
 
@@ -24,7 +24,8 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 - [Roadmap](ROADMAP.md): small, playable milestones.
 - [Art direction](docs/ART_DIRECTION.md): Flint references, the confirmed era, palette, and five approved concept studies.
 - [Balance notes](docs/BALANCE_NOTES.md): proposed economy, timing and tuning.
-- [Playtest plan](docs/PLAYTEST_PLAN.md): repeatable cases and checks.
+- [Assembly playtest plan](docs/PLAYTEST_PLAN.md): M1 repeatable cases and checks.
+- [Daily-loop playtest plan](docs/DAILY_PLAYTEST.md): M2 choices, save checkpoints and complete-cycle testing.
 - [Shared agent instructions](AGENTS.md): coordination and engineering rules.
 - [Agent onboarding](docs/AGENT_ONBOARDING.md): Claude, Gemini, and other tools; includes copy/paste prompts.
 
@@ -36,6 +37,7 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 | [Implementation: issue #2](https://github.com/seanhinkle/third-shift/issues/2) | Build the first assembly-station prototype |
 | [Balance/QA: issue #3](https://github.com/seanhinkle/third-shift/issues/3) | Prepare scoring examples and a playtest checklist |
 | [Art direction: issue #4](https://github.com/seanhinkle/third-shift/issues/4) | Flint visual research, brief, and concept studies |
+| [Daily loop: issue #7](https://github.com/seanhinkle/third-shift/issues/7) | M2 campaign and persistent stats |
 | [Pull requests](https://github.com/seanhinkle/third-shift/pulls) | Review proposed changes and integrate the game |
 
 Start external agents in their own coding tools. GitHub comments are a shared record; they do not automatically wake other agents. This repository does not run an autonomous cross-provider service.
@@ -44,7 +46,7 @@ Start external agents in their own coding tools. GitHub comments are a shared re
 
 1. Install the standard Godot 4.8 stable editor (not the .NET version).
 2. Download or clone this repository. Open Godot, choose **Import**, and select `project.godot` in the repository root.
-3. Press **F5** to launch the project. Clock in when ready.
+3. Press **F5** to launch the daily routine. Select preparations and a route to work, then clock in when ready.
 
 From a terminal, with the Godot executable available:
 
@@ -53,11 +55,19 @@ godot --headless --editor --path . --import --quit
 godot --path .
 ```
 
-### Controls
+### Daily routine
+
+Choose a numbered option with the mouse or number keys (1–3). Preparations and meals have visible focus, health and money effects; you can always take a free route. At the plant, click Clock In or press Enter. Choose Continue to Morning when the shift result is shown to collect the earnings and move on. Morning choices lead to the bedroom; sleep starts the next evening.
+
+The game saves progress at safe daily checkpoints. Reopening at the plant replays the shift from its pre-work state, rather than saving unfinished bolts or giving earnings twice. After acknowledging shift results, it resumes from the paid morning. The New Game action requires confirmation. All daily content and tuning live in `data/daily.json` (currently at most three options per location); assembly balance still lives in `data/balance.json`.
+
+For standalone M1 practice without changing daily progress, open `scenes/station.tscn` in the Godot editor and press **F6**, or run `godot --path . --scene res://scenes/station.tscn`.
+
+### Assembly controls
 
 | Action | Keyboard | Mouse |
 | --- | --- | --- |
-| Clock in / restart | Enter | Clock In / Play Another Shift |
+| Clock in / continue / practice restart | Enter | Clock In / Continue to Morning / Play Another Shift |
 | Choose a bolt | 1–4 (next empty bolt is automatically selected) | Aim at any empty bolt |
 | Tighten | Hold Space; release in the green torque window | Click and hold a bolt; release in the green window |
 | Smoke break (once per shift; idle wrench) | B | Take a Smoke Break |
@@ -72,12 +82,15 @@ Run the following from the project root (after import above):
 ```sh
 godot --headless --path . --script res://tests/test_shift_model.gd
 godot --headless --path . --script res://tests/test_station_input.gd
+godot --headless --path . --script res://tests/test_daily_model.gd
+godot --headless --path . --script res://tests/test_daily_loop.gd
 godot --headless --path . --quit-after 10
 ```
 
-Coordinator integration checks on Godot 4.8.stable.official.6b1d9928d: editor import succeeded, station headless startup succeeded, **192 model checks and 26 synthetic station-input checks passed, zero failures**. The second runner exercises event routing, including focus-loss cancellation and explicit resume, not physical hardware. Human rhythm/enjoyment evaluation remains open in the [playtest plan](docs/PLAYTEST_PLAN.md).
+Integrated M2 verification on Godot 4.8.stable.official.6b1d9928d: editor import and 10-frame campaign startup passed; **720 checks, zero failures** across 192 M1 model, 26 M1 standalone station-input, 459 M2 daily model and 43 M2 integrated scene/checkpoint checks. The integrated runner uses a disposable save file and synthetic keyboard/mouse events, not physical hardware. Native assembly screens have also been rendered and inspected. Browser testing exercises the full daily cycle separately; human rhythm/enjoyment evaluation is still pending. See the [M1 playtest plan](docs/PLAYTEST_PLAN.md) and [M2 playtest plan](docs/DAILY_PLAYTEST.md).
 
 ### Browser playtest
+
 
 The **Godot playtest** [Actions workflow](https://github.com/seanhinkle/third-shift/actions/workflows/playtest.yml) tests the game and exports a single-threaded Web build. On a successful run, download the `third-shift-web-playtest` artifact. Extract the contained `third-shift-web-playtest.zip`, then open its `web` folder. With Python 3 installed, run `python3 serve_web.py` there (`py serve_web.py` on Windows). On macOS, `PLAY.command` is also provided. Keep the terminal open while playing; Ctrl+C stops the local server. The inner ZIP preserves the launcher's executable permission.
 
@@ -90,8 +103,8 @@ python3 tools/export_web.py
 python3 tools/serve_web.py --directory build/web
 ```
 
-The workflow also runs `tests/web_walkthrough.py` in Chromium and saves screenshots as `third-shift-browser-review`. This exercises the rendered Web export with keyboard/mouse input, the break, pause, two window sizes, results and restart. Screenshots and runtime error checks support review; they do not establish that the game is enjoyable or fully balanced. The walkthrough uses Playwright and Pillow, installed separately from the game.
+The workflow also runs `tests/web_walkthrough.py` in Chromium and saves screenshots as `third-shift-browser-review`. This exercises home preparation, the diner, assembly, break, pause, two window sizes, morning, sleep, checkpoint reload and the next shift with a free route. Screenshots and runtime error checks support review; they do not establish that the game is enjoyable or fully balanced. The walkthrough uses Playwright and Pillow, installed separately from the game.
 
 ### Prototype limitations
 
-The repository contains Godot source and a reproducible browser-export workflow; generated builds stay in workflow artifacts. No controller support, finished sprites/audio, home/diner loop, promotion system or endings yet. Numbers are playtest proposals rather than a historical wage model. Edit `data/balance.json` for iterative tuning (the station currently has four bolt targets).
+The repository contains Godot source and a reproducible browser-export workflow; generated builds stay in workflow artifacts. No controller support, finished sprites/audio, explorable maps, deep diner relationships, promotion system or endings yet. The bar and liquor-store choices currently provide story texture and costs but no mechanical advantage over going home; later character interactions or relief systems can give them a distinct purpose. Daily health does not yet trigger illness or death. Numbers are playtest proposals rather than a historical wage model. Edit `data/balance.json` for iterative tuning (the station currently has four bolt targets).

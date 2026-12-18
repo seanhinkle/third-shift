@@ -25,7 +25,7 @@ The role names in issues are agent assignments, not GitHub user-account assignme
 - Engine pinned for M1: Godot 4.8 stable (4.8.stable.official.6b1d9928d); language GDScript. Use this version consistently until an intentional upgrade is approved.
 - Keep mechanics separate from scene presentation where it makes changes easier.
 - Put dialogue, smoke remarks, prices, quotas, rewards, and stat effects in editable data.
-- Keep the first implementation small. Add infrastructure only when the current task needs it.
+- Keep the first implementation small. Add infrastructure only when the current task needs it. M2 daily model owns persistent stats and pay; the original M1 shift model owns the assembly clock and scoring. Keep settlement exactly once and use safe phase-level saves.
 - Track production and accuracy separately. Production is primary; the quality bonus requires the production target as well as a quality threshold.
 - Use the confirmed timeless late-1980s/early-1990s Flint feel: decline around a functioning plant. Read docs/ART_DIRECTION.md for visual work.
 - The worker's home is a modest detached house with cheap, worn finishes and a functioning structure. Use the approved house/kitchen studies for visual work.
@@ -45,6 +45,7 @@ Report new assumptions and known limitations. Leave unrelated user work intact.
 - [Implementation #2](https://github.com/seanhinkle/third-shift/issues/2): taken over by ChatGPT/Codex. M1 source and headless checks complete; awaiting human playtest.
 - [Balance and QA #3](https://github.com/seanhinkle/third-shift/issues/3): taken over by ChatGPT/Codex. Checklist, balance notes and model tests delivered.
 - [Art direction #4](https://github.com/seanhinkle/third-shift/issues/4): approved art direction merged in PR #5. Concept studies remain under art/**, excluded from engine import.
+- [Daily loop #7](https://github.com/seanhinkle/third-shift/issues/7): coordinator directed M2 implementation and automated verification; human evaluation pending.
 - Additional agents: introduce yourself in #1 and request a scoped assignment.
 
 ## Project layout

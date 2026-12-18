@@ -77,6 +77,14 @@ try:
         # Godot 4.8 removes its loading overlay after engine startup.
         page.locator("#status").wait_for(state="detached", timeout=90000)
         page.wait_for_timeout(500)
+        home = capture(page, "00-home")
+        page.keyboard.press("2")  # Coffee and cigarette.
+        commute = capture(page, "00-commute")
+        changed(home, commute, (22, 125, 545, 392), "preparation leads to the commute", 1000)
+        page.keyboard.press("1")  # Diner.
+        diner = capture(page, "00-diner")
+        changed(commute, diner, (22, 125, 545, 392), "optional diner stop", 1000)
+        page.keyboard.press("1")  # Breakfast and waitress response, then the plant.
         ready = capture(page, "01-clock-in")
         page.keyboard.press("Enter")
         page.wait_for_timeout(100)
@@ -139,15 +147,31 @@ try:
         results = capture(page, "13-results")
         pixel_is(results, (240, 103), (197, 160, 68), "results panel")
         page.keyboard.press("Enter")
-        page.wait_for_timeout(200)
+        morning = capture(page, "14-morning")
+        changed(results, morning, (235, 125, 725, 435), "acknowledging the shift opens morning choices", 1000)
+        page.keyboard.press("1")  # Home.
+        bedroom = capture(page, "15-bedroom")
+        changed(morning, bedroom, (22, 125, 545, 392), "going home leads to the bedroom", 1000)
+        page.keyboard.press("1")  # Daytime sleep.
+        next_day = capture(page, "16-next-evening")
+        changed(home, next_day, (35, 44, 450, 64), "sleep advances the day", 5)
+        page.reload(wait_until="networkidle")
+        page.locator("#status").wait_for(state="detached", timeout=90000)
+        reloaded = capture(page, "17-checkpoint-resumed")
+        if next_day.crop((35, 42, 930, 66)).tobytes() != reloaded.crop((35, 42, 930, 66)).tobytes():
+            raise AssertionError("Reload did not preserve the day, money, focus and health display")
+        page.keyboard.press("3")  # Free preparation route.
+        page.wait_for_timeout(150)
+        page.keyboard.press("2")  # Skip diner.
+        page.wait_for_timeout(150)
+        page.keyboard.press("Enter")
         restarted = capture(page, "14-restarted")
-        changed(results, restarted, (235, 125, 725, 435), "restart closes the results panel", 1000)
         if restarted.crop((685, 112, 785, 155)).tobytes() != work.crop((685, 112, 785, 155)).tobytes():
-            raise AssertionError("Restart did not restore the zero-output display")
+            raise AssertionError("The next shift did not restore the zero-output display")
         browser.close()
     if errors:
         raise AssertionError("Web runtime errors:\n" + "\n".join(errors))
-    print("Web startup, visible input transitions, pause clock and restart verified without runtime errors. Screenshots still need visual review.")
+    print("Web daily cycle, input transitions, pause clock, checkpoint reload and next shift verified without runtime errors. Screenshots still need visual review.")
 finally:
     server.terminate()
     try:

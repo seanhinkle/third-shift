@@ -1,6 +1,13 @@
 extends Control
 ## Original temporary presentation for the M1 station prototype. All game state
 ## and scoring are owned by ShiftModel; this script renders it and routes input.
+## Standalone mode remains M1 practice; campaign mode hands completed results back.
+
+signal shift_acknowledged(shift_model: ShiftModel)
+
+var campaign_mode := false
+var campaign_arrival_text := "" # Editable arrival / diner response from daily content.
+var _acknowledged := false
 
 const COAL := Color("1b2028")
 const BLACK := Color("15191d")
@@ -55,7 +62,10 @@ func _input(event: InputEvent) -> void:
 			return
 		if event.pressed:
 			if event.keycode == KEY_ENTER:
-				if model.phase == ShiftModel.Phase.READY or model.phase == ShiftModel.Phase.RESULTS:
+				if model.phase == ShiftModel.Phase.RESULTS:
+					_acknowledge_results()
+					return
+				if model.phase == ShiftModel.Phase.READY:
 					_begin_shift()
 					return
 				if model.paused:
@@ -85,7 +95,7 @@ func _input(event: InputEvent) -> void:
 				_begin_shift()
 		elif model.phase == ShiftModel.Phase.RESULTS:
 			if RESULT_BUTTON.has_point(pos):
-				_begin_shift()
+				_acknowledge_results()
 		elif model.paused:
 			if RESUME_BUTTON.has_point(pos):
 				_toggle_pause()
@@ -102,7 +112,19 @@ func _input(event: InputEvent) -> void:
 		elif model.phase == ShiftModel.Phase.BREAK and PAUSE_BUTTON.has_point(pos):
 			_toggle_pause()
 
+func _acknowledge_results() -> void:
+	if not campaign_mode:
+		_begin_shift()
+		return
+	if _acknowledged or model.phase != ShiftModel.Phase.RESULTS:
+		return
+	_acknowledged = true
+	# Do not route the result click into a newly visible morning option.
+	get_viewport().set_input_as_handled()
+	shift_acknowledged.emit(model)
+
 func _begin_shift() -> void:
+	_acknowledged = false
 	model.reset()
 	selected = 0
 	source = ""
@@ -427,11 +449,35 @@ func _shade_and_panel(box: Rect2) -> void:
 	_panel(box, Color("202a2b"), Color("637169"))
 	_rect(box.position.x + 2, box.position.y + 2, box.size.x - 4, 4, YELLOW)
 
+func _wrap_arrival(value: String, max_width: float) -> PackedStringArray:
+	var lines := PackedStringArray()
+	var line := ""
+	for word in value.split(" ", false):
+		var candidate := word if line.is_empty() else line + " " + word
+		if not line.is_empty() and font.get_string_size(candidate, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x > max_width:
+			lines.append(line)
+			line = word
+		else:
+			line = candidate
+	if not line.is_empty():
+		lines.append(line)
+	return lines
+
 func _draw_ready() -> void:
 	var box := Rect2(235, 125, 490, 310)
+	if campaign_mode:
+		box = Rect2(215, 91, 530, 344)
 	_shade_and_panel(box)
-	_center("ENGINE ASSEMBLY", box, 173, 28, CREAM)
-	_center("OVERNIGHT SHIFT  /  FLINT, MI", box, 198, 13, MUTED)
+	_center("ENGINE ASSEMBLY", box, 135 if campaign_mode else 173, 28, CREAM)
+	_center("OVERNIGHT SHIFT  /  FLINT, MI", box, 157 if campaign_mode else 198, 13, MUTED)
+	if campaign_mode and not campaign_arrival_text.is_empty():
+		# The diner response/arrival line is readable before clocking in.
+		var lines := _wrap_arrival(campaign_arrival_text, box.size.x - 42)
+		for index in range(mini(lines.size(), 3)):
+			var line := lines[index]
+			if index == 2 and lines.size() > 3:
+				line += "…"
+			_center(line, box, 177 + 16 * index, 14, TEXT)
 	_center("Fast work pays. Accurate work earns the bonus.", box, 231, 16, TEXT)
 	_center("1–4 to select a bolt, hold SPACE to tighten.", box, 260, 15, CREAM)
 	_center("Or click and hold directly on a bolt.", box, 281, 15, CREAM)
@@ -506,4 +552,4 @@ func _draw_results() -> void:
 	_txt("TOTAL PAY", 240, 387, 17, CREAM)
 	_right("$%s" % str(r.total_pay), 718, 394, 31, YELLOW)
 	_txt("Focus %d%%  ·  Health %d%%" % [roundi(model.focus), roundi(model.health)], 240, 414, 14, MUTED)
-	_button(RESULT_BUTTON, "ENTER  /  PLAY ANOTHER SHIFT", true, true)
+	_button(RESULT_BUTTON, "ENTER  /  CONTINUE TO MORNING" if campaign_mode else "ENTER  /  PLAY ANOTHER SHIFT", true, true)
