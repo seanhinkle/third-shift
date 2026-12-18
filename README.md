@@ -87,8 +87,26 @@ godot --headless --path . --script res://tests/test_daily_loop.gd
 godot --headless --path . --quit-after 10
 ```
 
-Integrated M2 verification on Godot 4.8.stable.official.6b1d9928d: editor import and 10-frame campaign startup passed; **673 checks, zero failures** across 155 M1 model, 16 M1 standalone station-input, 459 M2 daily model and 43 M2 integrated scene/checkpoint checks. The integrated runner uses a disposable save file and synthetic keyboard/mouse events, not physical hardware. No rendered visual or human gameplay testing was performed because the execution environment was headless. See the [M1 playtest plan](docs/PLAYTEST_PLAN.md) and [M2 playtest plan](docs/DAILY_PLAYTEST.md).
+Integrated M2 verification on Godot 4.8.stable.official.6b1d9928d: editor import and 10-frame campaign startup passed; **720 checks, zero failures** across 192 M1 model, 26 M1 standalone station-input, 459 M2 daily model and 43 M2 integrated scene/checkpoint checks. The integrated runner uses a disposable save file and synthetic keyboard/mouse events, not physical hardware. Native assembly screens have also been rendered and inspected. Browser testing exercises the full daily cycle separately; human rhythm/enjoyment evaluation is still pending. See the [M1 playtest plan](docs/PLAYTEST_PLAN.md) and [M2 playtest plan](docs/DAILY_PLAYTEST.md).
+
+### Browser playtest
+
+
+The **Godot playtest** [Actions workflow](https://github.com/seanhinkle/third-shift/actions/workflows/playtest.yml) tests the game and exports a single-threaded Web build. On a successful run, download the `third-shift-web-playtest` artifact. Extract the contained `third-shift-web-playtest.zip`, then open its `web` folder. With Python 3 installed, run `python3 serve_web.py` there (`py serve_web.py` on Windows). On macOS, `PLAY.command` is also provided. Keep the terminal open while playing; Ctrl+C stops the local server. The inner ZIP preserves the launcher's executable permission.
+
+The browser opens automatically. Do not double-click `index.html`: the exported WebAssembly must be served from localhost or HTTPS. The build needs WebGL 2; Chromium or Firefox is recommended. It does not need a Godot installation or special cross-origin headers.
+
+Browser checkpoints use local storage so a quick reload preserves the latest choice. Keep the same localhost port (or hosted origin) to resume; clearing site data removes browser progress. If storage is unavailable, the game reports the save failure. Desktop builds retain their atomic file checkpoints.
+
+To create the same build locally, install the **4.8 stable export templates** through Godot's **Editor → Manage Export Templates**, then run:
+
+```sh
+python3 tools/export_web.py
+python3 tools/serve_web.py --directory build/web
+```
+
+The workflow also runs `tests/web_walkthrough.py` in Chromium and saves screenshots as `third-shift-browser-review`. This exercises home preparation, the diner, assembly, break, pause, two window sizes, morning, sleep, checkpoint reload and the next shift with a free route. Screenshots and runtime error checks support review; they do not establish that the game is enjoyable or fully balanced. The walkthrough uses Playwright and Pillow, installed separately from the game.
 
 ### Prototype limitations
 
-The playable prototype is local desktop Godot source. A standalone executable or web export is not included. No controller support, finished sprites/audio, explorable maps, deep diner relationships, promotion system or endings yet. The bar and liquor-store choices currently provide story texture and costs but no mechanical advantage over going home; later character interactions or relief systems can give them a distinct purpose. Daily health does not yet trigger illness or death. Numbers are playtest proposals rather than a historical wage model. Edit `data/balance.json` for iterative tuning (the station currently has four bolt targets).
+The repository contains Godot source and a reproducible browser-export workflow; generated builds stay in workflow artifacts. No controller support, finished sprites/audio, explorable maps, deep diner relationships, promotion system or endings yet. The bar and liquor-store choices currently provide story texture and costs but no mechanical advantage over going home; later character interactions or relief systems can give them a distinct purpose. Daily health does not yet trigger illness or death. Numbers are playtest proposals rather than a historical wage model. Edit `data/balance.json` for iterative tuning (the station currently has four bolt targets).

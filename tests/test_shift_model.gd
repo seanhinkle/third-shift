@@ -19,6 +19,7 @@ func _initialize() -> void:
 	_test_break_crossing()
 	_test_bell()
 	_test_pause()
+	_test_invalid_delta()
 	print("Shift model: %d checks, %d failures." % [checks, failures])
 	quit(0 if failures == 0 else 1)
 
@@ -321,3 +322,35 @@ func _test_pause() -> void:
 	model.set_paused(false)
 	model.advance(before_break)
 	_check(model.phase == Model.Phase.WORK, "Resumed break ends normally")
+
+
+func _test_invalid_delta() -> void:
+	print("- Invalid clock input cannot end a shift or change work/break state")
+	var model := _new_working_model()
+	model.begin_hold(0)
+	model.advance(model.target_seconds() * 0.25)
+	var before_time := model.remaining
+	var before_hold := model.held_seconds
+	var before_focus := model.focus
+	for delta in [NAN, INF, -INF, -1.0, 0.0]:
+		model.advance(delta)
+		_check(model.phase == Model.Phase.WORK and model.active_bolt == 0, "Invalid delta preserves work phase and held bolt: %s" % delta)
+		_near(model.remaining, before_time, "Invalid delta preserves shift clock: %s" % delta)
+		_near(model.held_seconds, before_hold, "Invalid delta preserves wrench clock: %s" % delta)
+		_near(model.focus, before_focus, "Invalid delta preserves focus: %s" % delta)
+	model.advance(model.target_seconds() - model.held_seconds)
+	_check(model.release_hold() and model.bolts[0] == 1, "A valid delta still completes the existing hold normally")
+	model.start_break()
+	before_time = model.remaining
+	var before_break := model.break_remaining
+	before_focus = model.focus
+	var before_health := model.health
+	for delta in [NAN, INF, -INF]:
+		model.advance(delta)
+		_check(model.phase == Model.Phase.BREAK, "Invalid delta preserves break phase: %s" % delta)
+		_near(model.remaining, before_time, "Invalid delta preserves shift clock on break: %s" % delta)
+		_near(model.break_remaining, before_break, "Invalid delta preserves break clock: %s" % delta)
+		_near(model.focus, before_focus, "Invalid delta preserves break focus: %s" % delta)
+		_near(model.health, before_health, "Invalid delta preserves health: %s" % delta)
+	model.advance(before_break)
+	_check(model.phase == Model.Phase.WORK, "Break still ends after a valid clock update")

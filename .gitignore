@@ -9,6 +9,7 @@ exports/
 
 # Local editor and OS state
 .DS_Store
+__pycache__/
 .idea/
 *.swp
 
