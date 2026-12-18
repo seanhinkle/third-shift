@@ -27,11 +27,16 @@ Exit condition: Sean can play a shift and evaluate whether repeating it is enjoy
 
 ## M2: one complete daily loop
 
-- Evening preparations and visible stat effects.
-- One diner conversation with meaningful choices.
-- Overnight shift and pay.
-- Simple morning choices for home, bar, and liquor store.
-- Daytime sleep and persistent day, money, and stats.
+Owner: [Task #7](https://github.com/seanhinkle/third-shift/issues/7), Codex coordinator with model/content, presentation and QA workers. Sean deferred hands-on M1 testing and authorized M2 development in parallel.
+
+- [x] Evening preparations and visible stat effects.
+- [x] One provisional diner conversation with meaningful choices.
+- [x] Overnight shift and pay.
+- [x] Simple morning choices for home, bar, and liquor store.
+- [x] Daytime sleep and persistent day, money, and stats.
+- [x] Safe checkpoint save/resume.
+
+Exit condition: play two or more complete days, confirm savings and stats carry over, and assess tone and pacing. Human testing remains pending. See [DAILY_PLAYTEST.md](docs/DAILY_PLAYTEST.md).
 
 ## M3: three-shift demo
 
