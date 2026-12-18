@@ -84,15 +84,30 @@ func _on_shift_acknowledged(shift_model: ShiftModel) -> void:
 	queue_redraw()
 
 func _load_checkpoint() -> void:
-	if not saving_enabled or not FileAccess.file_exists(save_path):
+	if not saving_enabled:
+		return
+	if OS.has_feature("web"):
+		var stored: Variant = _web_checkpoint(false)
+		if stored is String:
+			_restore_checkpoint_text(stored)
+			return
+		if stored is bool:
+			save_status = "Save storage unavailable. Progress will not survive reopening."
+			return
+		# No browser checkpoint yet: accept a legacy filesystem checkpoint.
+	if not FileAccess.file_exists(save_path):
 		return
 	var file := FileAccess.open(save_path, FileAccess.READ)
 	if file == null:
 		save_status = "Save unreadable. Starting a fresh game."
 		return
-	var parser := JSON.new()
-	var parse_error := parser.parse(file.get_as_text())
+	var contents := file.get_as_text()
 	file.close()
+	_restore_checkpoint_text(contents)
+
+func _restore_checkpoint_text(contents: String) -> void:
+	var parser := JSON.new()
+	var parse_error := parser.parse(contents)
 	if parse_error == OK and parser.data is Dictionary and daily.restore(parser.data):
 		save_status = "Checkpoint resumed."
 	else:
@@ -104,6 +119,14 @@ func _load_checkpoint() -> void:
 func _save_checkpoint() -> bool:
 	if not saving_enabled:
 		return true
+	if OS.has_feature("web"):
+		# FileAccess's browser filesystem is synchronized asynchronously. A rapid
+		# choice followed by reload could restore the previous phase. Store this
+		# small phase snapshot synchronously before reporting a saved checkpoint.
+		var saved: Variant = _web_checkpoint(true)
+		var success: bool = saved is bool and saved == true
+		save_status = "Checkpoint saved." if success else "Save failed; progress not saved."
+		return success
 	# Write a complete temporary checkpoint, then replace the last valid file.
 	# During a shift, only the arrival checkpoint is saved. The morning
 	# checkpoint is committed after settlement, not while pay is in progress.
@@ -127,6 +150,21 @@ func _save_checkpoint() -> bool:
 		return false
 	save_status = "Checkpoint saved."
 	return true
+
+func _web_checkpoint(write: bool) -> Variant:
+	# JSON-encode both strings before embedding them into JavaScript. No save
+	# content is executed. Desktop builds never need the Web-only singleton.
+	if not Engine.has_singleton("JavaScriptBridge"):
+		return false
+	var bridge := Engine.get_singleton("JavaScriptBridge")
+	var key := JSON.stringify("third-shift:" + save_path)
+	var code: String
+	if write:
+		var value := JSON.stringify(JSON.stringify(daily.snapshot()))
+		code = "(() => { try { window.localStorage.setItem(%s, %s); return true; } catch (_) { return false; } })()" % [key, value]
+	else:
+		code = "(() => { try { return window.localStorage.getItem(%s); } catch (_) { return false; } })()" % key
+	return bridge.call("eval", code, true)
 
 func _new_game() -> void:
 	confirm_reset = true

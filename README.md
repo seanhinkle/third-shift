@@ -96,6 +96,8 @@ The **Godot playtest** [Actions workflow](https://github.com/seanhinkle/third-sh
 
 The browser opens automatically. Do not double-click `index.html`: the exported WebAssembly must be served from localhost or HTTPS. The build needs WebGL 2; Chromium or Firefox is recommended. It does not need a Godot installation or special cross-origin headers.
 
+Browser checkpoints use local storage so a quick reload preserves the latest choice. Keep the same localhost port (or hosted origin) to resume; clearing site data removes browser progress. If storage is unavailable, the game reports the save failure. Desktop builds retain their atomic file checkpoints.
+
 To create the same build locally, install the **4.8 stable export templates** through Godot's **Editor → Manage Export Templates**, then run:
 
 ```sh
