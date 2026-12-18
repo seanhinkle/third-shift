@@ -2,11 +2,12 @@
 
 ## Sean's concept
 
-This section records the game Sean described. Detailed numbers, historical period, employer, diner story, and specific endings remain open.
+This section records the game Sean described. Detailed numbers, employer, diner story, and specific endings remain open.
 
 ### Setting and tone
 
 - Flint, Michigan; a car plant; the player works an assembly line on third shift.
+- Timeless with a late-1980s/early-1990s feel. Flint is already in decline, but the plant still functions.
 - Pixel art, with Papers, Please as a visual reference for restrained presentation and readable work interactions.
 - Grounded working-life routine, strange remarks, dark humor, accidents, and possible horror. Supernatural elements are unspecified.
 
@@ -60,6 +61,10 @@ These are implementation starting points, not additional story canon. Keep them 
 
 ## Open decisions
 
-Historical period; shift length; quotas and scoring numbers; long-term stat recovery; treatment of defective parts; upgrade types; promotion structure; accident probabilities; diner and bar stories; exact endings; final base resolution and palette.
+Shift length; quotas and scoring numbers; long-term stat recovery; treatment of defective parts; upgrade types; promotion structure; accident probabilities; diner and bar stories; exact endings; final base resolution and palette.
 
 Use the current prototype to answer mechanical questions. Sean directs story and tone.
+
+## Visual baseline
+
+Sean approved the first Flint-inspired studies. See [ART_DIRECTION.md](docs/ART_DIRECTION.md) for the photo references, atmosphere, palette, composition rules and example images. Final production assets and base resolution remain to be developed.
