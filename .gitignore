@@ -1,0 +1,18 @@
+# Godot-generated caches and imports
+.godot/
+*.translation
+
+# Local exports
+build/
+dist/
+exports/
+
+# Local editor and OS state
+.DS_Store
+.idea/
+*.swp
+
+# Local credentials/configuration
+.env
+.env.*
+!.env.example

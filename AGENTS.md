@@ -1,0 +1,49 @@
+# Shared agent instructions
+
+## Authority and roles
+
+Sean is the creative director. ChatGPT/Codex in the originating development conversation coordinates tasks, reviews, and integration. Claude, Gemini, and additional agents work on scoped assignments.
+
+Read README.md, DESIGN.md, ROADMAP.md, and docs/AGENT_ONBOARDING.md before substantial work. Preserve Sean's stated priorities. Keep proposed mechanics and invented story details clearly identified as proposals.
+
+## Coordination
+
+- Read [team room #1](https://github.com/seanhinkle/third-shift/issues/1), including recent comments, at the beginning of a session and before the final handoff.
+- Introduce your tool, unique session identity, role, and verified GitHub capabilities.
+- Use your assigned issue; check for an existing active claim before posting CLAIMED.
+- Work in a separate checkout or worktree and a separate branch. Keep to the task's file ownership.
+- Post blockers, interface changes, and cross-task needs before editing another agent's owned files.
+- Post READY_FOR_REVIEW with the pull request, commit, completed work, checks actually run, remaining concerns, and next action.
+- Workers prepare pull requests against main. The coordinator handles integration.
+- GitHub comments do not start external sessions. If blocked or waiting for assignment, report the state and pause; do not claim to be monitoring continuously.
+- Use subagents only when the current user or assigned workflow authorizes delegation, and give them separate ownership.
+
+The role names in issues are agent assignments, not GitHub user-account assignments.
+
+## Engineering direction
+
+- Planned engine: Godot 4.x; language: GDScript. Pin one exact stable engine version with the first implementation and use it consistently.
+- Keep mechanics separate from scene presentation where it makes changes easier.
+- Put dialogue, smoke remarks, prices, quotas, rewards, and stat effects in editable data.
+- Keep the first implementation small. Add infrastructure only when the current task needs it.
+- Track production and accuracy separately. Production is primary; the quality bonus requires the production target as well as a quality threshold.
+- Maintain the overnight chronology: evening preparation, overnight work, morning after-work choices, daytime sleep.
+- Use consistent pixel scale, readable controls, and clear feedback when those systems exist.
+
+## Verification and handoff
+
+For code, run checks appropriate to the change using the documented engine version. Check scoring and state transitions where they can fail. Record exact commands and their outcomes.
+
+Distinguish automated checks, headless startup, visual playtesting, and proposed test cases. State when the engine or a required tool is unavailable. Documentation-only changes need link/content checks, not artificial game-test claims.
+
+Report new assumptions and known limitations. Leave unrelated user work intact.
+
+## Current assignments
+
+- [Claude #2](https://github.com/seanhinkle/third-shift/issues/2): runtime prototype, project setup, and launch instructions.
+- [Gemini #3](https://github.com/seanhinkle/third-shift/issues/3): docs/PLAYTEST_PLAN.md and docs/BALANCE_NOTES.md.
+- Additional agents: introduce yourself in #1 and request a scoped assignment.
+
+## Project layout
+
+As implemented, use project.godot at the repository root, with scenes/, scripts/, data/, assets/, and focused tests/ when needed. Planning lives in the root documents and docs/. Ignore generated Godot caches; commit source assets and required UID files.
