@@ -146,11 +146,11 @@ Only the original generated studies are stored in art/concepts/. The research ph
 
 The research and first five studies were prepared on 2026-12-18. Generation used the built-in image tool. Exact prompts and the era clarification are recorded in [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md).
 
-## Confirmed store: Blue Collar Market
+## Confirmed store: Khirfan's Super-K
 
-On 2026-12-19 Sean approved using an **exact copy of Blue Collar Market**. The selected shop is **Khirfan's Blue Collar Market at G3405 Van Slyke Rd**. Future store art should reproduce its real name, building, signage and documented interior layout in the game's pixel style. The former fictional-composite preference is superseded for this store.
+Sean changed the store choice on 2026-12-19 to **Khirfan's Super-K, 2013 W Bristol Rd**, and then approved the look of the [new Super-K board](../art/boards/07-super-k.png). This supersedes Blue Collar as the game's store. Use the real shop's pink rounded wraparound awning, teal band, corner entrance and window rhythm as documented. His approval is of the visual direction; the image is not a finished production background or a verified 1990s reconstruction.
 
-The existing generic study 07 remains a mood/composition reference, not an exact Blue Collar drawing or an approved final asset. Obtain address-matched views before the next faithful art pass. The Super-K interior reference belongs to a different store. Keep photo dates and unresolved details recorded in [LOCATION_REFERENCES.md](LOCATION_REFERENCES.md).
+The supplied Google Maps owner photograph is captioned October 2017. The earliest capture offered at the checked Super-K intersection viewpoint is September 2008, already showing the pink awning and teal stripe. The board labels those dates. Exact 1990s lettering, product displays and interior layout remain open; the 2019 Reuters interior is later context. The former [Blue Collar board and provenance](../art/boards/archive/blue-collar-provenance.json) are archived. The other eight boards and five approved earlier studies remain unchanged.
 
 ## Diner and party-store expansion — drafts
 
@@ -167,8 +167,8 @@ These are composition/palette studies, not native-resolution sprites. Their spec
 
 ## Location boards and mood board — draft v1
 
-Sean requested a board for each main location and an overall mood board. The [nine-board set](../art/boards/README.md) covers the house (kitchen, exterior and daytime bedroom), Van Slyke/Bristol route, diner, factory arrival, assembly floor, smoke break, Blue Collar Market and morning bar. Shared hero/detail/palette layouts make material, posture and lighting decisions visible. All new boards are drafts awaiting Sean; the five approved earlier studies remain unchanged.
+Sean requested a board for each main location and an overall mood board. The [nine-board set](../art/boards/README.md) covers the house (kitchen, exterior and daytime bedroom), Van Slyke/Bristol route, diner, factory arrival, assembly floor, smoke break, Khirfan's Super-K and morning bar. Shared hero/detail/palette layouts make material, posture and lighting decisions visible. Sean approved the Super-K board's look; the other eight boards remain drafts. The five approved earlier studies remain unchanged.
 
-Sean also requested 1990s references or earliest Street View. Blue Collar's broad brick frontage, blue fascia and central entrance were checked against the oldest capture available at the checked viewpoint: September 2008. The board separately labels its April 2022 sign reference and the unresolved 1990s lettering/interior. Other location boards retain their source-date and fictional-layout qualifications. Exact prompts and provenance accompany the PNGs in [prompts-and-sources.json](../art/boards/prompts-and-sources.json).
+Sean requested 1990s references or earliest Street View. Super-K's pink canopy and teal band were checked against September 2008 at the selected viewpoint; the closer architectural/sign details use the supplied October 2017 photo. Exact 1990s lettering/interior are unverified. Other location boards retain their source-date and fictional-layout qualifications. Exact prompts and provenance accompany the PNGs in [prompts-and-sources.json](../art/boards/prompts-and-sources.json).
 
 The factory's checked Van Slyke frontage also reaches September 2008 in Street View: broad low wings, brick, vents and fencing are visible. The rounded entry is outside that checked view and remains unverified there. The board index links the selected historical panorama; this is not evidence that the entry was absent.
