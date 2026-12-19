@@ -1,7 +1,7 @@
 {
   "project": "Third Shift",
   "prepared_on": "2026-12-19",
-  "status": "Super-K board appearance approved by Sean; eight other boards remain draft. Five earlier approved concept studies unchanged.",
+  "status": "Super-K and corrected White Horse board appearances approved by Sean; seven other boards remain draft. Five earlier approved concept studies unchanged.",
   "palette": {
     "coal": "#1B2028",
     "steel": "#35454D",
@@ -197,45 +197,81 @@
       ]
     },
     {
-      "path": "art/boards/08-morning-bar.png",
-      "title": "Morning bar",
-      "sha": "84fccd5952577a416f847e09a7c12e15d6282ce6",
+      "path": "art/boards/08-white-horse.png",
+      "title": "White Horse Tavern",
+      "sha": "c69e70944a14fc80af64b0b2ca73cff9768a20ae",
       "dimensions": [
         1672,
         941
       ],
-      "bytes": 1667427,
-      "status": "draft",
+      "bytes": 2519746,
+      "status": "corrected photo-led appearance approved by Sean; direction study, not final production art",
       "generation_steps": [
         {
           "tool": "imagegen",
-          "prompt": "Create an original visual art-direction BOARD, wide16:9 landscape, for the pixel-art game THIRD SHIFT. This is a polished environment design sheet, not a single full-bleed scene, not a photographic collage. A restrained charcoal/buff editorial board: narrow title strip across top, one large hero environment panel at left covering about60percent of the width, a right column with three smaller stacked rectangular detail panels, and eight square palette swatches in a slim bottom footer. Clean consistent gutters. Large top title exactly MORNING BAR. Smaller clearly readable subtitle exactly FICTIONAL BAR / DRAFT. The right panels have only short large labels PROPS, POSTURE, DAYLIGHT. No paragraphs, fake handwritten notes or decorative scribbles. All illustrations use carefully authored hard-edged chunky pixel clusters, like480x270 narrative game artwork enlarged nearest-neighbor, limited dithering, readable silhouettes, two or three flat shade tones per surface. Shared palette: coal#1B2028, blue-grey steel#35454D, muted shop green#526861, buff brick#9A8064, fluorescent cream#D2D1AE, ochre#C5A044, ember#B65C3B, cold morning mist#A6B1B4. Footer swatches follow that order. Broad visual restraint of Papers Please with entirely original layout and assets. Grounded Flint Michigan with a timeless late1980s/early1990s feel: industrial decline around a still-functioning factory.\nHERO PANEL: A fictional modest neighborhood bar in south Flint, seen in the grey morning after third shift from the end of a scratched darkwood counter. Four tired adult workers in plain navy/olive work jackets, faded trousers and boots sit far apart at simple worn vinyl stools; one man leans with an elbow on the bar and his head in his hand, another slumps over a brown beer bottle with his creased lunch pail beside his feet, a third steadies a hand on the counter as he moves to a stool. Hungover, emotionally absent, slightly unsteady, not cartoon grotesque or aggressive. An ordinary tired bartender farther back faces the counter, no smiling service pose. Short shelves of generic brown bottles and plain glassware, old analog cash register, worn wood veneer, a cheap round wall clock without legible time, ashtrays and cigarette smoke caught in a weak cream fluorescent tube. A broad window with half-closed horizontal blinds admits flat cold morning light. Distant industrial mass is only a dull suggestion outside, not an elaborate panorama. A dark unused pool table sits in the rear. Intact functioning venue, cheap finishes, no luxurious fixtures, no warm nostalgic refuge, no spectacle: people prolonging the workday because they do not want to go home. Alcohol and cigarette effects shown as exhaustion and habit, no celebrations or advertising. This is not a portrait of any named real bar or employee; no actual business branding.\nRIGHT DETAIL PANELS: PROPS shows a scuffed pay envelope with no writing, an unlabeled brown bottle, a cloudy tumbler, a used glass ashtray and a battered metal lunch pail in an economical still life. POSTURE shows a simple full-body worker silhouette on a stool, shoulders sunk, elbows heavy, work boots planted, a hand against forehead. DAYLIGHT shows cold horizontal blind-light strips across scratched counter wood and old yellowed wall paint, with a little smoke hanging low. Maintain flat oppressive light rather than cinematic golden sunlight. Avoid modern smartphones, QR codes, touchscreens, flat-screenTV, current beer labels, craft-beer taps, beautiful polished retro1950s diner styling, cheerful neon, film grain, photorealistic/3D/airbrush finish, gore or supernatural horror. Board should be visually useful and coherent with a grim factory-worker routine.",
+          "prompt": "Create an original wide16:9 visual ART-DIRECTION BOARD for THIRD SHIFT, a grim pixel-art game about working third shift at a Flint Michigan car plant. This board is for the morning bar BASED ON THE ACTUAL WHITE HORSE TAVERN,621WestCourtStreet,Flint. A timeless late1980s/early1990s game treatment. Match the existing board family: charcoal/buff editorial layout, slim title strip across the top, one large environment hero panel at left(~65percent), three smaller right-side detail panels, eight square color swatches along the bottom. Large readable pixel-letter labels only. Main title WHITE HORSE TAVERN, small DRAFT tag. Detail headers EXTERIOR, TIMBER & LIGHT, MORNING. Carefully authored chunky hard-edged pixel clusters suggesting a480x270 narrative game world enlarged nearest-neighbor; flat2or3tone shading, restrained dithering, readable silhouettes. Palette coal#1B2028 steel#35454D mutedgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, with dark reddish wood and muted burgundy vinyl accents. Original illustrations, no pasted photos or copied map interface; no glossy3D or photoreal painting.\nACTUAL REFERENCE RELATIONSHIPS: a GoogleMaps interior photograph by WioletaColby captioned September2025 shows the tavern's low dark PLANKED WOOD CEILING with substantial rough dark TIMBER BEAMS and large diagonal braces across the room, stout timber posts, square hanging brass/wood lantern-like ceiling lights with warm cream panes, mirrored back-bar panels, rows of bottles and upside-down hanging stemmed glasses, and dark spindle-back chairs with muted burgundy/red seat cushions around small glossy dark tables. The bar is a substantial ordinary dark wooden counter, with heavy wood trim and a long mirrored bottle service wall. These specific material/structure cues should make this WHITE HORSE rather than a generic brown bar. A green-and-amber stained-glass/light detail may appear among the back-bar panels, restrained and practical rather than decorative fantasy. Current flat screens/lottery kiosks in the photograph are modern and must be omitted or replaced by one unobtrusive small dark CRT as proposed period dressing. Do not copy real photographed patrons or staff faces. The room layout is an artist's interpretation, not a measured floor plan.\nEXTERIOR SOURCE: the earliest available capture at the checked AnnArborStreet viewpoint is AUGUST2008. It shows a squat red/brown-brick tavern across its paved parking apron, with a pronounced broad grey-brown weathered WOOD-SHINGLE MANSARD-LIKE ROOF and two small front-facing dormer/window projections, a red recessed central entrance, a few modest rectangular windows, and ordinary parking stripes. Draw those observed building forms in the EXTERIOR detail panel, with modest White Horse Tavern lettering as the chosen real business identity; exact1990slettering is unverified. Keep the wide shingled roof, red door and low brick proportions legible; do not make a log cabin, tallVictorianpub, ornate downtown storefront or a neon nightclub.\nHERO: a fixed seated eye-level view from a small table toward the long wood bar and mirrored bottle wall. The low timber ceiling and diagonal braces are prominent overhead, warm lanterns dim against flat grey daylight seeping from a side window at the edge. A few anonymous adult factory workers in worn navy work clothes: one slumped at the counter over a short glass and coffee cup, another sitting heavily with his lunch pail by his boots, a tired bartender silhouette farther behind the counter. Coffee rings, plain beer bottles/glassware, a simple breakfast plate with toast/eggs and a well-used ashtray give the morning-after-shift routine. The place is intact and operating, with ordinary physical wear and repeated use. Exhaustion, stale smoke, habit and emotional detachment; no cozy vacation nostalgia, celebratory party or romanticized craftsmanship. The grim characters and morning weather are original game fiction, not claims about the real business. No crime, threat, smashed furniture, hoarding, gore, ruined building or supernatural figure.\nTIMBER & LIGHT panel: useful close study of rough dark beam joint, a square warm lantern and muted reflected bottles; deliberately economical shapes. MORNING panel: a hunched anonymous worker at a small dark table under a timber brace, lunch pail on floor, cold daytime sliver from a curtained window; no dialogue text. Footer in a buff strip with large clear lettering: EXTERIOR: AUG 2008 / INTERIOR REF: SEPT 2025 and a second line 1990s INTERIOR / LETTERING UNVERIFIED. These reference dates qualify the art, not store signs. A2013profile documents the business onCourtStreetfrom1973 and7am breakfast service then; do not portray those reported hours as verified1989facts or print a time. No specific alcohol/tobacco brands or prices, smartphones, QR codes, vapes, modern cars, contemporary beer taps or flat-screen menu walls. Keep all labels within panels with generous padding; this is a coherent production-direction board, not final game sprites.",
           "reference_images_supplied": false
+        },
+        {
+          "tool": "imagegen",
+          "prompt": "Substantially revise the previous WHITE HORSE TAVERN pixel-art direction board using these exact user-supplied photo references. The first attached photo is the wide room reference, the second is the bar/lighting/chair detail reference, the third is the roadside white-horse sign. The fourth image is the PREVIOUS BOARD TO CORRECT: use it only for the editorial board frame and pixel-art family, NOT its interior design or colors. Rebuild the room drawing to match the first two photographs much more closely. The user explicitly says the previous version is too basic and its colors are wrong; it must feel like a shitty, cluttered Flint dive bar, not a clean rustic lodge or handsome timber pub.\nKeep wide16:9 board format: WHITE HORSE TAVERN title, small DRAFT tag, large hero room on the left about68percent width, three right detail panels, palette swatches below. Right panel labels CHAIRS & FLOOR, TWINKLE LIGHTS, HORSE SIGN. Use crisp carefully authored pixel clusters, hard edges, limited deliberate dithering and readable shapes; original 2D game art, not a photo collage or smooth digital painting. Increase environmental specificity and information density rather than making large empty flat brown surfaces.\nMATCH THE COLORS OF THE PHOTOS: nearly black brown/olive low ceiling and dark posts, dirty golden-yellow/green light around the back bar, deep black glossy tables and black lacquered chairs, small dull red vinyl seat pads, and a continuous MATTE RUST/REDDISH-BROWN FLOOR. The room must be darker, dingier, more yellow/olive and black than the previous orange-brown wood drawing. Wood should not look freshly honey-colored. The floor is flat worn reddish-brown carpet-like finish, with grime/scuffs and subtle mottling, not visible wood planks, not stone flags or a pretty checkerboard. Place the correct floor color clearly in the central aisle. Use location swatches reflecting charcoal/olive-black, dark brown, worn rust-brown floor, dull red vinyl, dirty ochre, stale cream, muted navy and wood-chip tan.\nMATCH THE CHAIRS EXACTLY IN CHARACTER: many old black wooden spindle/turned-back pub chairs with broad curved top rails, turned narrow legs and stretchers, rounded dull RED VINYL SEAT PADS, chipped black finish showing tan wood on the top rails and edges. A few matching tall narrow spindle-back bar stools at the bar. No simple modern stools, no plain solid wooden chair backs, no fancy red upholstered dining chairs. Several foreground chairs and cropped overlapping tables must make this immediately recognizable. Small dark rectangular/square tables have shiny sticky-looking worn black tops, scratched edges, basic menu/condiment caddies, ashtrays and cups; closely spaced with mismatched angles and narrow aisles, like the supplied room photo.\nMATCH THE TWINKLE LIGHTS: dense permanent strings of little warm white/yellow fairy bulbs hang in several sagging runs under beams and above the bar, continuing around the mirrored bottle wall. These are crucial and visibly numerous, slightly messy, not three isolated lamps and not festive holiday decorations. Small dated amber lantern-like ceiling fixtures are secondary. The low dark timber ceiling, ordinary crossbeams/braces and posts should be present but visually subordinate to the crowded room; remove the previous giant pristine scenic beam-joinery display. Bar mirrors, bottle shelves of varied heights, upside-down stemware, small paper notices, old beer-ad signs, scuffed brick/wood panels and miscellaneous ordinary bar clutter should fill the back wall. Some weak green/red beer-sign glows and one or two small bulky CRT sets can provide period light; replace the modern flat screens from the photo with proposed era-appropriate CRTs, no current menus/brands/phone numbers. No airy negative space, romantic fireplace scene, luxurious lighting or polished country-lodge mood.\nHERO COMPOSITION: approximate the wide room photo's seated eye-level framing from among crowded tables toward the long dark bar across the BACK AND RIGHT of the image. Lots of black curved chair backs/red pads in the foreground and midground, rusty brown floor showing in aisles, and the illuminated busy bottle/glassware/mirror wall under string lights. A few anonymous adult workers in worn navy work clothes sit heavily or stare into a glass/coffee, lunch pail by boots; small plain bartender silhouette. Do not copy the identifiable people/faces in the photos. Early daytime is only a dull weak sliver at the edge, not a big picturesque window with a factory view. Keep the grime ordinary and accumulated: cigarette haze, coffee rings, sticky reflections, worn upholstery and scuffed furniture, not garbage heaps, smashed fixtures, crime or gore. The real tavern remains open and functional; character mood is fictional game material.\nCHAIRS & FLOOR panel: close and accurate study of one chipped black curved spindle-back chair, rounded worn red vinyl pad and turned legs against the flat rust-brown floor, with part of a black glossy table edge. TWINKLE LIGHTS panel: busy mirrored back-bar with densely hung tiny warm bulbs, upside-down glassware, varied bottle shapes and dated paper clutter. HORSE SIGN panel: faithfully follow the third supplied photo: a tall weathered four-post wood roadside sign structure shaped like a little roofed pavilion, broad brown wood-shingle hipped roof, a weathered white horse STATUE standing on top facing right, and an aged cream changeable-letter board beneath reading DELI MENU with indistinct smaller marks. Include the small attached display boxes at its base and grey street/utility lines. Do not substitute a generic pub facade for the horse-topped sign, and do not invent readable prices or opening hours.\nKeep the board title and labels legible, with a concise footer USER PHOTO REFERENCES / PERIOD DRESSING DRAFT. The source photos' capture dates are not established by their screenshot filenames. They guide visible furniture, color and clutter; exact1990sappearance remains unverified. Keep all margins clean but the depicted room dense, cheap, worn and specific to the user's references. Do not reproduce screenshot controls, search icons, watermarks or photo borders.",
+          "reference_images_supplied": true,
+          "references": [
+            "User screenshot: Screenshot 2026-12-19 at 19.30.08.webp (wide interior)",
+            "User screenshot: Screenshot 2026-12-19 at 19.30.14.webp (bar/chair/light detail)",
+            "User screenshot: Screenshot 2026-12-19 at 19.30.23.webp (horse sign)",
+            "Previous original White Horse board; frame/style reference only"
+          ]
         }
       ],
-      "source_notes": "Latina Restaurant & Pizzeria at1370W Bristol Rd is a nearby period-established restaurant with a bar and documented GM-area relationship; it is a contextual reference only.",
+      "source_notes": "Primary visual direction is Sean's three supplied screenshots: chipped black spindle chairs/red vinyl seat pads, flat rust-brown floor, close dark tables, dense warm twinkle lights, cluttered mirrored back-bar and horse-topped shingled roadside sign. Underlying photo dates are unknown; screenshot filenames do not establish capture dates. Room interpretation, generic characters, CRT substitutions and period dressing remain fictional. Earlier clean/rustic first pass is superseded.",
       "sources": [
         {
-          "title": "Latina official site",
-          "url": "https://www.latinarestaurant.com/",
-          "retrieved_on": "2026-12-19",
-          "source_date": "undated current page",
-          "supports": "Official site identifies1370WestBristolRoad, a1967 tradition, and a sports bar. Its current hours begin11am; it describes remodeled space, so current appearance is not period evidence."
+          "title": "Sean's three visual correction references",
+          "supplied_on": "2026-12-19",
+          "capture_dates": "unknown",
+          "source": "User-provided interior, bar-detail and horse-sign screenshots; not redistributed in repository.",
+          "supports": "Primary color/furniture/floor/twinkle-light density/sign shapes. These references supersede the simplified clean/rustic interpretation."
         },
         {
-          "title": "Latina’s, a food family, for Flint families — Jake Carah, Flintside",
-          "url": "https://flintside.com/latina-restaurantand-pizzeria/",
-          "source_date": "2017-06-17",
-          "supports": "Original owner interview dates opening on Bristol Road toValentine'sDay1967 and records subsequent decor changes; later photographs do not authenticate1989 furnishings."
+          "title": "Tourism venue listing",
+          "url": "https://www.exploreflintandgenesee.org/listing/white-horse-tavern/215/",
+          "supports": "White Horse Tavern at621W Court St."
         },
         {
-          "title": "Brookings2020 article carrying Reuters/Brian Snyder photograph",
-          "url": "https://www.brookings.edu/articles/covid-19-will-upend-retail-but-there-are-steps-we-can-take-to-save-it/",
-          "source_date": "2020-03-24",
-          "photo_date": "2019-10-09",
-          "supports": "Caption identifies bartender JeanneBonner behind Latina's bar near GMFlintTruckAssembly during the2019 strike. This supplies a social/geographic connection and a dated later bar-image lead; no photograph is copied into the art."
+          "title": "Cheryl Dennison / My City profile",
+          "date": "2013-09-01",
+          "url": "https://www.mycitymag.com/white-horse-tavern-four-decades-of-friendly-fare/",
+          "supports": "Retrospective Court St history from1973, factory-shift connection and7am breakfast service then; not1989hours proof."
+        },
+        {
+          "title": "Oldest capture at checked Ann Arbor St viewpoint",
+          "date": "August 2008",
+          "pano_id": "1-EDJ1tdzwnY-oqRQ4psgQ",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=1-EDJ1tdzwnY-oqRQ4psgQ&heading=61.94&pitch=0",
+          "supports": "Low brick frontage, broad shingle roof, front projections and red entry."
+        },
+        {
+          "title": "Wioleta Colby / Google Maps interior photo",
+          "date": "September 2025",
+          "url": "https://www.google.com/maps/search/?api=1&query=White+Horse+Tavern%2C+621+W+Court+St%2C+Flint",
+          "supports": "Viewed timber ceiling/braces, hanging lights, mirrored back-bar and dark red-seat chairs; later appearance only."
         }
-      ]
+      ],
+      "unresolved": [
+        "Exact1990sinterior/lettering and period opening hours unverified.",
+        "Room arrangement is not a measured floor plan.",
+        "2013 article text read; referenced image URL returned404 and was not used as a viewed interior source."
+      ],
+      "initial_pass_sha": "a02075577db0bcb338c5121365a3c6d8b6cf3e4b",
+      "location_palette": {
+        "ceiling": "near-black olive/brown",
+        "chairs": "chipped black lacquer with tan exposed edges",
+        "seats": "dull red vinyl",
+        "floor": "flat matte rust/reddish-brown",
+        "tables": "scratched glossy black",
+        "lights": "dense tiny warm-white/yellow bulbs and dirty gold/green bar light"
+      }
     }
   ],
   "archived_studies": [
@@ -243,6 +279,11 @@
       "path": "art/boards/archive/07-blue-collar-market.png",
       "provenance": "art/boards/archive/blue-collar-provenance.json",
       "reason": "Sean changed selected store to Super-K."
+    },
+    {
+      "path": "art/boards/archive/08-morning-bar.png",
+      "provenance": "art/boards/archive/morning-bar-provenance.json",
+      "reason": "Sean selected White Horse Tavern as the morning bar basis."
     }
   ]
 }

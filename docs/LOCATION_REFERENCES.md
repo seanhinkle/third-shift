@@ -76,6 +76,20 @@ The [nine-board set](../art/boards/README.md) now records the overall mood and e
 
 No 1990s exact-site Capitol photo was retrieved. Joseph Dennis's [Capitol banquet-room mural photograph](https://www.flickr.com/photos/jhdennis/8494062964/) is explicitly taken 15 February 2013. Its 1992–1996 Buick subject is not proof of the mural's installation date. Earlier archive leads remain unviewed: they do not upgrade this photo into period evidence.
 
-For the proposed morning bar, [Latina](https://www.latinarestaurant.com/) at 1370 W Bristol supplies local context; a [2017 owner interview](https://flintside.com/latina-restaurantand-pizzeria/) dates its opening to 1967. Later bar imagery and current hours do not authenticate a 1990s interior or early-morning service. The [bar board](../art/boards/08-morning-bar.png) is explicitly fictional, with no named staff or exact venue portrait.
+Sean subsequently selected White Horse Tavern for the morning bar, replacing the generic/Latina-context study. The earlier [bar board/source record](../art/boards/archive/morning-bar-provenance.json) is preserved in the archive; the current venue and reference dates are below.
 
 **Factory frontage:** the earliest capture in the checked Van Slyke viewpoint was **September 2008**. It shows broad low buff/beige wings, brick lower wall, rooftop vents and chain-link fencing. The rounded entrance is outside that checked view, so its earlier appearance remains unverified. [Open the factory panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=5ET-43AaYzl116PHacRbEQ&heading=262.83&pitch=0).
+
+## Selected morning bar — White Horse Tavern
+
+Sean chose **White Horse Tavern, 621 W Court St, Flint**, as the basis for the morning bar. The [tourism listing](https://www.exploreflintandgenesee.org/listing/white-horse-tavern/215/) and live Maps listing identify the venue. Cheryl Dennison's [September 2013 profile](https://www.mycitymag.com/white-horse-tavern-four-decades-of-friendly-fare/) dates the Court Street location to 1973, discusses its connection with factory shifts, and records breakfast service from 7 a.m. then. This is retrospective reporting and later hours evidence, not a retrieved 1989 advertisement.
+
+The checked [Ann Arbor Street panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=1-EDJ1tdzwnY-oqRQ4psgQ&heading=61.94&pitch=0) offers **August 2008** as its oldest capture. Visible forms include the low brick frontage, broad weathered shingle roof, two small front projections and red central entrance. Other offered dates were June 2011, October 2015, October 2018, July 2019, February 2022 and June 2025.
+
+The interior reference actually viewed was Wioleta Colby's [Google Maps photograph](https://www.google.com/maps/search/?api=1&query=White+Horse+Tavern%2C+621+W+Court+St%2C+Flint) captioned **September 2025**: low timber ceiling, heavy braces/posts, warm lantern-like lights, mirrored bottles/glassware and dark chairs with red seats. Modern screens and machines do not become period props. The board's simplified room arrangement, generic workers, morning weather and habit props are fictional interpretation; exact 1990s lettering, interior arrangement and morning hours remain unverified. The 2013 article's image link returned a 404 and was not used as a viewed interior reference.
+
+The [new White Horse board](../art/boards/08-white-horse.png) labels the August 2008 exterior and September 2025 interior references directly. Sean approved the corrected photo-led appearance; it remains art direction, not a final background or exact historical reconstruction.
+
+### Sean's visual correction
+
+After the first White Horse study, Sean supplied three screenshots and specified the missing dive-bar character: match the chipped black spindle chairs/red pads, rust-brown floor, crowded dark tables, dense twinkle lights and horse-topped roadside sign. These supplied photos now govern the board's colors, furnishings and clutter. Their capture dates are unknown; the dates in the screenshot filenames are not historical evidence. The new original drawing adapts modern screens to CRT-style period props and uses generic figures. The clean rustic first pass is superseded; no source screenshot is copied into the repository.
