@@ -49,6 +49,23 @@ def pixel_is(image, point, expected, label):
         raise AssertionError(f"Expected {label} at {point}; got {image.getpixel(point)}")
 
 
+def save_warning_pixels(image):
+    # This footer region contains only the save status, outside the New Game
+    # button and the stat-effect labels. A successful write must not show LOW.
+    low = (220, 139, 103)
+    return sum(max(abs(a - b) for a, b in zip(image.getpixel((x, y)), low)) <= 3
+               for y in range(489, 529) for x in range(566, 777))
+
+
+def checkpoint_saved(page, image, phase):
+    saved = page.evaluate("JSON.parse(localStorage.getItem('third-shift:user://third_shift_m2.json'))")
+    if not isinstance(saved, dict) or saved.get("phase") != phase:
+        raise AssertionError(f"Expected a persisted checkpoint in phase {phase}; got {saved}")
+    if save_warning_pixels(image) > 2:
+        raise AssertionError("A saved checkpoint incorrectly displays a save-failure warning")
+    print(f"Verified checkpoint data and successful save feedback for phase {phase}", flush=True)
+
+
 server = subprocess.Popen([sys.executable, str(ROOT / "tools" / "serve_web.py"),
                            "--directory", str(ROOT / "build" / "web"), "--port", "8765", "--no-browser"],
                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -80,9 +97,11 @@ try:
         home = capture(page, "00-home")
         page.keyboard.press("2")  # Coffee and cigarette.
         commute = capture(page, "00-commute")
+        checkpoint_saved(page, commute, 1)
         changed(home, commute, (22, 125, 545, 392), "preparation leads to the commute", 1000)
         page.keyboard.press("1")  # Diner.
         diner = capture(page, "00-diner")
+        checkpoint_saved(page, diner, 2)
         changed(commute, diner, (22, 125, 545, 392), "optional diner stop", 1000)
         page.keyboard.press("1")  # Breakfast and waitress response, then the plant.
         ready = capture(page, "01-clock-in")
@@ -148,12 +167,14 @@ try:
         pixel_is(results, (240, 103), (197, 160, 68), "results panel")
         page.keyboard.press("Enter")
         morning = capture(page, "14-morning")
+        checkpoint_saved(page, morning, 4)
         changed(results, morning, (235, 125, 725, 435), "acknowledging the shift opens morning choices", 1000)
         page.keyboard.press("1")  # Home.
         bedroom = capture(page, "15-bedroom")
         changed(morning, bedroom, (22, 125, 545, 392), "going home leads to the bedroom", 1000)
         page.keyboard.press("1")  # Daytime sleep.
         next_day = capture(page, "16-next-evening")
+        checkpoint_saved(page, next_day, 0)
         changed(home, next_day, (35, 44, 450, 64), "sleep advances the day", 5)
         page.reload(wait_until="networkidle")
         page.locator("#status").wait_for(state="detached", timeout=90000)
@@ -168,6 +189,29 @@ try:
         restarted = capture(page, "14-restarted")
         if restarted.crop((685, 112, 785, 155)).tobytes() != work.crop((685, 112, 785, 155)).tobytes():
             raise AssertionError("The next shift did not restore the zero-output display")
+        # A separate, fresh context denies only this game's checkpoint writes.
+        # Genuine storage failure must still show a warning after the fix.
+        blocked = browser.new_page(viewport={"width": 960, "height": 540}, device_scale_factor=1)
+        blocked.on("pageerror", lambda error: errors.append(str(error)))
+        blocked.add_init_script("""(() => {
+            const original = Storage.prototype.setItem;
+            Storage.prototype.setItem = function(key, value) {
+                if (String(key).startsWith('third-shift:')) {
+                    throw new DOMException('Test storage denial', 'QuotaExceededError');
+                }
+                return original.call(this, key, value);
+            };
+        })();""")
+        blocked.goto("http://127.0.0.1:8765/", wait_until="networkidle")
+        blocked.locator("#status").wait_for(state="detached", timeout=90000)
+        blocked.wait_for_timeout(500)
+        blocked.keyboard.press("3")
+        failed_save = capture(blocked, "18-storage-denied")
+        if save_warning_pixels(failed_save) <= 2:
+            raise AssertionError("Denied checkpoint writes did not show a failure warning")
+        if blocked.evaluate("localStorage.getItem('third-shift:user://third_shift_m2.json')") is not None:
+            raise AssertionError("The denied-storage fixture unexpectedly wrote a checkpoint")
+        print("Verified genuine storage failure is still reported", flush=True)
         browser.close()
     if errors:
         raise AssertionError("Web runtime errors:\n" + "\n".join(errors))

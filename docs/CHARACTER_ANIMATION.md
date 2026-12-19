@@ -56,6 +56,8 @@ godot --headless --path . --script res://tests/test_character_animation.gd
 
 The focused checks cover frame-rate agreement, safe state requests, single-shot interruption/return, leftover time, independent clocks/materials, face/atlas bounds, cast bindings, speech timeout, reduced motion, actual diner/morning integration, focus/pause behavior and isolation from campaign data. Run the existing four gameplay suites too, as documented in the root README. The GitHub playtest workflow includes the animation checks.
 
+Browser visual review also exposed a misleading save-failure status despite successful reload. The bridge now returns explicit text acknowledgments after reading back the written snapshot. The browser walkthrough checks checkpoint data and matching success feedback at four phases, plus a separate context with denied storage to preserve the genuine failure warning. The saved data format is unchanged.
+
 For native visual review on a machine with a rendering display:
 
 ```sh
