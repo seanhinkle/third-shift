@@ -4,7 +4,7 @@
 
 Sean confirmed: **timeless, with a late-1980s/early-1990s feel; Flint is already in decline, but the plant still functions.** He approved the first three studies as the visual baseline, then approved the modest-house exterior and kitchen studies.
 
-The emotional target is a familiar place continuing to work while the surrounding city gradually thins out. The plant is staffed, loud, repetitive, and necessary. Outside it, wear accumulates. Coffee, coworkers, the diner, and smoke breaks provide familiarity and dry humor.
+The emotional target is grim, exhausted routine in a functioning plant. Sean's crew includes widespread drinking on shift, hangovers and people mentally checking out. The factory stays loud and repetitive while workers wear down. Familiar places accumulate stale smoke, spilled coffee, worn clothing and repeated small neglects. Humor is bitter, muttered and absurd.
 
 Art-direction role: ChatGPT/Codex subagent flint_art_direction, coordinated through [task #4](https://github.com/seanhinkle/third-shift/issues/4). This role owns visual research, this brief, and art/**. Runtime code remains with Claude; the playtest documents remain with Gemini.
 
@@ -23,9 +23,9 @@ The current Engine Operations building opened in **2002**, according to GM. It i
 
 - **Decline through accumulated wear:** patched asphalt, faded parking stripes, repaired brickwork, mismatched paint, sun-faded signs, empty shopfronts and fenced gaps along the wider route.
 - **An operating plant:** occupied parking spaces, warm entrance windows, workers with lunchboxes, maintained equipment, ongoing production, fresh repairs over older surfaces.
-- **Human warmth:** thermoses, coffee cups, coat hooks, paperback books, cassette radios, softball photographs and handwritten notices.
+- **Habit and neglect:** stained thermoses, ring-marked cups, crowded ashtrays, work clothes left on hooks, hidden bottles, cassette radios, faded photographs and notices nobody has taken down. These are fictional art-direction choices.
 - **Scale and repetition:** long walls, repeated fixtures, overhead trusses, a line that keeps arriving. Make the worker's small area of control feel clear and finite.
-- **Quiet unease:** ordinary places seen at the wrong hour, the flat morning light after a shift, the same route taken again.
+- **Oppressive repetition:** ordinary places seen at the wrong hour, flat morning light on tired faces, the same route taken again, and pauses that offer brief relief before another stretch of work.
 
 The night sky, wet pavement, predawn haze and seasonal atmosphere in the studies are artistic choices. The principal exterior reference is a sunny modern photograph.
 
@@ -78,7 +78,7 @@ A starting palette, not a hard engine-wide colour limit:
 | Ember | #B65C3B | Small warm accents |
 | Morning mist | #A6B1B4 | Predawn and morning air |
 
-Evening can carry muted mauve; overnight is deep blue and practical amber; the factory remains fluorescent and brighter than the outdoors; morning becomes flat blue-grey. The diner is the warmest social space.
+Evening can carry muted mauve; overnight is deep blue and practical amber; the factory remains fluorescent and brighter than the outdoors; morning becomes flat blue-grey. The diner has the warmest bulbs, lighting tired faces, smoke haze and greasy surfaces. The color can feel habitual and stale.
 
 ## Pixel-art and composition rules
 
@@ -108,7 +108,7 @@ The engine cover, four bolt positions, gloves, yellow fixture and air tool estab
 
 ![Factory workers on a quiet smoke break before dawn](../art/concepts/03-smoke-break.png)
 
-An amber side-door light and cigarette ember bring warmth to the cold lot. Coworkers and the running factory preserve ordinary social life. Dialogue can sit over this scene later.
+An amber side-door light and cigarette ember cut through the cold lot. Hunched postures, long silences, slurred remarks and bitter jokes can carry the scene. The running factory keeps the next stretch of work present. These character details are the current creative direction; the approved study remains a composition reference.
 
 ### 4. Worker's house
 
