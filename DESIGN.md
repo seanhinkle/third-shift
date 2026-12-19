@@ -8,12 +8,23 @@ This section records the game Sean described. Detailed numbers, employer, diner 
 
 - Flint, Michigan; a car plant; the player works an assembly line on third shift.
 - Timeless with a late-1980s/early-1990s feel. Flint is already in decline, but the plant still functions.
+- Ongoing industrial decline is a central theme: plants closing, jobs disappearing, layoffs, reduced shifts and a town losing opportunities.
 - The worker lives in a modest detached house: cheap and worn, with dated finishes, but structurally intact and serviceable. Ownership or rental status remains open.
 - Pixel art, with Papers, Please as a visual reference for restrained presentation and readable work interactions.
 - Grim factory life: widespread drinking at work, hangovers, fatigue, emotional numbness and corner-cutting. Production continues while workers wear down.
 - Bitter, strange and often bleak humor. Injuries, routine and pressure to keep the line moving belong to the same everyday world. Supernatural elements remain unspecified.
 
 Sean's tone clarification: drinking on shift is central to his intended portrayal of the crew, and he wants the game to be grim. Character writing should foreground damaged habits, detachment and the cost of getting through another shift. Specific drinking mechanics, individual backstories and new incidents remain to be designed.
+
+### Decline across repeated shifts
+
+Sean wants the sense that everything is going downhill to run through the game. The player's plant operates at the start while closures and job losses reshape the wider area. The daily route, work routine and familiar faces should carry that deterioration as later content develops.
+
+Possible expressions are fictional proposals: closure rumors becoming notices, work moving elsewhere, a coworker removed from the roster, emptier parking lots, and businesses along the route shutting their doors. The diner and smoke-break conversations can pick up the same news from different angles. Specific characters, closures, causes and dates remain open.
+
+Promotions, money and upgrades can still improve the player's immediate circumstances. They take place inside a shrinking world, with the security of the job and the future increasingly uncertain. Choices retain their local consequences; personal output does not determine the fate of the whole city.
+
+The pace of decline and its role in endings remain to be designed. A short demo can reveal an already ongoing downturn through a few changing details. This is narrative direction for upcoming content.
 
 ### Daily loop
 

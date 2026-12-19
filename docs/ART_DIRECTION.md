@@ -19,6 +19,12 @@ Art-direction role: ChatGPT/Codex subagent flint_art_direction, coordinated thro
 
 The current Engine Operations building opened in **2002**, according to GM. It is not a literal late-1980s/early-1990s location. Our factory is a fictional local composite. Modern pictures inform material and spatial relationships; they do not prove an exact historical layout.
 
+## Decline across repeated visits
+
+Sean wants plant closures and disappearing jobs to be felt throughout the game. As narrative content develops, familiar views can carry small changes: fewer occupied parking spaces, an unlit wing, a closure notice, an empty storefront or a sign left up after the business has gone. These are proposed fictional story cues, not documented changes to the photographed facilities.
+
+Keep the player's operating plant and the approved intact, worn house legible. The wider route can lose activity while production continues at the player's station. Reusing the same composition lets a small absence register. Exact locations, timing and closure outcomes remain open; the approved studies establish the initial visual baseline.
+
 ## Atmosphere
 
 - **Decline through accumulated wear:** patched asphalt, faded parking stripes, repaired brickwork, mismatched paint, sun-faded signs, empty shopfronts and fenced gaps along the wider route.

@@ -16,7 +16,7 @@ Wake in the evening, make choices about food, coffee and cigarettes, visit a 24/
 
 The assembly minigame measures volume and accuracy. Production volume is the main priority; strong output plus strong accuracy earns an additional bonus. Smoke breaks improve focus and provide brief character dialogue.
 
-Money, upgrades, promotions, relationships, accidents, and branching endings develop across repeated shifts. Most planned endings involve an early death. The tone is grim: widespread drinking on shift, hangovers, exhaustion, corner-cutting, bitter humor and growing unease. The plant keeps producing while people wear down.
+Money, upgrades, promotions, relationships, accidents, and branching endings develop across repeated shifts. Most planned endings involve an early death. The tone is grim: widespread drinking on shift, hangovers, exhaustion, corner-cutting, bitter humor and growing unease. The plant keeps producing while people wear down. Plant closures, layoffs and disappearing jobs are central story themes for future content: personal progress happens inside a town with shrinking opportunities.
 
 ## Project documents
 
