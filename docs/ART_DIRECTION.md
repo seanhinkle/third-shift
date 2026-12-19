@@ -128,6 +128,14 @@ A compact intact home with a tired awning, small stoop, narrow drive, rear garag
 
 Coffee, food and an ashtray can support the pre-work choices. The room has working appliances, dated surfaces and familiar everyday clutter.
 
+## Character direction - first pass
+
+Sean requested a mix of Black and white people, with a more mixed factory cast. The waitress and bartender are white; the waitress is in her 50s, constantly smoking and warmly talkative in a nice Midwestern way. A similar bartender manner is permitted. The [nine character sheets](../art/characters/README.md) propose distinct hair, faces, builds, work clothes, expressions and props for the player, two service characters, four line coworkers, foreman and fictional Super-K clerk.
+
+All nine sheets are drafts. Their names, exact ages, individual worker casting and the bartender being a woman are first-pass proposals. The factory group has three Black and three white people including player and foreman. Patty's brown/grey perm, cream blouse and maroon apron contrast with Joan's blonde bob, heavier silhouette and burgundy plaid. Keep tired warmth, cigarette habits and cheap worn clothes readable. Later acting should carry the established grim shift-drinking, hangover and detachment direction.
+
+These are large original concept sheets, not finished native-grid sprites or real employee portraits. Redraw selected designs on the game's eventual consistent pixel grid. Earlier generic people in location studies remain placeholders. [Prompts and cast metadata](../art/characters/prompts-and-cast.json) separate user constraints from proposals. No runtime or story implementation is part of this pass.
+
 ## Source and provenance notes
 
 Only the original generated studies are stored in art/concepts/. The research photographs are linked as references.
