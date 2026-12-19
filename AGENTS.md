@@ -28,6 +28,7 @@ The role names in issues are agent assignments, not GitHub user-account assignme
 - Keep the first implementation small. Add infrastructure only when the current task needs it. M2 daily model owns persistent stats and pay; the original M1 shift model owns the assembly clock and scoring. Keep settlement exactly once and use safe phase-level saves.
 - Track production and accuracy separately. Production is primary; the quality bonus requires the production target as well as a quality threshold.
 - Use the confirmed timeless late-1980s/early-1990s Flint feel: decline around a functioning plant. Read docs/ART_DIRECTION.md for visual work.
+- Make ongoing industrial decline a central story pressure: plants closing, jobs disappearing, layoffs and shrinking local opportunities. Show it through the repeated routine as later content develops. Personal pay/progression offers immediate benefits within an increasingly insecure world; specific closure beats and outcomes remain open.
 - Follow Sean's grim workplace direction: widespread drinking on shift, hangovers, fatigue, emotional checkout, corner-cutting and bitter, absurd humor. Production continues while people wear down. This creative direction governs character portrayal and how research becomes game material; see DESIGN.md.
 - The worker's home is a modest detached house with cheap, worn finishes and a functioning structure. Use the approved house/kitchen studies for visual work.
 - Maintain the overnight chronology: evening preparation, overnight work, morning after-work choices, daytime sleep.

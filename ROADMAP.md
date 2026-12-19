@@ -43,11 +43,13 @@ Exit condition: play two or more complete days, confirm savings and stats carry 
 - Changing diner interactions.
 - One purchasable upgrade and a small promotion step.
 - One scripted workplace event.
+- Introduce the decline arc through changing notices, rosters or route details connected to plant closures and disappearing jobs; concrete beats remain proposals.
 - A short ending or consequence that demonstrates the direction.
 
 ## M4: expand content and presentation
 
 - More conversations, upgrades, and branching outcomes.
+- Develop the regional decline arc: closures, layoffs, shrinking opportunities and consequences that alter familiar routines. Exact pacing and outcomes remain open.
 - Long-term health and work pressure.
 - Accident events and multiple endings.
 - Consistent pixel art, sound, and accessibility settings.
