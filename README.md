@@ -22,6 +22,7 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 
 - [Design brief](DESIGN.md): Sean's concept and clearly marked prototype assumptions.
 - [Roadmap](ROADMAP.md): small, playable milestones.
+- [Character designs](art/characters/README.md): nine first-pass cast sheets with views, expressions, props and proposed names.
 - [Location boards and mood board](art/boards/README.md): nine visual boards with dated references and prompt provenance.
 - [Art direction](docs/ART_DIRECTION.md): Flint references, the confirmed era, palette, and five approved concept studies.
 - [Diner and party-store references](docs/LOCATION_REFERENCES.md): period evidence, photo dates, two draft concepts, and proposed next art tasks.

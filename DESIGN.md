@@ -40,6 +40,12 @@ The pace of decline and its role in endings remain to be designed. A short demo 
 
 The diner waitress should support many different interactions. Sean will expand those conversations and the after-work choices later.
 
+### Character casting
+
+Sean requested a mixed Black and white cast, with the factory workers more mixed. The diner waitress and bartender are white. The waitress is in her 50s, smokes cigarettes constantly and is warmly talkative in a familiar Midwestern way. The bartender can have a similar manner.
+
+The [first character-design pass](art/characters/README.md) proposes nine people: player, waitress, bartender, four line coworkers, foreman and fictional Super-K clerk. Names, exact ages, the bartender being a woman, individual appearances and the future foreman role remain proposals. All sheets are drafts awaiting Sean's feedback; no personal backstories, runtime portraits or new dialogue are established.
+
 ### Main assembly task
 
 The player bolts an engine part onto another component as work arrives at the station.

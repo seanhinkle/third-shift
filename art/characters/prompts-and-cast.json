@@ -1,0 +1,306 @@
+{
+  "title": "Third Shift - first character design pass",
+  "prepared": "2026-12-19",
+  "status": "All nine sheets are drafts. No character appearance approval is implied by earlier location approvals.",
+  "generation_tool": "OpenAI built-in image generation",
+  "reference_basis": [
+    "Sean's casting request in the originating development conversation",
+    "Project Flint art direction and approved location palette",
+    "Original fictional character designs; no real person/photo likeness or employee photograph used"
+  ],
+  "confirmed_casting": [
+    "Mixed Black and white cast, with factory workers more mixed",
+    "White diner waitress and white bartender",
+    "Waitress in her 50s, constantly smoking, warmly talkative in a nice Midwestern way",
+    "Bartender can be similar"
+  ],
+  "proposal_notes": [
+    "Working names, exact ages, individual worker details and the bartender being a woman are proposals",
+    "Player has no fixed personal name; foreman is a proposed future role",
+    "Super-K clerk is fictional and does not portray a real owner or employee",
+    "Personal backstories, individual drinking habits, dialogue and final native pixel grid remain open"
+  ],
+  "cast_counts": {
+    "total": 9,
+    "Black": 4,
+    "White": 5,
+    "factory_including_player_and_foreman": {
+      "Black": 3,
+      "White": 3
+    }
+  },
+  "sheet_contents": [
+    "Three full-body views",
+    "Three expression portraits",
+    "Props",
+    "Local skin/clothing swatches"
+  ],
+  "production_status": "Large concept sheets with generated texture/scale differences; redraw selected designs on a consistent game pixel grid before runtime use",
+  "characters": [
+    {
+      "id": "player",
+      "working_name": "Player",
+      "role": "Player line worker",
+      "proposed_age": 38,
+      "proposed_race": "White",
+      "proposed_gender": "man",
+      "status": "draft - awaiting Sean's creative feedback",
+      "user_constraints": [
+        "Contributes to the requested mixed Black/white cast"
+      ],
+      "design": "Average height, stocky build, pale weathered skin, messy short dark curly hair, scruffy dark moustache/stubble, heavy tired eyes. Worn navy work jacket over dull grey shirt, faded blue jeans, scuffed brown work boots, plain steel lunch pail. Preserve the familiar dark-haired worker from the location studies. Slumped shoulders and economical gestures. No fixed personal name.",
+      "expression_portraits": [
+        "Neutral tired",
+        "Dry half-smile",
+        "Worn out"
+      ],
+      "props": "Metal lunch pail, dented thermos, work gloves and cigarette.",
+      "local_color_notes": "pale weathered skin, dark brown hair, navy jacket, grey shirt, faded denim, brown boots",
+      "file": "01-player.png",
+      "dimensions": {
+        "width": 1568,
+        "height": 1003
+      },
+      "size_bytes": 1751596,
+      "git_blob_sha": "47f30f491a16387bf7bb257ca65dc3816b6d217a",
+      "sha256": "743bf5bc07b34e2c7f18ea67798f09c06f14c12a71c9ee3c2c3ed39e5b4d874e",
+      "generation_prompt": "Create an original wide16:9 CHARACTER DESIGN SHEET for THIRD SHIFT, a grim pixel-art life sim set around a working Flint Michigan auto plant, with a timeless late1980s/early1990s feel. Use the same restrained charcoal/buff editorial board family as the location studies. Large clear title and small DRAFT tag. A proper character-art sheet, not a poster or environment scene: left~60percent has three separate unclipped full-body views on one baseline (large front three-quarter pose, smaller side/profile, smaller back view). Right column has three large expression head portraits with short legible labels. A lower strip shows 3or4 useful props and skin/clothing swatches. Keep hands/feet fully visible and consistent costume across views; no merged duplicate limbs. Light plain charcoal/grey panel backdrop makes silhouettes legible. Original carefully authored crisp chunky pixel clusters, hard edges, flat2or3tone shading, restrained dithering and readable 2D game forms, not smooth painting, glossy3D, anime or chibi. Human adult proportions. All characters are fictional and no real person/photo likeness is targeted. Familiar worn ordinary clothes, tired posture and years of routine. Broad base colors coal#1B2028 steel#35454D shopgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, adding distinct natural skin/hair tones. Keep dark skin clearly readable rather than washing it pale. No brand logos, modern phones, flat-screen devices, fashionable current workwear, fantasy/horror anatomy, gore or explanatory blocks of tiny generated text. Names are provisional: footer WORKING NAME / CHARACTER DIRECTION DRAFT. Exact age and role can be a short subtitle. Keep faces distinct, expressive and reproducible by a future pixel artist. \nTITLE: PLAYER / LINE WORKER. AGE 38. CHARACTER: a White man.\nDESIGN: Average height, stocky build, pale weathered skin, messy short dark curly hair, scruffy dark moustache/stubble, heavy tired eyes. Worn navy work jacket over dull grey shirt, faded blue jeans, scuffed brown work boots, plain steel lunch pail. Preserve the familiar dark-haired worker from the location studies. Slumped shoulders and economical gestures. No fixed personal name.\nEXPRESSION PORTRAITS: Neutral tired / Dry half-smile / Worn out. Make the differences clear and the person consistently recognizable.\nPROPS: Metal lunch pail, dented thermos, work gloves and cigarette.\nLOCAL COLOR NOTES: pale weathered skin, dark brown hair, navy jacket, grey shirt, faded denim, brown boots.\nDo not add an environment scene or long dialogue text. This is a practical multi-view concept sheet; user-confirmed traits should read at a glance."
+    },
+    {
+      "id": "patty",
+      "working_name": "Patty",
+      "role": "Diner waitress",
+      "proposed_age": 55,
+      "proposed_race": "White",
+      "proposed_gender": "woman",
+      "status": "draft - awaiting Sean's creative feedback",
+      "user_constraints": [
+        "White woman",
+        "In her 50s",
+        "Constant cigarette habit",
+        "Warmly talkative Midwestern manner"
+      ],
+      "design": "Average height, softly built and a little stooped, white woman unmistakably in her mid50s. Light weathered skin with crow's feet and smile lines; short brown permed bob, grey at the temples. Kind alert eyes, warm conversational half-smile, not a stern scowl. Faded cream short-sleeve collared work blouse, worn maroon waist apron with pockets, dark practical trousers and off-white comfortable work shoes. Cigarette is part of her normal idle pose: in hand or at corner of mouth with a thin wisp. She pours coffee while carrying on a friendly story, one free hand gesturing toward a chair. Familiar nice Midwestern conversational warmth, grounded and tired rather than sugary/perky. Render smoker wear and age without making her grotesque or cruel.",
+      "expression_portraits": [
+        "Warm greeting",
+        "Mid-story smile",
+        "Tired but kind"
+      ],
+      "props": "Glass diner coffee pot, ceramic mug, unbranded soft cigarette pack/lighter, crowded small ashtray. Every main pose should show the cigarette habit naturally.",
+      "local_color_notes": "weathered fair skin, brown/grey perm, cream blouse, faded maroon apron, dark trousers",
+      "file": "02-patty-waitress.png",
+      "dimensions": {
+        "width": 1581,
+        "height": 995
+      },
+      "size_bytes": 1819086,
+      "git_blob_sha": "9c5b3ce00bb34a51d810d4de925cf1d1bc5723e8",
+      "sha256": "11acdbefa22953ff0dbe021cb6cf8d0eefcffe3b3210978a294cbe3ba1cced4a",
+      "generation_prompt": "Create an original wide16:9 CHARACTER DESIGN SHEET for THIRD SHIFT, a grim pixel-art life sim set around a working Flint Michigan auto plant, with a timeless late1980s/early1990s feel. Use the same restrained charcoal/buff editorial board family as the location studies. Large clear title and small DRAFT tag. A proper character-art sheet, not a poster or environment scene: left~60percent has three separate unclipped full-body views on one baseline (large front three-quarter pose, smaller side/profile, smaller back view). Right column has three large expression head portraits with short legible labels. A lower strip shows 3or4 useful props and skin/clothing swatches. Keep hands/feet fully visible and consistent costume across views; no merged duplicate limbs. Light plain charcoal/grey panel backdrop makes silhouettes legible. Original carefully authored crisp chunky pixel clusters, hard edges, flat2or3tone shading, restrained dithering and readable 2D game forms, not smooth painting, glossy3D, anime or chibi. Human adult proportions. All characters are fictional and no real person/photo likeness is targeted. Familiar worn ordinary clothes, tired posture and years of routine. Broad base colors coal#1B2028 steel#35454D shopgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, adding distinct natural skin/hair tones. Keep dark skin clearly readable rather than washing it pale. No brand logos, modern phones, flat-screen devices, fashionable current workwear, fantasy/horror anatomy, gore or explanatory blocks of tiny generated text. Names are provisional: footer WORKING NAME / CHARACTER DIRECTION DRAFT. Exact age and role can be a short subtitle. Keep faces distinct, expressive and reproducible by a future pixel artist. \nTITLE: PATTY / DINER WAITRESS. AGE 55. CHARACTER: a White woman.\nDESIGN: Average height, softly built and a little stooped, white woman unmistakably in her mid50s. Light weathered skin with crow's feet and smile lines; short brown permed bob, grey at the temples. Kind alert eyes, warm conversational half-smile, not a stern scowl. Faded cream short-sleeve collared work blouse, worn maroon waist apron with pockets, dark practical trousers and off-white comfortable work shoes. Cigarette is part of her normal idle pose: in hand or at corner of mouth with a thin wisp. She pours coffee while carrying on a friendly story, one free hand gesturing toward a chair. Familiar nice Midwestern conversational warmth, grounded and tired rather than sugary/perky. Render smoker wear and age without making her grotesque or cruel.\nEXPRESSION PORTRAITS: Warm greeting / Mid-story smile / Tired but kind. Make the differences clear and the person consistently recognizable.\nPROPS: Glass diner coffee pot, ceramic mug, unbranded soft cigarette pack/lighter, crowded small ashtray. Every main pose should show the cigarette habit naturally.\nLOCAL COLOR NOTES: weathered fair skin, brown/grey perm, cream blouse, faded maroon apron, dark trousers.\nDo not add an environment scene or long dialogue text. This is a practical multi-view concept sheet; user-confirmed traits should read at a glance."
+    },
+    {
+      "id": "joan",
+      "working_name": "Joan",
+      "role": "White Horse bartender",
+      "proposed_age": 58,
+      "proposed_race": "White",
+      "proposed_gender": "woman",
+      "status": "draft - awaiting Sean's creative feedback",
+      "user_constraints": [
+        "White bartender",
+        "A similar manner to the waitress is permitted"
+      ],
+      "design": "Shorter and sturdier/heavier than Patty, white woman in her late50s, round lined face, pale pinkish weathered skin. Short feathery bleached-blonde bob with darker grey roots; small dull gold hoop earrings, chunky plain watch. Amused direct eye contact and a talkative, welcoming but no-nonsense half-smile. Faded black T-shirt under an open worn burgundy/brown plaid overshirt, black jeans and dark practical shoes; a bar towel tucked at hip. Cigarette in habitual hand or mouth, thin smoke. One pose wiping a plain glass while talking, another leaning an elbow at bar height and listening. Distinct from the waitress in face shape, hair color, silhouette and outfit. Refer to the cheap dark White Horse dive-bar world; no real bartender likeness.",
+      "expression_portraits": [
+        "Welcoming look",
+        "Talking with dry wit",
+        "Long-shift face"
+      ],
+      "props": "Plain beer glass, bar towel, ashtray, cigarette/lighter and small key ring.",
+      "local_color_notes": "pinkish fair skin, faded blonde/grey hair, black clothes, dull burgundy plaid, muted gold",
+      "file": "03-joan-bartender.png",
+      "dimensions": {
+        "width": 1568,
+        "height": 1003
+      },
+      "size_bytes": 1687802,
+      "git_blob_sha": "18e59b224c98e42a04bdb33b928207cbe2623811",
+      "sha256": "b9ef9a5156750f9547cd10e3917def3b256b9768e4f712f4243f50389a4a42c1",
+      "generation_prompt": "Create an original wide16:9 CHARACTER DESIGN SHEET for THIRD SHIFT, a grim pixel-art life sim set around a working Flint Michigan auto plant, with a timeless late1980s/early1990s feel. Use the same restrained charcoal/buff editorial board family as the location studies. Large clear title and small DRAFT tag. A proper character-art sheet, not a poster or environment scene: left~60percent has three separate unclipped full-body views on one baseline (large front three-quarter pose, smaller side/profile, smaller back view). Right column has three large expression head portraits with short legible labels. A lower strip shows 3or4 useful props and skin/clothing swatches. Keep hands/feet fully visible and consistent costume across views; no merged duplicate limbs. Light plain charcoal/grey panel backdrop makes silhouettes legible. Original carefully authored crisp chunky pixel clusters, hard edges, flat2or3tone shading, restrained dithering and readable 2D game forms, not smooth painting, glossy3D, anime or chibi. Human adult proportions. All characters are fictional and no real person/photo likeness is targeted. Familiar worn ordinary clothes, tired posture and years of routine. Broad base colors coal#1B2028 steel#35454D shopgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, adding distinct natural skin/hair tones. Keep dark skin clearly readable rather than washing it pale. No brand logos, modern phones, flat-screen devices, fashionable current workwear, fantasy/horror anatomy, gore or explanatory blocks of tiny generated text. Names are provisional: footer WORKING NAME / CHARACTER DIRECTION DRAFT. Exact age and role can be a short subtitle. Keep faces distinct, expressive and reproducible by a future pixel artist. \nTITLE: JOAN / WHITE HORSE BARTENDER. AGE 58. CHARACTER: a White woman.\nDESIGN: Shorter and sturdier/heavier than Patty, white woman in her late50s, round lined face, pale pinkish weathered skin. Short feathery bleached-blonde bob with darker grey roots; small dull gold hoop earrings, chunky plain watch. Amused direct eye contact and a talkative, welcoming but no-nonsense half-smile. Faded black T-shirt under an open worn burgundy/brown plaid overshirt, black jeans and dark practical shoes; a bar towel tucked at hip. Cigarette in habitual hand or mouth, thin smoke. One pose wiping a plain glass while talking, another leaning an elbow at bar height and listening. Distinct from the waitress in face shape, hair color, silhouette and outfit. Refer to the cheap dark White Horse dive-bar world; no real bartender likeness.\nEXPRESSION PORTRAITS: Welcoming look / Talking with dry wit / Long-shift face. Make the differences clear and the person consistently recognizable.\nPROPS: Plain beer glass, bar towel, ashtray, cigarette/lighter and small key ring.\nLOCAL COLOR NOTES: pinkish fair skin, faded blonde/grey hair, black clothes, dull burgundy plaid, muted gold.\nDo not add an environment scene or long dialogue text. This is a practical multi-view concept sheet; user-confirmed traits should read at a glance."
+    },
+    {
+      "id": "leon",
+      "working_name": "Leon",
+      "role": "Line coworker",
+      "proposed_age": 46,
+      "proposed_race": "Black",
+      "proposed_gender": "man",
+      "status": "draft - awaiting Sean's creative feedback",
+      "user_constraints": [
+        "Contributes to the requested mixed Black/white cast"
+      ],
+      "design": "Broad stocky middle-aged Black man with deep warm-brown skin, close-cropped receding black hair, short dark beard with a few grey flecks, heavy-lidded eyes and a broad distinct nose. Faded blue coveralls worn open over a charcoal shirt, sleeves rolled, worn brown boots, work gloves shoved into a pocket. Thick hands, broad shoulders resting low, deadpan tired expression. Pose with a thermos, leaning weight on one leg; casual shrug. Ordinary exhausted worker with dry humor, no swagger or caricature.",
+      "expression_portraits": [
+        "Deadpan",
+        "Dry amused look",
+        "Heavy-eyed fatigue"
+      ],
+      "props": "Dented thermos, work gloves, sockets and a folded timecard.",
+      "local_color_notes": "deep warm-brown skin, black/grey hair, faded navy coveralls, charcoal undershirt, brown boots",
+      "file": "04-leon-line-worker.png",
+      "dimensions": {
+        "width": 1568,
+        "height": 1003
+      },
+      "size_bytes": 1763405,
+      "git_blob_sha": "d11b5e164b46fe758e0fafd414e4d6a5b75d3be0",
+      "sha256": "343374bf4b968d479f8a954c2bbbb49048f1ef9660c572f893e94080ec553eea",
+      "generation_prompt": "Create an original wide16:9 CHARACTER DESIGN SHEET for THIRD SHIFT, a grim pixel-art life sim set around a working Flint Michigan auto plant, with a timeless late1980s/early1990s feel. Use the same restrained charcoal/buff editorial board family as the location studies. Large clear title and small DRAFT tag. A proper character-art sheet, not a poster or environment scene: left~60percent has three separate unclipped full-body views on one baseline (large front three-quarter pose, smaller side/profile, smaller back view). Right column has three large expression head portraits with short legible labels. A lower strip shows 3or4 useful props and skin/clothing swatches. Keep hands/feet fully visible and consistent costume across views; no merged duplicate limbs. Light plain charcoal/grey panel backdrop makes silhouettes legible. Original carefully authored crisp chunky pixel clusters, hard edges, flat2or3tone shading, restrained dithering and readable 2D game forms, not smooth painting, glossy3D, anime or chibi. Human adult proportions. All characters are fictional and no real person/photo likeness is targeted. Familiar worn ordinary clothes, tired posture and years of routine. Broad base colors coal#1B2028 steel#35454D shopgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, adding distinct natural skin/hair tones. Keep dark skin clearly readable rather than washing it pale. No brand logos, modern phones, flat-screen devices, fashionable current workwear, fantasy/horror anatomy, gore or explanatory blocks of tiny generated text. Names are provisional: footer WORKING NAME / CHARACTER DIRECTION DRAFT. Exact age and role can be a short subtitle. Keep faces distinct, expressive and reproducible by a future pixel artist. \nTITLE: LEON / LINE WORKER. AGE 46. CHARACTER: a Black man.\nDESIGN: Broad stocky middle-aged Black man with deep warm-brown skin, close-cropped receding black hair, short dark beard with a few grey flecks, heavy-lidded eyes and a broad distinct nose. Faded blue coveralls worn open over a charcoal shirt, sleeves rolled, worn brown boots, work gloves shoved into a pocket. Thick hands, broad shoulders resting low, deadpan tired expression. Pose with a thermos, leaning weight on one leg; casual shrug. Ordinary exhausted worker with dry humor, no swagger or caricature.\nEXPRESSION PORTRAITS: Deadpan / Dry amused look / Heavy-eyed fatigue. Make the differences clear and the person consistently recognizable.\nPROPS: Dented thermos, work gloves, sockets and a folded timecard.\nLOCAL COLOR NOTES: deep warm-brown skin, black/grey hair, faded navy coveralls, charcoal undershirt, brown boots.\nDo not add an environment scene or long dialogue text. This is a practical multi-view concept sheet; user-confirmed traits should read at a glance."
+    },
+    {
+      "id": "danny",
+      "working_name": "Danny",
+      "role": "Line coworker",
+      "proposed_age": 28,
+      "proposed_race": "White",
+      "proposed_gender": "man",
+      "status": "draft - awaiting Sean's creative feedback",
+      "user_constraints": [
+        "Contributes to the requested mixed Black/white cast"
+      ],
+      "design": "Tall lanky younger white man, pale slightly sallow skin, narrow angular face, sandy-blond short mullet/untidy late80s haircut and faint fair moustache. Oversized washed-out grey work sweatshirt, faded blue work vest, worn jeans and cheap dark work boots; unbranded cap can be an optional prop instead of hiding hair in every view. Slightly hunched restless posture, dark circles, rough-morning fatigue and a sheepish sideways grin. Clothes hang loosely; visually distinct from the stocky dark-haired player.",
+      "expression_portraits": [
+        "Distracted",
+        "Sheepish grin",
+        "Rough morning"
+      ],
+      "props": "Plain paper coffee cup, small lunch bag, cap and earplugs.",
+      "local_color_notes": "pale sallow skin, sandy hair, washed grey shirt, dull blue vest, faded jeans",
+      "file": "05-danny-line-worker.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "size_bytes": 1650573,
+      "git_blob_sha": "5b2156a5c7616ad4e80f9d5abe9ad1ed0ef61ad5",
+      "sha256": "4c51bfcc638398a2ee638fec87deaf5425237a29b76df12bc7df408b7b2641f4",
+      "generation_prompt": "Create an original wide16:9 CHARACTER DESIGN SHEET for THIRD SHIFT, a grim pixel-art life sim set around a working Flint Michigan auto plant, with a timeless late1980s/early1990s feel. Use the same restrained charcoal/buff editorial board family as the location studies. Large clear title and small DRAFT tag. A proper character-art sheet, not a poster or environment scene: left~60percent has three separate unclipped full-body views on one baseline (large front three-quarter pose, smaller side/profile, smaller back view). Right column has three large expression head portraits with short legible labels. A lower strip shows 3or4 useful props and skin/clothing swatches. Keep hands/feet fully visible and consistent costume across views; no merged duplicate limbs. Light plain charcoal/grey panel backdrop makes silhouettes legible. Original carefully authored crisp chunky pixel clusters, hard edges, flat2or3tone shading, restrained dithering and readable 2D game forms, not smooth painting, glossy3D, anime or chibi. Human adult proportions. All characters are fictional and no real person/photo likeness is targeted. Familiar worn ordinary clothes, tired posture and years of routine. Broad base colors coal#1B2028 steel#35454D shopgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, adding distinct natural skin/hair tones. Keep dark skin clearly readable rather than washing it pale. No brand logos, modern phones, flat-screen devices, fashionable current workwear, fantasy/horror anatomy, gore or explanatory blocks of tiny generated text. Names are provisional: footer WORKING NAME / CHARACTER DIRECTION DRAFT. Exact age and role can be a short subtitle. Keep faces distinct, expressive and reproducible by a future pixel artist. \nTITLE: DANNY / LINE WORKER. AGE 28. CHARACTER: a White man.\nDESIGN: Tall lanky younger white man, pale slightly sallow skin, narrow angular face, sandy-blond short mullet/untidy late80s haircut and faint fair moustache. Oversized washed-out grey work sweatshirt, faded blue work vest, worn jeans and cheap dark work boots; unbranded cap can be an optional prop instead of hiding hair in every view. Slightly hunched restless posture, dark circles, rough-morning fatigue and a sheepish sideways grin. Clothes hang loosely; visually distinct from the stocky dark-haired player.\nEXPRESSION PORTRAITS: Distracted / Sheepish grin / Rough morning. Make the differences clear and the person consistently recognizable.\nPROPS: Plain paper coffee cup, small lunch bag, cap and earplugs.\nLOCAL COLOR NOTES: pale sallow skin, sandy hair, washed grey shirt, dull blue vest, faded jeans.\nDo not add an environment scene or long dialogue text. This is a practical multi-view concept sheet; user-confirmed traits should read at a glance."
+    },
+    {
+      "id": "ruth",
+      "working_name": "Ruth",
+      "role": "Line coworker",
+      "proposed_age": 39,
+      "proposed_race": "Black",
+      "proposed_gender": "woman",
+      "status": "draft - awaiting Sean's creative feedback",
+      "user_constraints": [
+        "Contributes to the requested mixed Black/white cast"
+      ],
+      "design": "Medium-height solidly built Black woman with medium-deep brown skin, short natural tight curls, rounder face and tired warm-brown eyes. Simple practical clear safety glasses as a removable prop. Faded shop-green overshirt over a charcoal T-shirt, straight blue work jeans, brown safety boots, one work glove held loosely. Shoulders slightly slumped, one hip taking her weight. Wry conversational mouth and an impatient tired eyebrow, with a natural smile in one portrait. No glamour, no heroic posing; repeated-shift wear matches the whole crew.",
+      "expression_portraits": [
+        "Wry look",
+        "Brief real smile",
+        "Impatient fatigue"
+      ],
+      "props": "Clear safety glasses, worn gloves, small metal parts bin and thermos.",
+      "local_color_notes": "medium-deep brown skin, black curls, muted shop green, charcoal, denim, brown boots",
+      "file": "06-ruth-line-worker.png",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "size_bytes": 1746465,
+      "git_blob_sha": "fc9ce54a9a18fb2c9ac7b50c978fa154d4492919",
+      "sha256": "838f0f75a0f2e7d61042b748c27bd06552562e565ad80a015c15d2ee10d9fb45",
+      "generation_prompt": "Create an original wide16:9 CHARACTER DESIGN SHEET for THIRD SHIFT, a grim pixel-art life sim set around a working Flint Michigan auto plant, with a timeless late1980s/early1990s feel. Use the same restrained charcoal/buff editorial board family as the location studies. Large clear title and small DRAFT tag. A proper character-art sheet, not a poster or environment scene: left~60percent has three separate unclipped full-body views on one baseline (large front three-quarter pose, smaller side/profile, smaller back view). Right column has three large expression head portraits with short legible labels. A lower strip shows 3or4 useful props and skin/clothing swatches. Keep hands/feet fully visible and consistent costume across views; no merged duplicate limbs. Light plain charcoal/grey panel backdrop makes silhouettes legible. Original carefully authored crisp chunky pixel clusters, hard edges, flat2or3tone shading, restrained dithering and readable 2D game forms, not smooth painting, glossy3D, anime or chibi. Human adult proportions. All characters are fictional and no real person/photo likeness is targeted. Familiar worn ordinary clothes, tired posture and years of routine. Broad base colors coal#1B2028 steel#35454D shopgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, adding distinct natural skin/hair tones. Keep dark skin clearly readable rather than washing it pale. No brand logos, modern phones, flat-screen devices, fashionable current workwear, fantasy/horror anatomy, gore or explanatory blocks of tiny generated text. Names are provisional: footer WORKING NAME / CHARACTER DIRECTION DRAFT. Exact age and role can be a short subtitle. Keep faces distinct, expressive and reproducible by a future pixel artist. \nTITLE: RUTH / LINE WORKER. AGE 39. CHARACTER: a Black woman.\nDESIGN: Medium-height solidly built Black woman with medium-deep brown skin, short natural tight curls, rounder face and tired warm-brown eyes. Simple practical clear safety glasses as a removable prop. Faded shop-green overshirt over a charcoal T-shirt, straight blue work jeans, brown safety boots, one work glove held loosely. Shoulders slightly slumped, one hip taking her weight. Wry conversational mouth and an impatient tired eyebrow, with a natural smile in one portrait. No glamour, no heroic posing; repeated-shift wear matches the whole crew.\nEXPRESSION PORTRAITS: Wry look / Brief real smile / Impatient fatigue. Make the differences clear and the person consistently recognizable.\nPROPS: Clear safety glasses, worn gloves, small metal parts bin and thermos.\nLOCAL COLOR NOTES: medium-deep brown skin, black curls, muted shop green, charcoal, denim, brown boots.\nDo not add an environment scene or long dialogue text. This is a practical multi-view concept sheet; user-confirmed traits should read at a glance."
+    },
+    {
+      "id": "linda",
+      "working_name": "Linda",
+      "role": "Line coworker",
+      "proposed_age": 47,
+      "proposed_race": "White",
+      "proposed_gender": "woman",
+      "status": "draft - awaiting Sean's creative feedback",
+      "user_constraints": [
+        "Contributes to the requested mixed Black/white cast"
+      ],
+      "design": "Taller broad-shouldered white woman in her late40s with freckled weathered fair skin, long lined oval face and light-brown/grey hair pulled into a short messy low ponytail; plain cloth cap in one alternate view. Faded brick-red plaid shirt beneath an unzipped navy shop jacket, straight worn jeans and scuffed work boots. A tired dry smirk, wary sideways glance and relaxed stoop. Practical clothes, ordinary hands, old analog wristwatch. Distinct from both white service women: workwear, taller angular silhouette and tied-back hair.",
+      "expression_portraits": [
+        "Wary glance",
+        "Dry smirk",
+        "Worn patience"
+      ],
+      "props": "Cloth cap, plain lunch pail, rolled gloves and analog watch.",
+      "local_color_notes": "freckled fair skin, light-brown/grey hair, faded red plaid, navy jacket, denim",
+      "file": "07-linda-line-worker.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "size_bytes": 1854453,
+      "git_blob_sha": "efcbf5c18f9c9a6717f089e26f5ab9b958a2b1d6",
+      "sha256": "676093291b71be548d569c9b099c900d57c560b0270915f64c84a996e17c68d8",
+      "generation_prompt": "Create an original wide16:9 CHARACTER DESIGN SHEET for THIRD SHIFT, a grim pixel-art life sim set around a working Flint Michigan auto plant, with a timeless late1980s/early1990s feel. Use the same restrained charcoal/buff editorial board family as the location studies. Large clear title and small DRAFT tag. A proper character-art sheet, not a poster or environment scene: left~60percent has three separate unclipped full-body views on one baseline (large front three-quarter pose, smaller side/profile, smaller back view). Right column has three large expression head portraits with short legible labels. A lower strip shows 3or4 useful props and skin/clothing swatches. Keep hands/feet fully visible and consistent costume across views; no merged duplicate limbs. Light plain charcoal/grey panel backdrop makes silhouettes legible. Original carefully authored crisp chunky pixel clusters, hard edges, flat2or3tone shading, restrained dithering and readable 2D game forms, not smooth painting, glossy3D, anime or chibi. Human adult proportions. All characters are fictional and no real person/photo likeness is targeted. Familiar worn ordinary clothes, tired posture and years of routine. Broad base colors coal#1B2028 steel#35454D shopgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, adding distinct natural skin/hair tones. Keep dark skin clearly readable rather than washing it pale. No brand logos, modern phones, flat-screen devices, fashionable current workwear, fantasy/horror anatomy, gore or explanatory blocks of tiny generated text. Names are provisional: footer WORKING NAME / CHARACTER DIRECTION DRAFT. Exact age and role can be a short subtitle. Keep faces distinct, expressive and reproducible by a future pixel artist. \nTITLE: LINDA / LINE WORKER. AGE 47. CHARACTER: a White woman.\nDESIGN: Taller broad-shouldered white woman in her late40s with freckled weathered fair skin, long lined oval face and light-brown/grey hair pulled into a short messy low ponytail; plain cloth cap in one alternate view. Faded brick-red plaid shirt beneath an unzipped navy shop jacket, straight worn jeans and scuffed work boots. A tired dry smirk, wary sideways glance and relaxed stoop. Practical clothes, ordinary hands, old analog wristwatch. Distinct from both white service women: workwear, taller angular silhouette and tied-back hair.\nEXPRESSION PORTRAITS: Wary glance / Dry smirk / Worn patience. Make the differences clear and the person consistently recognizable.\nPROPS: Cloth cap, plain lunch pail, rolled gloves and analog watch.\nLOCAL COLOR NOTES: freckled fair skin, light-brown/grey hair, faded red plaid, navy jacket, denim.\nDo not add an environment scene or long dialogue text. This is a practical multi-view concept sheet; user-confirmed traits should read at a glance."
+    },
+    {
+      "id": "frank",
+      "working_name": "Frank",
+      "role": "Shift foreman",
+      "proposed_age": 54,
+      "proposed_race": "Black",
+      "proposed_gender": "man",
+      "status": "draft - awaiting Sean's creative feedback",
+      "user_constraints": [
+        "Contributes to the requested mixed Black/white cast"
+      ],
+      "design": "Tall broad Black man in his mid50s, medium-dark warm-brown skin, short salt-and-pepper hair and a neat greying moustache. Angular face with deeply tired eyes and restrained expression. Faded pale blue-grey short-sleeve button shirt with breast pocket, dark navy work trousers, plain brown shoes and an old metal-banded watch. Paper clipboard and pen, sleeves a little creased. Upright habit but drooping shoulders: production pressure and fatigue, not a glamorous executive. One pose checking clipboard, another looking toward the line.",
+      "expression_portraits": [
+        "Watching the line",
+        "Tight tired smile",
+        "Under pressure"
+      ],
+      "props": "Paper clipboard, pen, folded roster and analog wristwatch.",
+      "local_color_notes": "warm-brown skin, salt/pepper hair, pale blue-grey shirt, dark navy trousers, brown shoes",
+      "file": "08-frank-foreman.png",
+      "dimensions": {
+        "width": 1586,
+        "height": 992
+      },
+      "size_bytes": 1668387,
+      "git_blob_sha": "fb54c91ee96d85695a2ddae2c53f4483f049d276",
+      "sha256": "35e2aa20af08b8550c54535157833ef04630f8e92d532c852d962d0d067a987b",
+      "generation_prompt": "Create an original wide16:9 CHARACTER DESIGN SHEET for THIRD SHIFT, a grim pixel-art life sim set around a working Flint Michigan auto plant, with a timeless late1980s/early1990s feel. Use the same restrained charcoal/buff editorial board family as the location studies. Large clear title and small DRAFT tag. A proper character-art sheet, not a poster or environment scene: left~60percent has three separate unclipped full-body views on one baseline (large front three-quarter pose, smaller side/profile, smaller back view). Right column has three large expression head portraits with short legible labels. A lower strip shows 3or4 useful props and skin/clothing swatches. Keep hands/feet fully visible and consistent costume across views; no merged duplicate limbs. Light plain charcoal/grey panel backdrop makes silhouettes legible. Original carefully authored crisp chunky pixel clusters, hard edges, flat2or3tone shading, restrained dithering and readable 2D game forms, not smooth painting, glossy3D, anime or chibi. Human adult proportions. All characters are fictional and no real person/photo likeness is targeted. Familiar worn ordinary clothes, tired posture and years of routine. Broad base colors coal#1B2028 steel#35454D shopgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, adding distinct natural skin/hair tones. Keep dark skin clearly readable rather than washing it pale. No brand logos, modern phones, flat-screen devices, fashionable current workwear, fantasy/horror anatomy, gore or explanatory blocks of tiny generated text. Names are provisional: footer WORKING NAME / CHARACTER DIRECTION DRAFT. Exact age and role can be a short subtitle. Keep faces distinct, expressive and reproducible by a future pixel artist. \nTITLE: FRANK / SHIFT FOREMAN. AGE 54. CHARACTER: a Black man.\nDESIGN: Tall broad Black man in his mid50s, medium-dark warm-brown skin, short salt-and-pepper hair and a neat greying moustache. Angular face with deeply tired eyes and restrained expression. Faded pale blue-grey short-sleeve button shirt with breast pocket, dark navy work trousers, plain brown shoes and an old metal-banded watch. Paper clipboard and pen, sleeves a little creased. Upright habit but drooping shoulders: production pressure and fatigue, not a glamorous executive. One pose checking clipboard, another looking toward the line.\nEXPRESSION PORTRAITS: Watching the line / Tight tired smile / Under pressure. Make the differences clear and the person consistently recognizable.\nPROPS: Paper clipboard, pen, folded roster and analog wristwatch.\nLOCAL COLOR NOTES: warm-brown skin, salt/pepper hair, pale blue-grey shirt, dark navy trousers, brown shoes.\nDo not add an environment scene or long dialogue text. This is a practical multi-view concept sheet; user-confirmed traits should read at a glance."
+    },
+    {
+      "id": "ray",
+      "working_name": "Ray",
+      "role": "Fictional Super-K clerk",
+      "proposed_age": 42,
+      "proposed_race": "Black",
+      "proposed_gender": "man",
+      "status": "draft - awaiting Sean's creative feedback",
+      "user_constraints": [
+        "Contributes to the requested mixed Black/white cast"
+      ],
+      "design": "Lean Black man in his early40s, medium brown skin, close short hair with slight temple grey, narrow moustache and thin metal-framed reading glasses worn low in one pose. A faded olive/teal casual overshirt over a cream henley, dark practical trousers and plain shoes. Neutral tired face with a mildly amused raised eyebrow. Easy counter lean and practical reaching gesture, keys at belt. A fictional employee for the Super-K setting; do not model an actual Khirfan family member or staff photograph.",
+      "expression_portraits": [
+        "Neutral attention",
+        "Small amused look",
+        "End-of-shift tired"
+      ],
+      "props": "Receipt pad, pen, paper lotto slips without logos, key ring and reading glasses.",
+      "local_color_notes": "medium brown skin, dark hair, olive/teal overshirt, cream henley, dark trousers",
+      "file": "09-ray-store-clerk.png",
+      "dimensions": {
+        "width": 1586,
+        "height": 992
+      },
+      "size_bytes": 1612097,
+      "git_blob_sha": "9a1622e36bf0d51ecdae613b223c000395f566d0",
+      "sha256": "3ebab591d38888a3c3c867700f6672f84df4897e5dd96ce14c66061ad3c21fe5",
+      "generation_prompt": "Create an original wide16:9 CHARACTER DESIGN SHEET for THIRD SHIFT, a grim pixel-art life sim set around a working Flint Michigan auto plant, with a timeless late1980s/early1990s feel. Use the same restrained charcoal/buff editorial board family as the location studies. Large clear title and small DRAFT tag. A proper character-art sheet, not a poster or environment scene: left~60percent has three separate unclipped full-body views on one baseline (large front three-quarter pose, smaller side/profile, smaller back view). Right column has three large expression head portraits with short legible labels. A lower strip shows 3or4 useful props and skin/clothing swatches. Keep hands/feet fully visible and consistent costume across views; no merged duplicate limbs. Light plain charcoal/grey panel backdrop makes silhouettes legible. Original carefully authored crisp chunky pixel clusters, hard edges, flat2or3tone shading, restrained dithering and readable 2D game forms, not smooth painting, glossy3D, anime or chibi. Human adult proportions. All characters are fictional and no real person/photo likeness is targeted. Familiar worn ordinary clothes, tired posture and years of routine. Broad base colors coal#1B2028 steel#35454D shopgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4, adding distinct natural skin/hair tones. Keep dark skin clearly readable rather than washing it pale. No brand logos, modern phones, flat-screen devices, fashionable current workwear, fantasy/horror anatomy, gore or explanatory blocks of tiny generated text. Names are provisional: footer WORKING NAME / CHARACTER DIRECTION DRAFT. Exact age and role can be a short subtitle. Keep faces distinct, expressive and reproducible by a future pixel artist. \nTITLE: RAY / SUPER-K CLERK. AGE 42. CHARACTER: a Black man.\nDESIGN: Lean Black man in his early40s, medium brown skin, close short hair with slight temple grey, narrow moustache and thin metal-framed reading glasses worn low in one pose. A faded olive/teal casual overshirt over a cream henley, dark practical trousers and plain shoes. Neutral tired face with a mildly amused raised eyebrow. Easy counter lean and practical reaching gesture, keys at belt. A fictional employee for the Super-K setting; do not model an actual Khirfan family member or staff photograph.\nEXPRESSION PORTRAITS: Neutral attention / Small amused look / End-of-shift tired. Make the differences clear and the person consistently recognizable.\nPROPS: Receipt pad, pen, paper lotto slips without logos, key ring and reading glasses.\nLOCAL COLOR NOTES: medium brown skin, dark hair, olive/teal overshirt, cream henley, dark trousers.\nDo not add an environment scene or long dialogue text. This is a practical multi-view concept sheet; user-confirmed traits should read at a glance."
+    }
+  ]
+}
