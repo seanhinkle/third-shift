@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "note": "Working names and exact ages are proposals. Runtime portrait adaptation of the nine original character sheets. Coordinates are on one shared 64x64 logical grid; region coordinates are source texels.",
+  "screen_speakers": {"DINER": "patty"},
+  "choice_portraits": {"go_home": "player", "bar": "joan", "liquor_store": "ray"},
+  "smoke_break_actor": "player",
+  "characters": {
+    "player": {"name": "Player", "role": "Line worker", "atlas": "res://assets/characters/cast-a.png", "region": [0, 0, 627, 627], "eyes": [[33,23],[43,23]], "mouth": [38,33], "phase": 0.7},
+    "patty": {"name": "Patty", "role": "Diner waitress", "atlas": "res://assets/characters/cast-a.png", "region": [627, 0, 627, 627], "eyes": [[29,25],[39,23]], "mouth": [36,34], "phase": 2.1, "always_cigarette": true, "smoke_interval": 6.7},
+    "joan": {"name": "Joan", "role": "White Horse bartender", "atlas": "res://assets/characters/cast-a.png", "region": [0, 627, 627, 627], "eyes": [[25,21],[38,20]], "mouth": [34,28], "phase": 3.2, "always_cigarette": true, "smoke_interval": 7.3},
+    "leon": {"name": "Leon", "role": "Line coworker", "atlas": "res://assets/characters/cast-a.png", "region": [627, 627, 627, 627], "eyes": [[27,18],[40,16]], "mouth": [36,27], "phase": 1.3},
+    "danny": {"name": "Danny", "role": "Line coworker", "atlas": "res://assets/characters/cast-b.png", "region": [0, 0, 512, 512], "eyes": [[39,22],[48,19]], "mouth": [45,33], "phase": 3.8},
+    "ruth": {"name": "Ruth", "role": "Line coworker", "atlas": "res://assets/characters/cast-b.png", "region": [512, 0, 512, 512], "eyes": [[30,26],[41,23]], "mouth": [38,34], "phase": 0.2},
+    "linda": {"name": "Linda", "role": "Line coworker", "atlas": "res://assets/characters/cast-b.png", "region": [1024, 0, 512, 512], "eyes": [[33,22],[41,21]], "mouth": [40,33], "phase": 2.8},
+    "frank": {"name": "Frank", "role": "Shift foreman", "atlas": "res://assets/characters/cast-b.png", "region": [0, 512, 512, 512], "eyes": [[34,19],[45,19]], "mouth": [41,31], "phase": 1.8},
+    "ray": {"name": "Ray", "role": "Fictional Super-K clerk", "atlas": "res://assets/characters/cast-b.png", "region": [512, 512, 512, 512], "eyes": [[29,22],[42,19]], "mouth": [38,31], "phase": 4.1}
+  }
+}

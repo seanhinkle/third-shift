@@ -5,6 +5,8 @@ extends Control
 
 const DailyArt = preload("res://scripts/daily_art.gd")
 const StationScene = preload("res://scenes/station.tscn")
+const Portrait = preload("res://scripts/character_portrait.gd")
+const Cast = preload("res://scripts/character_catalog.gd")
 const COAL := Color("1b2028")
 const BLACK := Color("15191d")
 const STEEL := Color("35454d")
@@ -26,16 +28,66 @@ var save_path: String = "user://third_shift_m2.json"
 var save_status: String = ""
 var confirm_reset: bool = false
 var font: Font = ThemeDB.fallback_font
+var diner_portrait: Control
+var destination_portraits: Dictionary = {}
+var _portrait_phase: int = -1
+var _presentation_focused: bool = true
 
 func _ready() -> void:
+	_create_portraits()
 	_load_checkpoint()
 	if daily.phase == DailyModel.Phase.SHIFT:
 		_open_station()
 	queue_redraw()
 
 func _process(_delta: float) -> void:
+	_sync_portraits()
 	if station == null:
 		queue_redraw()
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_APPLICATION_FOCUS_OUT:
+		_presentation_focused = false
+	elif what == NOTIFICATION_APPLICATION_FOCUS_IN:
+		_presentation_focused = true
+
+func _create_portraits() -> void:
+	diner_portrait = Portrait.new()
+	diner_portrait.set_character(Cast.speaker("DINER"))
+	diner_portrait.position = Vector2(231, 155)
+	diner_portrait.size = Vector2(128, 128)
+	diner_portrait.visible = false
+	add_child(diner_portrait)
+	for id in ["go_home", "bar", "liquor_store"]:
+		var actor: Control = Portrait.new()
+		actor.set_character(Cast.choice_portrait(id))
+		actor.size = Vector2(64, 64)
+		actor.visible = false
+		add_child(actor)
+		destination_portraits[id] = actor
+
+func _sync_portraits() -> void:
+	if diner_portrait == null:
+		return
+	var showing := station == null and not confirm_reset
+	diner_portrait.visible = showing and daily.phase == DailyModel.Phase.DINER
+	diner_portrait.animation_paused = not _presentation_focused
+	if daily.phase != _portrait_phase:
+		_portrait_phase = daily.phase
+		if daily.phase == DailyModel.Phase.DINER:
+			diner_portrait.talk_for(3.2)
+	for id in destination_portraits:
+		var actor: Control = destination_portraits[id]
+		actor.visible = false
+		actor.animation_paused = not _presentation_focused
+	if showing and daily.phase == DailyModel.Phase.MORNING:
+		var options := daily.choices()
+		for i in range(options.size()):
+			var id := str(options[i].get("id", ""))
+			if destination_portraits.has(id):
+				var actor: Control = destination_portraits[id]
+				actor.position = _choice_rect(i).position + Vector2(294, 22)
+				actor.visible = true
 
 func choose_option(id: String) -> bool:
 	# A choice can only be made from its own phase. The station owns all input
@@ -185,6 +237,10 @@ func _input(event: InputEvent) -> void:
 	if station != null:
 		return
 	if event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode == KEY_M:
+			Portrait.reduced_motion_enabled = not Portrait.reduced_motion_enabled
+			get_viewport().set_input_as_handled()
+			return
 		if confirm_reset:
 			if event.keycode == KEY_ENTER:
 				_confirm_new_game()
@@ -327,6 +383,7 @@ func _draw_choices() -> void:
 		var option: Dictionary = options[i]
 		var enabled := daily.can_choose(str(option.get("id", "")))
 		var box := _choice_rect(i)
+		var has_portrait := daily.phase == DailyModel.Phase.MORNING and not Cast.choice_portrait(str(option.get("id", ""))).is_empty()
 		var hovered := box.has_point(get_local_mouse_position()) and enabled
 		var fill := Color("29363a") if enabled else Color("262b2c")
 		if hovered:
@@ -335,8 +392,8 @@ func _draw_choices() -> void:
 		_outline(box, YELLOW if hovered else (STEEL if enabled else Color("424747")), 2)
 		_r(box.position.x + 7, box.position.y + 8, 24, 23, BLACK)
 		_center(str(i + 1), Rect2(box.position.x + 7, box.position.y + 8, 24, 23), box.position.y + 25, 16, CREAM if enabled else MUTED)
-		_txt(_fit(str(option.get("label", "")), 316, 17), box.position.x + 39, box.position.y + 26, 17, TEXT if enabled else MUTED)
-		_wrapped(str(option.get("description", "")), box.position.x + 13, box.position.y + 48, 344, 14, 17, 2, CREAM if enabled else MUTED)
+		_txt(_fit(str(option.get("label", "")), 240 if has_portrait else 316, 17), box.position.x + 39, box.position.y + 26, 17, TEXT if enabled else MUTED)
+		_wrapped(str(option.get("description", "")), box.position.x + 13, box.position.y + 48, 270 if has_portrait else 344, 14, 17, 2, CREAM if enabled else MUTED)
 		_draw_effects(option, box, enabled)
 
 func _draw_effects(option: Dictionary, box: Rect2, enabled: bool) -> void:
@@ -357,7 +414,7 @@ func _signed(value: float) -> String:
 	return "+%d" % roundi(value) if value > 0 else "%d" % roundi(value)
 
 func _draw_footer() -> void:
-	_txt("Choose 1–3 or click an option.", 566, 481, 13, MUTED)
+	_txt("Choose 1–3 / click.  M: %s motion" % ("restore" if Portrait.reduced_motion_enabled else "reduce"), 566, 481, 13, MUTED)
 	if saving_enabled and not save_status.is_empty():
 		var tint := LOW if save_status.begins_with("Save failed") or save_status.begins_with("Invalid") else MUTED
 		_wrapped(save_status, 566, 505, 211, 13, 16, 2, tint)

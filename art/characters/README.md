@@ -46,6 +46,10 @@ Factory acting can use a heavy-eyed pause, a rough-morning squint, a shrug or a 
 
 The sheets live under `art/`, excluded from Godot import by `art/.gdignore`. No runtime sprites, dialogue, mechanics or historical staffing claims are added by this art pass.
 
+## Runtime motion pass
+
+Sean liked the cast and requested consistent animation. The [first portrait-motion pass](../../docs/CHARACTER_ANIMATION.md) adapts these designs into two compact runtime atlases and one shared 64px rig, with idle, talk/listen, fatigue and smoke. The full cast is available in a standalone preview. Full-body movement and role actions remain future assets; these large sheets stay as concept references.
+
 ## Sheets
 
 ### Player
