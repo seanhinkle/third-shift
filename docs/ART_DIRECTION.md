@@ -164,3 +164,9 @@ Two additional original studies are **drafts awaiting Sean's creative feedback**
 | [07 — Party store](../art/concepts/07-party-store.png) | Morning exterior: flat grey light, fluorescent window, payphone, boxy sedan and a separate empty storefront. |
 
 These are composition/palette studies, not native-resolution sprites. Their specific fixtures, fictional vacancy and staff have not been established as historical facts at the real venues. Prompts are recorded in [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md).
+
+## Location boards and mood board — draft v1
+
+Sean requested a board for each main location and an overall mood board. The [nine-board set](../art/boards/README.md) covers the house (kitchen, exterior and daytime bedroom), Van Slyke/Bristol route, diner, factory arrival, assembly floor, smoke break, Blue Collar Market and morning bar. Shared hero/detail/palette layouts make material, posture and lighting decisions visible. All new boards are drafts awaiting Sean; the five approved earlier studies remain unchanged.
+
+Sean also requested 1990s references or earliest Street View. Blue Collar's broad brick frontage, blue fascia and central entrance were checked against the oldest capture available at the checked viewpoint: September 2008. The board separately labels its April 2022 sign reference and the unresolved 1990s lettering/interior. Other location boards retain their source-date and fictional-layout qualifications. Exact prompts and provenance accompany the PNGs in [prompts-and-sources.json](../art/boards/prompts-and-sources.json).
