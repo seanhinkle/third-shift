@@ -6,9 +6,11 @@ This brief supports Sean's timeless late-1980s/early-1990s Flint: a functioning 
 
 **Method:** distinguish period evidence, later recollection, archive descriptions and fictional proposals. The research agent investigated worker/labor/government sources; the coordinator checked the Hamper material and selected original documents. This pass did not read the entire *Rivethead* text or listen to the archived radio interviews. The source notes below say what was actually accessible.
 
-## Design interpretation
+## Creative direction: grim workplace life
 
-**Design synthesis:** build a place people know how to live in. Work can provide income, competence, friendships and something to lose while its repetitive demands and uncertain future wear people down. Keep the plant capable of running and the house worth returning to. Let unease grow through familiar routines and relationships. This is a proposed interpretation of the evidence below, not a claim that every Flint worker shared one experience.
+Sean clarified the intended tone after the first research pass: widespread drinking at work, hangovers, worn-down people, mental checkout and a grim atmosphere. The crew's portrayal should center those damaged routines. The plant keeps producing as people cut corners, lose interest and get hurt; humor is bitter and absurd.
+
+This supersedes the coordinator's earlier proposed emphasis on competence and warmth. Sean's intact, cheap and worn house direction still stands. The source findings below retain their dates and scope; creative interpretation follows Sean's direction.
 
 ## Starting with Rivethead
 
@@ -16,7 +18,7 @@ Ben Hamper's *Rivethead: Tales from the Assembly Line* dates to 1991 in the Smit
 
 Jan Worth-Nelson's 2021 interview places Hamper's rivet work at Chevy Truck and Bus on Van Slyke Road. His recollections connect repetitive work and clock-watching with jokes, informal job coverage and sometimes destructive behavior. He also remembers initially valuing the job's ability to support his family. He explicitly limits the story to his own department and crew. These are retrospective accounts, not a representative survey or an engine-assembly manual. [R3]
 
-**Proposed use:** take the attention to time, coworker relationships and absurd corporate rituals into original characters and situations. Give drinking and reckless behavior to particular people where the story warrants it; they need not define the whole workforce. Humor can also express competence, friendship or irritation with an impractical rule.
+**Proposed use:** bring clock-watching, workplace drinking, repeated shortcuts and absurd corporate rituals into original characters and situations. Show alcohol and exhaustion through routine behavior, damaged attention and the way people speak to each other. Jokes can be mean, strange, repetitive or barely acknowledged.
 
 Fresh Air's archive provides a further primary-source listening route. Its 1996 Hamper segment identifies an original August 9, 1991 broadcast; another interview is dated August 17, 1992. The pages inspected have no transcript. No dialogue or audio detail here is attributed to unheard recordings. [R4]
 
@@ -26,13 +28,13 @@ Fresh Air's archive provides a further primary-source listening route. Its 1996 
 
 A February 1989 UPI report described thousands of hourly workers at Flint's truck plant and reported plans for additional work, 600 additional employees and future retooling. Those were reported plans, not proof that every subsequent transfer happened on schedule. [S7]
 
-**Design inference:** decline need not look like permanent inactivity. A production area can be busy while people argue about its future. A notice promising investment might reassure one worker and make another wonder whether their particular job survives. Do not equate an aging building with an incompetent workforce.
+**Design proposal:** keep production active while the crew feels worn out and detached. Familiar tasks can continue through habit, rushing, ignored faults and arguments about what the next announcement means. The grimness comes from people being used up inside a plant that still runs.
 
 ### Pay, benefits and something to protect
 
 BLS's review of the 1990 Big Three agreements discusses hourly base wages, cost-of-living adjustments, bonuses, profit sharing, pensions and job/income-security provisions. Its national account does not establish a particular Flint worker's pay stub, local shift supplement, or per-part incentive. [S2]
 
-**Design inference:** a functioning household and fear of losing the paycheck can coexist. Benefits paperwork, a planned repair or a retirement date can carry emotional weight. The prototype's base pay, per-part production money and quota/quality bonus remain fictional scoring assumptions; the existence of contractual bonuses does not verify that formula. Preserve Sean's production-first mechanic while keeping historical wage claims separate.
+**Design proposal:** bills, a deferred repair or a retirement date can make the player keep returning to a shift he dreads. The prototype's base pay, per-part production money and quota/quality bonus remain fictional scoring assumptions; the existence of contractual bonuses does not verify that formula. Preserve Sean's production-first mechanic while keeping historical wage claims separate.
 
 ### Breaks involve other people
 
@@ -44,31 +46,31 @@ In April 1983, UPI described a dispute over individual tag relief, where substit
 
 Flint autoworker activist Mike Westfall's 1985 writing argues that restructuring and changing work rules endanger the next generation's opportunities. His 1986 piece challenges profit sharing and labor-management cooperation, while advocating shorter working time and earlier retirement. These are his political arguments, not a unanimous workforce position or independent confirmation of every allegation. Cornell preserves later web transcriptions of the dated writings; Wayne State identifies his Local 598/Truck Assembly connection. [S3, S4, R5]
 
-**Proposed use:** two competent coworkers can read the same announcement differently. One welcomes investment that keeps the doors open; another worries about the jobs displaced by it. A union representative can offer practical help while facing disagreement. Keep these exchanges short and personal rather than turning everyone into a speech about industrial history.
+**Proposed use:** coworkers can bicker over the same announcement: one clings to a promised investment, another assumes it means more work or fewer jobs. A representative may be tired of the same grievance. Let short, personal exchanges carry resentment, fatalism and weary self-interest.
 
 ### Departments and specialized knowledge
 
 A 1974 NIOSH report, based on 1973 observations at Chevrolet Flint Assembly, describes manual painters alongside automated equipment and separate final-assembly/road-test tasks. It records an employee-representative request for investigation and department-specific findings and recommendations. Its observations precede the game's intended feel by roughly fifteen years. [S5]
 
-**Design inference:** give departments distinct purposes and sensory identities. An inspector, material handler, relief worker, cleaner or tradesperson can notice something the protagonist misses. Research the chosen station before specifying its tool, PPE, smell or failure mode. Neither this older report's measurements nor its equipment should become an assumed 1989 standard. The plant need not be uniformly filthy or filled with visible fumes.
+**Design proposal:** give departments distinct purposes and sensory identities, with worn tools, repeated movements, missed checks and familiar problems people have begun to ignore. Research the chosen station before specifying its tool, PPE, smell or failure mode. Neither this older report's measurements nor its equipment should become an assumed 1989 standard.
 
 ### Home, care and interests outside work
 
 An earlier UPI family feature, printed in January 1981, describes laid-off worker Bill Daniels, his wife and young sons in a modest home; family fishing appears as inexpensive recreation. One family in an earlier recession cannot stand in for every later household. [S6]
 
-**Proposed use:** Sean's functional-house direction gives the game a strong domestic anchor. Consider repairs made in stages, a clean counter beside scuffed cabinets, an old working lamp, or an object connected to a hobby. Household composition, renting versus owning, and mortgage or rent amounts remain undecided. The scene can communicate care without requiring either affluence or collapse.
+**Proposed use:** keep Sean's house intact and functional, with dated cabinets, old dishes, cold coffee, stale air, unfinished small repairs and work clothes left on a chair. The room can feel neglected and joyless through everyday habits. Household composition, renting versus owning, and mortgage or rent amounts remain undecided.
 
 ### Career paths and perspectives
 
 The catalog for J.W.'s 2005 oral history describes a Flint-born Black woman moving from line work into a skilled trade and union leadership while confronting discrimination. Only the catalog was accessed, not the interview or transcript. Its later workplace naming should not be copied uncritically into 1980s dialogue. [S8]
 
-**Proposed use:** women and Black coworkers can have technical authority, ambitions, friendships and disagreements, rather than appearing only to explain mistreatment. A newer worker can be anxious without being inept; an older worker can know an unfamiliar machine extremely well. These are original character possibilities, not reconstructions of the interviewee's life.
+**Proposed use:** give coworkers distinct histories and ways of surviving the night: bluster, avoidance, drinking, mechanical habit or resentment. Keep a range of roles and backgrounds in the cast. Experience can show through automatic movements and private routines alongside fatigue and impairment. These are original character possibilities, not reconstructions of the interviewee's life.
 
 ### Community can fit into small visible details
 
 UM-Flint's archive guide describes local union newspapers covering politics, cartoons, sports and recreation alongside labor matters. No individual historical issue was read in this pass. Its oral-history project also includes memories of 1936–37: recordings made decades later are not direct evidence of 1980s procedures. [S9]
 
-**Proposed use:** an original break-area noticeboard or kitchen paper can carry a meeting, benefit notice, league result and disagreement about plant news. Give coworkers interests that continue after they leave the building. A familiar bad joke, small generosity or irritation over a rule can provide dark humor without making every interaction hostile.
+**Proposed use:** a noticeboard can hold outdated meeting dates, benefits promises, forgotten league results and competing rumors. Repeat a bad joke until it sounds automatic. Brief familiarity can sit inside the stale routine, with irritation and bitter humor carrying the scene.
 
 ## Small research-informed scene ideas
 
@@ -76,14 +78,14 @@ Everything in the right column is a **fictional proposal**, not new canon or a r
 
 | Research connection | Possible later use |
 | --- | --- |
-| Relief arrangements affect both the worker and the person covering them. [S1] | A smoke-break exchange establishes a recurring coworker and a small favor. |
+| Relief arrangements affect both the worker and the person covering them. [S1] | A delayed smoke-break exchange establishes a recurring coworker, an excuse and a favor owed. |
 | Pay and security belong to a larger employment relationship. [S2] | A benefits letter or retirement countdown adds stakes beside production results. |
-| Workers disagree about restructuring. [S3, S4] | Two brief reactions to one notice reveal different hopes about a new machine. |
-| Departments require different knowledge. [S5] | A tradesperson recognizes a sound the protagonist has learned to ignore. Exact sound remains a design choice pending station research. |
-| Home and community matter outside work. [S6, S9] | A hobby, repair or league commitment makes an after-work choice matter. |
-| Different career paths exist. [S8] | A skilled coworker has goals and authority beyond the protagonist's promotion story. |
+| Workers disagree about restructuring. [S3, S4] | Two irritated reactions to one notice reveal conflicting rumors about a new machine. |
+| Departments require different knowledge. [S5] | A new machine rattle becomes another fault people keep ignoring. Exact sound remains a design choice pending station research. |
+| Home and community matter outside work. [S6, S9] | An unfinished repair, overdue bill or abandoned commitment follows the player home. |
+| Different career paths exist. [S8] | A coworker's own habits and history emerge through recurring, strained encounters. |
 
-The waitress can likewise have her own workday and priorities; the specific relationship and dialogue are still Sean's to develop. These sources do not verify a particular diner's period hours, menu or conversations. If the game later adds uncanny events, they can disturb routines the player first learns to trust. Supernatural causes remain unspecified.
+The waitress can likewise have her own workday and priorities; the specific relationship and dialogue are still Sean's to develop. These sources do not verify a particular diner's period hours, menu or conversations. If the game later adds uncanny events, they can deepen routines that already feel bleak and unstable. Supernatural causes remain unspecified.
 
 ## What remains unverified
 

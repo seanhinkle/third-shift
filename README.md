@@ -1,6 +1,6 @@
 # Third Shift
 
-Working title for a pixel-art factory-worker life sim set on third shift at a car plant in Flint, Michigan.
+Working title for a grim pixel-art factory-worker life sim set on third shift at a car plant in Flint, Michigan.
 
 Sean directs the game. ChatGPT/Codex coordinates development; Claude, Gemini, and other agents can contribute through the shared GitHub workflow.
 
@@ -16,7 +16,7 @@ Wake in the evening, make choices about food, coffee and cigarettes, visit a 24/
 
 The assembly minigame measures volume and accuracy. Production volume is the main priority; strong output plus strong accuracy earns an additional bonus. Smoke breaks improve focus and provide brief character dialogue.
 
-Money, upgrades, promotions, relationships, accidents, and branching endings develop across repeated shifts. Most planned endings involve an early death. The tone combines working-life routine, dark humor, and growing unease.
+Money, upgrades, promotions, relationships, accidents, and branching endings develop across repeated shifts. Most planned endings involve an early death. The tone is grim: widespread drinking on shift, hangovers, exhaustion, corner-cutting, bitter humor and growing unease. The plant keeps producing while people wear down.
 
 ## Project documents
 

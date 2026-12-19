@@ -10,7 +10,10 @@ This section records the game Sean described. Detailed numbers, employer, diner 
 - Timeless with a late-1980s/early-1990s feel. Flint is already in decline, but the plant still functions.
 - The worker lives in a modest detached house: cheap and worn, with dated finishes, but structurally intact and serviceable. Ownership or rental status remains open.
 - Pixel art, with Papers, Please as a visual reference for restrained presentation and readable work interactions.
-- Grounded working-life routine, strange remarks, dark humor, accidents, and possible horror. Supernatural elements are unspecified.
+- Grim factory life: widespread drinking at work, hangovers, fatigue, emotional numbness and corner-cutting. Production continues while workers wear down.
+- Bitter, strange and often bleak humor. Injuries, routine and pressure to keep the line moving belong to the same everyday world. Supernatural elements remain unspecified.
+
+Sean's tone clarification: drinking on shift is central to his intended portrayal of the crew, and he wants the game to be grim. Character writing should foreground damaged habits, detachment and the cost of getting through another shift. Specific drinking mechanics, individual backstories and new incidents remain to be designed.
 
 ### Daily loop
 
