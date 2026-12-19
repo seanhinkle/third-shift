@@ -1,0 +1,41 @@
+{
+  "path": "art/boards/archive/08-morning-bar.png",
+  "title": "Morning bar",
+  "sha": "84fccd5952577a416f847e09a7c12e15d6282ce6",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "bytes": 1667427,
+  "status": "archived; superseded by Sean's White Horse basis on2026-12-19",
+  "generation_steps": [
+    {
+      "tool": "imagegen",
+      "prompt": "Create an original visual art-direction BOARD, wide16:9 landscape, for the pixel-art game THIRD SHIFT. This is a polished environment design sheet, not a single full-bleed scene, not a photographic collage. A restrained charcoal/buff editorial board: narrow title strip across top, one large hero environment panel at left covering about60percent of the width, a right column with three smaller stacked rectangular detail panels, and eight square palette swatches in a slim bottom footer. Clean consistent gutters. Large top title exactly MORNING BAR. Smaller clearly readable subtitle exactly FICTIONAL BAR / DRAFT. The right panels have only short large labels PROPS, POSTURE, DAYLIGHT. No paragraphs, fake handwritten notes or decorative scribbles. All illustrations use carefully authored hard-edged chunky pixel clusters, like480x270 narrative game artwork enlarged nearest-neighbor, limited dithering, readable silhouettes, two or three flat shade tones per surface. Shared palette: coal#1B2028, blue-grey steel#35454D, muted shop green#526861, buff brick#9A8064, fluorescent cream#D2D1AE, ochre#C5A044, ember#B65C3B, cold morning mist#A6B1B4. Footer swatches follow that order. Broad visual restraint of Papers Please with entirely original layout and assets. Grounded Flint Michigan with a timeless late1980s/early1990s feel: industrial decline around a still-functioning factory.\nHERO PANEL: A fictional modest neighborhood bar in south Flint, seen in the grey morning after third shift from the end of a scratched darkwood counter. Four tired adult workers in plain navy/olive work jackets, faded trousers and boots sit far apart at simple worn vinyl stools; one man leans with an elbow on the bar and his head in his hand, another slumps over a brown beer bottle with his creased lunch pail beside his feet, a third steadies a hand on the counter as he moves to a stool. Hungover, emotionally absent, slightly unsteady, not cartoon grotesque or aggressive. An ordinary tired bartender farther back faces the counter, no smiling service pose. Short shelves of generic brown bottles and plain glassware, old analog cash register, worn wood veneer, a cheap round wall clock without legible time, ashtrays and cigarette smoke caught in a weak cream fluorescent tube. A broad window with half-closed horizontal blinds admits flat cold morning light. Distant industrial mass is only a dull suggestion outside, not an elaborate panorama. A dark unused pool table sits in the rear. Intact functioning venue, cheap finishes, no luxurious fixtures, no warm nostalgic refuge, no spectacle: people prolonging the workday because they do not want to go home. Alcohol and cigarette effects shown as exhaustion and habit, no celebrations or advertising. This is not a portrait of any named real bar or employee; no actual business branding.\nRIGHT DETAIL PANELS: PROPS shows a scuffed pay envelope with no writing, an unlabeled brown bottle, a cloudy tumbler, a used glass ashtray and a battered metal lunch pail in an economical still life. POSTURE shows a simple full-body worker silhouette on a stool, shoulders sunk, elbows heavy, work boots planted, a hand against forehead. DAYLIGHT shows cold horizontal blind-light strips across scratched counter wood and old yellowed wall paint, with a little smoke hanging low. Maintain flat oppressive light rather than cinematic golden sunlight. Avoid modern smartphones, QR codes, touchscreens, flat-screenTV, current beer labels, craft-beer taps, beautiful polished retro1950s diner styling, cheerful neon, film grain, photorealistic/3D/airbrush finish, gore or supernatural horror. Board should be visually useful and coherent with a grim factory-worker routine.",
+      "reference_images_supplied": false
+    }
+  ],
+  "source_notes": "Latina Restaurant & Pizzeria at1370W Bristol Rd is a nearby period-established restaurant with a bar and documented GM-area relationship; it is a contextual reference only.",
+  "sources": [
+    {
+      "title": "Latina official site",
+      "url": "https://www.latinarestaurant.com/",
+      "retrieved_on": "2026-12-19",
+      "source_date": "undated current page",
+      "supports": "Official site identifies1370WestBristolRoad, a1967 tradition, and a sports bar. Its current hours begin11am; it describes remodeled space, so current appearance is not period evidence."
+    },
+    {
+      "title": "Latina’s, a food family, for Flint families — Jake Carah, Flintside",
+      "url": "https://flintside.com/latina-restaurantand-pizzeria/",
+      "source_date": "2017-06-17",
+      "supports": "Original owner interview dates opening on Bristol Road toValentine'sDay1967 and records subsequent decor changes; later photographs do not authenticate1989 furnishings."
+    },
+    {
+      "title": "Brookings2020 article carrying Reuters/Brian Snyder photograph",
+      "url": "https://www.brookings.edu/articles/covid-19-will-upend-retail-but-there-are-steps-we-can-take-to-save-it/",
+      "source_date": "2020-03-24",
+      "photo_date": "2019-10-09",
+      "supports": "Caption identifies bartender JeanneBonner behind Latina's bar near GMFlintTruckAssembly during the2019 strike. This supplies a social/geographic connection and a dated later bar-image lead; no photograph is copied into the art."
+    }
+  ]
+}

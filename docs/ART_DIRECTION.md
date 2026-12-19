@@ -165,9 +165,15 @@ Two additional original studies are **drafts awaiting Sean's creative feedback**
 
 These are composition/palette studies, not native-resolution sprites. Their specific fixtures, fictional vacancy and staff have not been established as historical facts at the real venues. Prompts are recorded in [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md).
 
-## Location boards and mood board — draft v1
+## Morning bar: White Horse Tavern
 
-Sean requested a board for each main location and an overall mood board. The [nine-board set](../art/boards/README.md) covers the house (kitchen, exterior and daytime bedroom), Van Slyke/Bristol route, diner, factory arrival, assembly floor, smoke break, Khirfan's Super-K and morning bar. Shared hero/detail/palette layouts make material, posture and lighting decisions visible. Sean approved the Super-K board's look; the other eight boards remain drafts. The five approved earlier studies remain unchanged.
+Sean selected **White Horse Tavern, 621 W Court St, Flint**, as the basis for the morning bar. The [revised draft board](../art/boards/08-white-horse.png) follows Sean's supplied photographs and his request for a shabby dive bar: chipped black curved spindle-back chairs with dull red vinyl pads, flat rust-brown flooring, close glossy black tables, many warm twinkle-light strings, a cluttered mirrored back-bar and the white horse statue above a shingled roadside menu sign. Use olive-black ceiling/wood, dirty gold/green light and worn red/brown accents. The earlier clean rustic treatment is superseded. The room arrangement, exhausted workers and morning atmosphere are original game interpretation, not a measured floor plan or portrayal of real staff/patrons.
+
+The oldest capture at the checked Ann Arbor Street viewpoint is August 2008. Sean's three correction screenshots are now the primary visual brief; their underlying photo dates are unknown. The previously viewed September 2025 interior is supplementary context, not a date assigned to the supplied images. Modern screens in the references become proposed CRT-style period dressing. Sources and gaps are in [LOCATION_REFERENCES.md](LOCATION_REFERENCES.md). The earlier generic/Latina-context bar board is [archived](../art/boards/archive/08-morning-bar.png). Super-K's approved appearance and the other eight boards remain unchanged; Sean approved the corrected White Horse appearance. It remains a direction study rather than final production art.
+
+## Location boards and mood board — direction set v3
+
+Sean requested a board for each main location and an overall mood board. The [nine-board set](../art/boards/README.md) covers the house (kitchen, exterior and daytime bedroom), Van Slyke/Bristol route, diner, factory arrival, assembly floor, smoke break, Khirfan's Super-K and White Horse morning bar. Shared hero/detail/palette layouts make material, posture and lighting decisions visible. Sean approved the Super-K and corrected White Horse board appearances; the other seven boards remain drafts. The five approved earlier studies remain unchanged.
 
 Sean requested 1990s references or earliest Street View. Super-K's pink canopy and teal band were checked against September 2008 at the selected viewpoint; the closer architectural/sign details use the supplied October 2017 photo. Exact 1990s lettering/interior are unverified. Other location boards retain their source-date and fictional-layout qualifications. Exact prompts and provenance accompany the PNGs in [prompts-and-sources.json](../art/boards/prompts-and-sources.json).
 
