@@ -146,6 +146,12 @@ Only the original generated studies are stored in art/concepts/. The research ph
 
 The research and first five studies were prepared on 2026-12-18. Generation used the built-in image tool. Exact prompts and the era clarification are recorded in [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md).
 
+## Confirmed store: Blue Collar Market
+
+On 2026-12-19 Sean approved using an **exact copy of Blue Collar Market**. The selected shop is **Khirfan's Blue Collar Market at G3405 Van Slyke Rd**. Future store art should reproduce its real name, building, signage and documented interior layout in the game's pixel style. The former fictional-composite preference is superseded for this store.
+
+The existing generic study 07 remains a mood/composition reference, not an exact Blue Collar drawing or an approved final asset. Obtain address-matched views before the next faithful art pass. The Super-K interior reference belongs to a different store. Keep photo dates and unresolved details recorded in [LOCATION_REFERENCES.md](LOCATION_REFERENCES.md).
+
 ## Diner and party-store expansion — drafts
 
 Research dated 2026-12-19 identifies Capitol Coney Island at Bristol/Van Slyke as the strongest period diner anchor, and the two Khirfan stores as party-store references. See [LOCATION_REFERENCES.md](LOCATION_REFERENCES.md) for addresses, evidence dates, photo links, gaps and the proposed art queue. Later photographs are not proof of period furnishings or hours.

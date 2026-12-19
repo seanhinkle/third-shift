@@ -67,6 +67,8 @@ SCENE: Interior of that modest detached house, the main pre-work choice screen a
 
 Two original draft studies, not yet approved by Sean. The five earlier approved images remain the baseline. No reference photo or previous image was supplied to the generator as an edit target. Real places inform broad setting/social function; both buildings, all depicted staff, wear and decline details are fictional composites. Source dates and confidence are recorded in [LOCATION_REFERENCES.md](../docs/LOCATION_REFERENCES.md).
 
+**Later direction, 2026-12-19:** Sean approved an exact recreation of Blue Collar Market at G3405 Van Slyke Rd. The generic party-store prompt below is preserved as the provenance of study 07; its fictional-building instruction is superseded for future store art. Study 07 does not depict the actual market. See the current [art direction](../docs/ART_DIRECTION.md).
+
 ### All-night diner
 
 Output: concepts/06-all-night-diner.png
