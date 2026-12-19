@@ -10,7 +10,7 @@ This section records the game Sean described. Detailed numbers, employer, diner 
 - Timeless with a late-1980s/early-1990s feel. Flint is already in decline, but the plant still functions.
 - Ongoing industrial decline is a central theme: plants closing, jobs disappearing, layoffs, reduced shifts and a town losing opportunities.
 - The worker lives in a modest detached house: cheap and worn, with dated finishes, but structurally intact and serviceable. Ownership or rental status remains open.
-- Sean selected **Blue Collar Market at G3405 Van Slyke Rd** for a faithful recreation, including its real name and documented appearance/layout. See the [location references](docs/LOCATION_REFERENCES.md); the existing generic party-store study predates this choice.
+- Sean selected **Khirfan's Super-K at 2013 W Bristol Rd**, superseding the earlier Blue Collar choice. He approved the look of the [Super-K board](art/boards/07-super-k.png): pink curved awning, teal trim and the real shop's documented appearance. The board remains a direction study; exact 1990s details and the interior layout require further reference. See the [location references](docs/LOCATION_REFERENCES.md).
 - Pixel art, with Papers, Please as a visual reference for restrained presentation and readable work interactions.
 - Grim factory life: widespread drinking at work, hangovers, fatigue, emotional numbness and corner-cutting. Production continues while workers wear down.
 - Bitter, strange and often bleak humor. Injuries, routine and pressure to keep the line moving belong to the same everyday world. Supernatural elements remain unspecified.

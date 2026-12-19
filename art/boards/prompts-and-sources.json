@@ -1,7 +1,7 @@
 {
   "project": "Third Shift",
   "prepared_on": "2026-12-19",
-  "status": "Nine draft boards awaiting Sean's creative feedback. Five earlier approved concept studies unchanged.",
+  "status": "Super-K board appearance approved by Sean; eight other boards remain draft. Five earlier approved concept studies unchanged.",
   "palette": {
     "coal": "#1B2028",
     "steel": "#35454D",
@@ -162,45 +162,37 @@
       "sources": []
     },
     {
-      "path": "art/boards/07-blue-collar-market.png",
-      "title": "Blue Collar Market",
-      "sha": "48569cd98ab6304f0ada9b9de281dea003487bb2",
+      "path": "art/boards/07-super-k.png",
+      "title": "Khirfan's Super-K",
+      "sha": "a370361baf47b784d21c9749fdeb901955810f17",
       "dimensions": [
         1672,
         941
       ],
-      "bytes": 1854107,
-      "status": "draft",
+      "bytes": 1972620,
+      "status": "appearance approved by Sean; direction study, not final production art",
       "generation_steps": [
         {
           "tool": "imagegen",
-          "prompt": "Create an original wide16:9 visual ART-DIRECTION BOARD for THIRD SHIFT, a grim pixel-art factory-worker game in Flint Michigan with a timeless late1980s/early1990s feel. Use a consistent charcoal-and-buff editorial board layout: slim top title strip, one large environment hero panel at left about60percent width, three smaller right-side detail panels, eight square color swatches along the bottom. Only concise legible large labels, no tiny explanatory paragraphs. Title BLUE COLLAR MARKET and small DRAFT tag. Right panels titled SIGN, MATERIALS, MORNING. All illustrations should use carefully authored chunky crisp pixel clusters, hard edges, flat2or3tone shading, restrained dithering, as if a480x270 narrative game world enlarged nearest-neighbor. No smooth photographic painting or glossy3D. Primary palette coal#1B2028 steel#35454D mutedgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4; add a restrained cobalt-blue architectural accent essential to this real shop's identity.\nThis board is a photo-informed concept of the ACTUAL Blue Collar Market at G3405 Van Slyke Rd. A verified GoogleMaps exterior photo by Michael H captioned April2022 shows the following frontage; reproduce these actual structural relationships faithfully rather than inventing a generic party store. A long very squat single-storey rectangular building with dark brown mottled brick facade and an oversized bright blue vertical-ribbed metal mansard-like fascia band running the entire front. The fascia has a flat upper edge and a slightly slanted projecting lower edge. A rectangular white sign is centered on the blue fascia, reading Blue Collar MARKET in dark blue letters, a small American flag graphic at its left and a plain circular emblem beside it. Keep the smaller strip below the name as indistinct pale letters, do not invent exact unreadable wording. Under the sign is a centered aluminum-framed glass entrance with a narrow fixed glass sidelight on the left and the main glass door on the right. Two squat square tinted windows sit to the left of the entrance and two to its right, spaced along the brown brick wall. The facade is broad, about four times as wide as its full height, not a narrow urban corner shop. There are small utilitarian floodlights above the fascia. A freestanding billboard structure rises behind the roof near the right half: show its framing and a blank dark advertisement panel, no modern ad, portrait or real person. A broad plain patched asphalt apron and modest parking spaces are directly in front, with a square-bodied brown1980s sedan parked off to one side. This photo establishes2022building geometry only; do not imply its fittings are proven1989facts. Put a small readable board footer label PHOTO-INFORMED EXTERIOR / PERIOD DRESSING DRAFT.\nHero scene: flat grey morning after third shift, weak cool light in whole windows, tired adult worker in navy jacket holding a lunch pail near the door, very small compared with the broad shop. Ordinary physical wear, intact and operating, not derelict or abandoned. No invented broken windows, threatening staff, crime, aggressive signs or gross filth. No view of an invented interior; the real interior layout is unverified. SIGN panel is a close pixel study of the actual blue ribbed fascia and centered white Blue Collar MARKET sign with flag. MATERIALS panel is a useful arranged study of blue ribbed metal, mottled brown brick, aluminum door frame and asphalt texture. MORNING panel repeats the same faithful facade at a smaller scale under cold early daylight, emphasizing the worker's drained posture rather than beautiful sunrise. Leave open room and quiet visual hierarchy. The emotional target is stale habit, an ordinary business still operating while workers are worn out. No cozy nostalgia, no cyberpunk neon, no modern vehicle, smartphone, QR code, vaping or modern storefront screens. Original pixel illustrations inspired by observed architecture, not a pasted photograph or copied GoogleMaps interface. No map logos or borders besides the board's editorial layout.",
+          "prompt": "Create an original wide16:9 visual ART-DIRECTION BOARD for THIRD SHIFT, a grim pixel-art game about working third shift at a Flint Michigan car plant. Timeless late1980s/early1990s feel. Use the same board family as the game's other studies: charcoal/buff editorial layout with a slim top title strip, one large environment hero panel at left(~65percent), three smaller right-side detail panels, eight square color swatches along the bottom. Large readable pixel-letter labels only, no tiny generated paragraphs. Main title KHIRFAN'S SUPER-K, small DRAFT tag. Detail headers AWNING, ENTRY, MORNING. Crisp chunky pixel clusters, hard edges, limited flat2or3tone shading, restrained dithering, readable silhouettes. Suggest a480x270 narrative game world enlarged nearest-neighbor; no glossy3D or photoreal painting. Base palette coal#1B2028 steel#35454D mutedgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4. Add restrained dusty rose/pink and muted teal accents essential to this actual store; keep the base eight palette swatches consistent with the set.\nACTUAL LOCATION: Khirfan's Super-K,2013WestBristolRoad,Flint. A supplied GoogleMaps owner photo captioned October2017 shows the following real building; the earliest available StreetView at the checked intersection viewpoint,September2008, already shows the pink curved awning and teal lower stripe. Use these observed structural relationships faithfully rather than inventing a generic liquor store. A small squat one-storey corner shop with tan/brown masonry lower walls and a very distinctive enormous rounded pink fabric/vinyl wraparound canopy. The canopy has a bulbous barrel-curved corner cap above the entrance at the LEFT side of the main frontage; the long rounded horizontal canopy extends toward the RIGHT over a row of broad white/aluminum-framed display windows. A muted TEAL STRIPE runs continuously along the lower edge of the pink canopy. Dark teal italic lettering KHIRFAN'S sits on the left rounded corner cap; SUPER K sits on the broad right canopy run. White/aluminum double glass entry doors are near the left corner under the curved cap, with paper posters on the glazing; use indistinct marks instead of current ads. A narrow square glass-block section separates the entrance from the right-hand window row. A short yellow bollard protects the entrance. Small blue/white newspaper boxes and a plain low display rack sit by the frontage. Shallow raised concrete curb, cracked broad asphalt parking apron and simple low roof with a squat grey vent/HVAC unit visible behind the canopy. A tall utilitarian roadside pole sign can sit near the outer right edge, with SUPER K name only and indistinct lower bands. No rooftop billboard, no blue mansard roof, no central symmetrical four-window facade: this is the pink-canopy Super-K building.\nHERO: cool flat morning after third shift, wet patched pavement, a boxy brown1980s sedan parked to the left without hiding the entry, one small exhausted adult worker in navy jacket holding a lunch pail near the door, shoulders slumped. Ordinary intact business still operating, financial fatigue, not apocalyptic ruin or cute nostalgia. Practical window glare, faint tired fluorescent light behind the glass but NO invented view of a detailed interior layout. No real staff portrait. Architectural angle is the recognizable three-quarter view from the lot, with the corner door at left and long window wall to right. AWNING panel studies the exact rose curved shape, teal stripe and KHIRFAN'S / SUPER K lettering as observed in the2017photo. ENTRY panel shows white-framed door, glass block, yellow bollard and worn sidewalk at closer scale. MORNING panel repeats the same faithful exterior in cold grey dawn with an exhausted worker. These are original pixel illustrations, no pasted photograph, map interface or Googlelogo. Hero footer in a clear buff strip: 'FORM: SEPT 2008 / DETAILS: OCT 2017' with a second smaller but legible line '1990s LETTERING / INTERIOR UNVERIFIED'. This text qualifies reference dates, not store advertising. Period car, morning weather, worker and incidental props are proposed game dressing. No modern car, smartphone, QR code, vape, LEDmenu, contemporary product packaging, neon spectacle, celebratory drinking, broken windows, threatening staff, crime or gore. Keep all labels comfortably inside their panels and the board suitable for comparing location art direction.",
           "reference_images_supplied": false
-        },
-        {
-          "tool": "imagegen",
-          "prompt": "Edit this existing Blue Collar Market art-direction board. Preserve the illustrations, facade geometry, layout, palette, materials and draft status exactly. Change only two pieces of explanatory lettering: change the right-hand panel header SIGN to 2022 SIGN; replace the long footer inside the hero panel with the concise two-line caption 'FORM CHECKED: SEPT 2008 STREET VIEW' and '1990s SIGNAGE / INTERIOR UNVERIFIED'. The oldest available date in the checked Google StreetView viewpoint was September2008; it confirms the broad brick frontage and blue fascia, while the legible sign detail was observed in an April2022photo. Keep those dates as reference qualifications, not advertising on the actual building. Maintain the existing large clear pixel-letter style, no tiny text, no overlap, and keep the two-line footer comfortably inside its buff panel with enough padding. This is a draft reference board, not a historically exact1990storefront. Do not change any other part of the image.",
-          "reference_images_supplied": "Prior original board; labels updated after historical check"
         }
       ],
-      "source_notes": "Actual facade relationships inform this draft. Empty billboard, 1980s car, morning light and worker are proposed period dressing. Exact1989appearance and interior layout remain unverified. No source photograph or browser screenshot is copied into the project.",
+      "source_notes": "Observed actual storefront relationships inform this original pixel illustration. Weather, car, worker and incidental dressing are fictional. Exact1990slettering and interior remain unverified.",
       "sources": [
         {
-          "url": "https://www.google.com/maps/search/?api=1&query=Khirfans+Blue+Collar+Market+Flint&query_place_id=ChIJU5FVZfx4I4gRtN_M3FnUi4E",
-          "caption": "Michael H / April2022 storefront photograph"
+          "title": "Owner photo supplied by Sean",
+          "date": "October 2017",
+          "photo_id": "CIHM0ogKEICAgIC8r8OIEA",
+          "url": "https://www.google.com/maps/search/?api=1&query=Khirfan%27s+Super-K%2C+2013+W+Bristol+Rd%2C+Flint",
+          "supports": "Pink rounded awning, teal band and lettering, corner entrance, window/glass-block relationships."
         },
         {
-          "observed_on": "2026-12-19",
-          "oldest_at_checked_viewpoint": "September 2008",
-          "other_visible_dates": [
-            "June 2011",
-            "August 2016",
-            "March 2022",
-            "May 2025"
-          ],
-          "pano_id": "Clkjevs4S8rqGp5abMTo9A",
-          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Clkjevs4S8rqGp5abMTo9A&heading=172.08&pitch=0",
-          "observations": "The broad brick frontage, blue fascia and central glass entry are visible in September2008. The image is low resolution; exact lettering,1990sappearance and interior layout are not established. The readable sign study is based on April2022photo."
+          "title": "Earliest capture at checked Super-K intersection viewpoint",
+          "date": "September 2008",
+          "pano_id": "pEua3AfVAOnvnkKYc2T-6A",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=pEua3AfVAOnvnkKYc2T-6A&heading=232.23&pitch=0",
+          "supports": "Pink curved canopy and teal trim already present; low resolution does not establish exact1990sdetails."
         }
       ]
     },
@@ -244,6 +236,13 @@
           "supports": "Caption identifies bartender JeanneBonner behind Latina's bar near GMFlintTruckAssembly during the2019 strike. This supplies a social/geographic connection and a dated later bar-image lead; no photograph is copied into the art."
         }
       ]
+    }
+  ],
+  "archived_studies": [
+    {
+      "path": "art/boards/archive/07-blue-collar-market.png",
+      "provenance": "art/boards/archive/blue-collar-provenance.json",
+      "reason": "Sean changed selected store to Super-K."
     }
   ]
 }

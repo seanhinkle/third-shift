@@ -1,8 +1,8 @@
 # Third Shift: location boards and mood board
 
-Draft v1, prepared 2026-12-19 for [task #18](https://github.com/seanhinkle/third-shift/issues/18).
+Direction set v2, updated 2026-12-19 for [task #18](https://github.com/seanhinkle/third-shift/issues/18).
 
-Nine original visual boards: one overall mood board and eight location boards. Each pairs a hero composition with prop, material, posture or lighting studies and the shared palette. **All new boards await Sean's creative feedback.** The five earlier approved concept studies remain unchanged; these are high-resolution direction studies, not finished game backgrounds or sprites.
+Nine original visual boards: one overall mood board and eight location boards. Each pairs a hero composition with prop, material, posture or lighting studies and the shared palette. **Sean approved the Super-K board's look; the other eight boards remain drafts.** The five earlier approved concept studies remain unchanged; these are high-resolution direction studies, not finished game backgrounds or sprites.
 
 ## Board index
 
@@ -15,7 +15,7 @@ Nine original visual boards: one overall mood board and eight location boards. E
 | [04 - Factory arrival](04-factory-arrival.png) | Buff-brick entrance, timecard, working lot and emptier variant | September 2008 confirms broad low wings at the checked frontage; rounded entrance unverified at that road point. Approved baseline and fictional decline detail. |
 | [05 - Assembly floor](05-assembly-floor.png) | Four-bolt part, air tool, repetition and impaired/exhausted posture | Fictional engine-production station; not a historical engineering drawing. |
 | [06 - Smoke break](06-smoke-break.png) | Side door, coffee/cigarette habit, posture and cold light | Fictional doorway and weather beside an operating plant. |
-| [07 - Blue Collar Market](07-blue-collar-market.png) | Real storefront form, sign detail, materials and morning | Form checked against September 2008 Street View at the checked Stephens Avenue viewpoint; readable sign detail from April 2022. 1990s lettering/interior unverified. |
+| [07 - Khirfan's Super-K](07-super-k.png) | Pink canopy, teal trim, corner entry and morning | Appearance approved by Sean. Form checked September 2008; details from October 2017 owner photo. Exact 1990s lettering/interior unverified. |
 | [08 - Morning bar](08-morning-bar.png) | Counter, drink/smoke props, tired posture and flat daylight | Fictional bar with later local context; no exact Latina interior or period opening hour claimed. |
 
 Exact generation prompts, edit history, source notes and verified PNG blob hashes are in [prompts-and-sources.json](prompts-and-sources.json). These are original illustrations; no source photograph or browser screenshot is pasted into the boards.
@@ -24,7 +24,7 @@ Exact generation prompts, edit history, source notes and verified PNG blob hashe
 
 Sean asked for 1990s references or the oldest available Street View, rather than assuming current appearances are period-correct.
 
-- **Blue Collar:** the checked date selector offered May 2025, March 2022, August 2016, June 2011 and **September 2008**. The oldest view at that viewpoint shows the broad brick frontage, blue fascia and central glass entry. [Open the 2008 panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=Clkjevs4S8rqGp5abMTo9A&heading=172.08&pitch=0). This does not establish its exact 1990s sign or interior. The sign close-up uses Michael H's photograph captioned April 2022, accessed through the [address-matched place](https://www.google.com/maps/search/?api=1&query=Khirfans+Blue+Collar+Market+Flint&query_place_id=ChIJU5FVZfx4I4gRtN_M3FnUi4E). The board labels those dates directly.
+- **Super-K:** the checked selector's oldest capture is **September 2008**, already showing the pink curved canopy and teal stripe. [Open that view](https://www.google.com/maps/@?api=1&map_action=pano&pano=pEua3AfVAOnvnkKYc2T-6A&heading=232.23&pitch=0). The supplied owner photo is captioned **October 2017** in the [Super-K gallery](https://www.google.com/maps/search/?api=1&query=Khirfan%27s+Super-K%2C+2013+W+Bristol+Rd%2C+Flint); it supplies closer entry, window, awning and lettering detail. The board dates these references directly. Exact 1990s lettering and interior remain unverified.
 - **Capitol:** business chronology covers the target period, but no 1990s exact-site photo was retrieved. An earlier dated interior source is Joseph Dennis's [banquet-room mural photograph, taken 15 February 2013](https://www.flickr.com/photos/jhdennis/8494062964/). The depicted 1992-1996 Buick does not date the photo or establish when the mural was painted. The board remains a fictional diner interior.
 - **Morning bar:** [Latina's official site](https://www.latinarestaurant.com/) and a [2017 owner interview](https://flintside.com/latina-restaurantand-pizzeria/) provide a period-linked local business reference. Later bar imagery is context. The game board is explicitly fictional; 1990s furnishings and early-morning hours are not authenticated.
 - **Factory frontage:** the earliest capture in the checked Van Slyke viewpoint was **September 2008**. It shows broad low buff/beige wings, brick lower wall, rooftop vents and chain-link fencing. The rounded entrance is outside that checked view, so its earlier appearance remains unverified. [Open the factory panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=5ET-43AaYzl116PHacRbEQ&heading=262.83&pitch=0).
@@ -34,7 +34,7 @@ See [the full location research](../../docs/LOCATION_REFERENCES.md) and [art bri
 
 ## Review and next art pass
 
-Judge atmosphere, composition, the real Blue Collar building identity, character posture and readable interaction areas. The next production pass should settle layouts, props and dialogue-safe areas, then draw consistent native-resolution layers. Repeated-route decline variants remain fictional story proposals; the player's plant starts operational and the worker's house stays intact.
+Judge atmosphere, composition, the approved Super-K building identity, character posture and readable interaction areas. The next production pass should settle layouts, props and dialogue-safe areas, then draw consistent native-resolution layers. Repeated-route decline variants remain fictional story proposals; the player's plant starts operational and the worker's house stays intact.
 
 ## Boards
 
@@ -66,10 +66,14 @@ Judge atmosphere, composition, the real Blue Collar building identity, character
 
 ![Smoke break draft art-direction board](06-smoke-break.png)
 
-### Blue Collar Market
+### Khirfan's Super-K — approved appearance
 
-![Blue Collar Market draft art-direction board](07-blue-collar-market.png)
+![Khirfan's Super-K art-direction board](07-super-k.png)
 
 ### Morning bar
 
 ![Morning bar draft art-direction board](08-morning-bar.png)
+
+## Archived earlier store choice
+
+Sean superseded Blue Collar with Super-K. The [former Blue Collar board](archive/07-blue-collar-market.png) and [its original prompts/source record](archive/blue-collar-provenance.json) remain available for provenance; they do not govern the current store art.
