@@ -8,7 +8,7 @@ Sean explicitly approved using an **exact copy of Blue Collar Market**. The sele
 
 Study 07 is the earlier generic mood study; it is not a portrait of Blue Collar and has not become an approved exact recreation. The existing Super-K photograph shows a different shop and cannot establish Blue Collar's layout. Missing visual details remain unresolved until verified; the historical evidence gaps below remain unchanged.
 
-A follow-up address-matched [Blue Collar profile](https://www.loc8nearme.com/michigan/flint/khirfans-blue-collar-market/3732829/) was retrieved on 2026-12-19. Its returned page surfaced no usable exterior/interior photographs. The next store-art pass needs a clear address-matched exterior view, readable signage and an interior/counter view; record each image's date rather than presenting a later view as 1989.
+The address-matched [Blue Collar profile](https://www.loc8nearme.com/michigan/flint/khirfans-blue-collar-market/3732829/) initially surfaced no usable photographs. A subsequent live Google Maps check on 2026-12-19 located Michael H's exterior photo captioned April 2022. Following Sean's request for the earliest available imagery, the checked Stephens Avenue Street View date selector reached **September 2008**, showing the same broad brick frontage, blue fascia and central glass entry. [2008 panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=Clkjevs4S8rqGp5abMTo9A&heading=172.08&pitch=0). The [Blue Collar board](../art/boards/07-blue-collar-market.png) labels the 2008 form check and 2022 sign detail separately. The exact 1990s lettering and interior/counter layout remain unverified.
 
 ## Recommended anchors
 
@@ -69,3 +69,13 @@ These tasks can proceed without retuning the assembly minigame while human playt
 | 6 | Ambient sound plan | Refrigerator hum, diner crockery, coffee warmer, distant plant rumble and fluorescent buzz. Prepare a cue list; any later recordings need clear rights/provenance. |
 
 Human M1/M2 playtests remain tracked in issues #2 and #7. This pass adds research and draft art only.
+
+## Visual board set and earlier-photo follow-up
+
+The [nine-board set](../art/boards/README.md) now records the overall mood and eight main locations. All boards are draft original illustrations; the older concept studies retain their existing approval status. No source photographs or browser screenshots are copied into the set.
+
+No 1990s exact-site Capitol photo was retrieved. Joseph Dennis's [Capitol banquet-room mural photograph](https://www.flickr.com/photos/jhdennis/8494062964/) is explicitly taken 15 February 2013. Its 1992–1996 Buick subject is not proof of the mural's installation date. Earlier archive leads remain unviewed: they do not upgrade this photo into period evidence.
+
+For the proposed morning bar, [Latina](https://www.latinarestaurant.com/) at 1370 W Bristol supplies local context; a [2017 owner interview](https://flintside.com/latina-restaurantand-pizzeria/) dates its opening to 1967. Later bar imagery and current hours do not authenticate a 1990s interior or early-morning service. The [bar board](../art/boards/08-morning-bar.png) is explicitly fictional, with no named staff or exact venue portrait.
+
+**Factory frontage:** the earliest capture in the checked Van Slyke viewpoint was **September 2008**. It shows broad low buff/beige wings, brick lower wall, rooftop vents and chain-link fencing. The rounded entrance is outside that checked view, so its earlier appearance remains unverified. [Open the factory panorama](https://www.google.com/maps/@?api=1&map_action=pano&pano=5ET-43AaYzl116PHacRbEQ&heading=262.83&pitch=0).

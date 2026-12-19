@@ -1,0 +1,249 @@
+{
+  "project": "Third Shift",
+  "prepared_on": "2026-12-19",
+  "status": "Nine draft boards awaiting Sean's creative feedback. Five earlier approved concept studies unchanged.",
+  "palette": {
+    "coal": "#1B2028",
+    "steel": "#35454D",
+    "green": "#526861",
+    "buff": "#9A8064",
+    "cream": "#D2D1AE",
+    "ochre": "#C5A044",
+    "ember": "#B65C3B",
+    "mist": "#A6B1B4"
+  },
+  "notes": "Original generated illustrations; source photographs are linked, not pasted into the project. Earliest imagery dates and fictional proposals are distinguished in README.md.",
+  "boards": [
+    {
+      "path": "art/boards/00-overall-mood.png",
+      "title": "Overall Mood",
+      "sha": "c4a2b558673bdf27dacb6119ed4ee4b7092cff84",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 1969829,
+      "status": "draft",
+      "generation_steps": [
+        {
+          "tool": "imagegen",
+          "prompt": "Create an ORIGINAL VISUAL ART-DIRECTION MOOD BOARD for THIRD SHIFT, a grim pixel-art game about a Flint Michigan auto-plant worker on third shift. Wide16:9 landscape board. A clean restrained charcoal editorial layout: narrow top title band, six well-separated rectangular image panels in a coherent2-row by3-column montage, thin muted buff dividers, and a footer containing eight large square color swatches. Title in large simple cream block lettering: THIRD SHIFT / MOOD. Small DRAFT tag. Optional panel labels are only short large block words: HOME, ROUTE, DINER, LINE, BREAK, MORNING. No paragraphs, no tiny annotations, no decorative tape or scrapbook gimmicks.\nALL SIX PANELS are original carefully authored pixel art, hard-edged chunky clusters with a480x270-game-screen feeling enlarged nearest-neighbor; controlled limited colors, flat2–3tone shading, restrained dithering and readable silhouettes. Palette family: coal #1B2028, steel #35454D, shop green #526861, buff brick #9A8064, fluorescent cream #D2D1AE, ochre #C5A044, ember #B65C3B, morning mist #A6B1B4. Broad restrained visual grammar of Papers Please with entirely original environments/assets/layout. Timeless Flint, Michigan with late1980s/early1990s props and no specific calendar year.\nPANELS: HOME—a cheap intact detached Flint bungalow kitchen at evening, wood-veneer cabinets, yellowed working appliances, coffee maker, bills, ashtray and work jacket; dim tired practical light, not cozy aspirational nostalgia. ROUTE—long low operating buff-brick factory along Van Slyke/Bristol-type arterial at night, boxy sedans under sodium lights, patched asphalt, an adjacent dark storefront and sparse traffic. DINER—a stale ordinary coney counter, maroon vinyl, tired waitress and two hunched regulars, heavy coffee mugs, weak cream light through smoke. LINE—oppressive fluorescent production hall, pneumatic nutrunner beside a dark engine cover in a yellow fixture, four readable bolt locations, green bins and distant worn-out workers, a relentlessly functioning line. BREAK—two exhausted adult workers outside a lit side door before dawn, cigarette ember and paper cup against cold brick and chain-link, no bonding smiles or heroic postures. MORNING—flat cold grey street after shift, a worker sitting in an older sedan, modest houses and an unoccupied shop window, a barely lit business beyond; no identifiable real store facade.\nOVERALL FEEL: everything continues while opportunities shrink; fatigue, hangovers, detachment, cheap habits and bitter humor. Functioning places with accumulated minor neglect, not abandoned ruins. Clothing is plain navy jackets, work trousers and boots. Material echoes across panels: stained laminate, worn maroon vinyl, scuffed brick, dirty steel, old paper. Night should feel long, morning flat and unrewarding. Avoid sentimentality, beauty-poster sunrise, glossy retro diner, cheerful workers, poverty spectacle, zombies, gore, ruined buildings, modern cars, smartphones, QR codes, touchscreens, cyberpunk neon, GM branding or a literal Blue Collar Market building. No source photographs reproduced; every picture is an original fictional composition. This is a draft mood board, not exact historical reconstruction or final game sprites.",
+          "reference_images_supplied": false
+        }
+      ],
+      "source_notes": "Original fictional-composite art informed by approved project studies and art direction. No documentary photograph is reproduced. Modern factory sources inform massing/materials, not an authenticated1990layout.",
+      "sources": []
+    },
+    {
+      "path": "art/boards/01-workers-home.png",
+      "title": "Worker's home",
+      "sha": "dcb79c34c5948657c26c484ad863c8f43aacd7a5",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 2311385,
+      "status": "draft",
+      "generation_steps": [
+        {
+          "tool": "imagegen",
+          "prompt": "Create an original visual art-direction BOARD for the pixel-art game THIRD SHIFT. Landscape16:9 board with coal-charcoal paper framing, a slim top title strip in large legible buff/cream block lettering reading '01 WORKER'S HOME', and a small clearly legible DRAFT tag at upper right. Use a disciplined editorial grid: one large hero environment panel at left covering60–65percent of the width, three smaller equally sized vignette panels stacked down the right, and eight square color swatches in a narrow footer. No tiny generated prose, hex labels, gameplay UI or decorative collage clutter. This is a genuine designed concept board with multiple coordinated visual panels, not just one scene. Everything inside the panels should be original restrained chunky hard-edged pixel-art, flat two-or-three-tone material shading, sparse deliberate dithering and crisp nearest-neighbor pixel clusters as if authored at480x270 per environment; no photoreal photography, smooth airbrush, painterly blur, 3D rendering or vector icons. Palette in footer order: coal#1B2028, steel#35454D, muted shop green#526861, buff brick#9A8064, fluorescent cream#D2D1AE, ochre#C5A044, ember#B65C3B, cold mist#A6B1B4. Timeless Flint Michigan near Van Slyke/Bristol with late1980s/early1990s feeling. Grim, financially tired, exhausted ordinary life; not cute retro nostalgia.\nHERO LEFT: slightly elevated three-quarter view into a small closed-in kitchen in a modest detached postwar worker's house, at evening wake-up before third shift. Cheap dark1970s wood-veneer cabinets, all doors attached, yellowed cream walls and some dark wood paneling, scratched beige laminate counter, working ivory refrigerator and electric coil-burner range. A drip coffee maker, chipped off-white mug, plain glass ashtray with cigarette ends and bread loaf occupy readable spots. A small scratched Formica table with mismatched vinyl/chrome chairs; a tired clothed adult worker in navy shirt and jeans sits hunched at the edge staring into coffee, drained neutral face. Boots and navy jacket by the hall. Cool blue dusk at one window shows an adjacent small detached house, while one weak yellow ceiling fixture lights the room. Dated mustard/brown linoleum, ordinary scuffs and repairs, no broken structure or overwhelming filth. No luxury apartment, no picturesque farmhouse.\nRIGHT TOP, short label EXTERIOR: the same compact one-storey side-gabled house, faded cream horizontal siding, dark green trim, intact dark shingle roof, concrete stoop and short metal handrail, dented-but-serviceable metal door awning, narrow driveway toward a detached one-car rear garage, boxy1980s sedan. Ordinary small neighboring houses and bare trees; affordable and kind of shitty but fully occupied and sound.\nRIGHT MIDDLE, short label DAY SLEEP: plain small bedroom in that house during grey daylight, heavy brown curtains mostly closed with an uncomfortable strip of light along one edge, rumpled but intact bed, cheap veneer nightstand, analog clock radio, navy work clothes dropped on a chair. The exhausted worker lies fully covered beneath a thin blanket. Restrained depressing quiet, no sensational horror.\nRIGHT BOTTOM, short label HABIT: close material/prop grouping of the coffee mug, ashtray, scratched laminate edge, nicotine-yellow switch plate and old work thermos. Show tactile cheap aging materials without grotesque dirt. Eight swatches footer, balanced margins and aligned panel gutters. No legible brands or calendar dates. Draft original fictional home, not a reconstruction of a named real property.",
+          "reference_images_supplied": false
+        }
+      ],
+      "source_notes": "Original fictional house, following approved house/kitchen studies 04/05, which ground broad forms in current Westgate housing references. Kitchen/exterior/bedroom details and unnamed worker are artistic proposals; no exact property or historical interior reconstruction.",
+      "sources": []
+    },
+    {
+      "path": "art/boards/02-van-slyke-route.png",
+      "title": "Van Slyke route",
+      "sha": "524c94fd17e6d632318a2d01377db7e1f7008d0b",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 2353074,
+      "status": "draft",
+      "generation_steps": [
+        {
+          "tool": "imagegen",
+          "prompt": "Create an original visual art-direction BOARD for the pixel-art game THIRD SHIFT. Landscape16:9 board. Match an editorial series: coal-charcoal worn paper framing, slim top strip with large legible buff/cream block lettering '02 VAN SLYKE ROUTE', and a small clearly legible DRAFT tag at upper right. One large hero environment panel at left covering60–65percent of width, three equally sized detail vignettes stacked at right, narrow footer with eight square color swatches. Clean aligned panel gutters, generous hierarchy, no tiny generated prose, hex labels, game UI or decorative collage clutter. Every image panel uses original restrained chunky hard-edged pixel-art, flat two-or-three-tone material shading, sparse deliberate dithering and crisp nearest-neighbor pixel clusters as if authored at480x270 per environment. No photography, photoreal finish, smooth painting/airbrush, vector icons or3D. Footer palette in order: coal#1B2028, steel#35454D, muted shop green#526861, buff brick#9A8064, fluorescent cream#D2D1AE, ochre#C5A044, ember#B65C3B, cold mist#A6B1B4.\nSETTING: a fictional composite commute through the Van Slyke/Bristol corridor of Flint Michigan, timeless late1980s/early1990s feel, declining local trade around a still-running factory. This is a visual direction board, not a geographically exact reconstruction or map. Grim, exhausted repetition, never cute retro nostalgia or postapocalyptic abandonment.\nHERO LEFT: wide low eye-level view down an ordinary broad industrial arterial at about10:30pm before third shift. Patched damp asphalt and faded white lane markings lead toward a very long operating plant on the right, with buff brick administrative frontage, muted green tall window divisions and attached low grey factory sheds. Occupied employee lot behind chain-link fence, ordinary boxy1980s sedans and square-bodied pickups under sparse dull amber street lamps, warm rectangle windows suggesting night work continues. On the nearer left edge, modest occupied single-storey detached houses sit back from the side street, cream siding, short lawns, sidewalks, narrow drives and bare mature trees; further along are two small utilitarian roadside shops, one lit and one dark, faded signs without legible business names. Utility poles, overhead wires and low rooflines, industrial sprawl rather than picturesque urban center. A slumped worker carrying a metal lunchbox walks at the road edge towards the plant, small against the horizontal building. Cold flat inkblue sky, no vivid sunrise or neon glow. Keep the street usable, with no huge rubble or burned houses.\nRIGHT TOP, short label MATERIAL: close view of repaired asphalt seam, faded parking stripe, concrete curb and chain-link fence foot under flat amber light, ordinary accumulated wear.\nRIGHT MIDDLE, short label ROUTINE: a tired adult worker in navy jacket and jeans beside an older boxy sedan, shoulders slumped, lunch pail in one hand, absent face, a plain paper coffee cup on the car roof. Plain regular workday posture, no heroic posing.\nRIGHT BOTTOM, short label MORNING: a second view of a short row of ordinary small businesses under bleak grey morning light; one empty window with a faded blank fascia and a small unlettered paper notice, next to one still-open plain shop. Distant active factory windows remain lit, fewer parked cars. This is a proposed fictional decline cue, not a real named closure.\nLeave all shop identity labels generic and unreadable: do not depict a guessed Blue Collar Market facade or any exact named store. No current vehicles, smartphones, QR codes, LED billboards, modern traffic displays, vaporwave, dramatic cinematic skies, overt horror or gore. Draft multi-panel board with strong readable silhouettes and honest Flint material character.",
+          "reference_images_supplied": false
+        }
+      ],
+      "source_notes": "Original fictional corridor composition informed by broad Van Slyke/Bristol industrial mass and Westgate housing forms documented in ART_DIRECTION.md. No exact map, route, storefront or period streetscape reconstruction. Morning vacancy is a proposed fictional decline cue; does not depict guessed Blue Collar building.",
+      "sources": []
+    },
+    {
+      "path": "art/boards/03-diner.png",
+      "title": "All-night diner",
+      "sha": "86d2b6780cfb965e8ad6395f467ebc9867777282",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 2217702,
+      "status": "draft",
+      "generation_steps": [
+        {
+          "tool": "imagegen",
+          "prompt": "Create an original visual art-direction BOARD for the pixel-art game THIRD SHIFT. Landscape16:9 board in the same restrained editorial series: coal-charcoal worn paper framing, slim top strip with large legible buff/cream block lettering '03 ALL-NIGHT DINER', small clearly legible DRAFT tag at upper right. Use one large hero environment panel at left covering60–65percent of width, three equally sized detail vignettes stacked at right, and eight square color swatches in narrow footer. Straight aligned panel gutters, strong hierarchy. No tiny generated prose, hex labels, gameplay UI or decorative scrapbook clutter. Every panel uses carefully authored original hard-edged chunky pixel-art, flat two-or-three-tone material shading and small deliberate areas of dithering, readable silhouettes, as if480x270 environments enlarged nearest-neighbor. No photography, photoreal finish, smooth painting/airbrush, vector icons or3D. Footer palette in order: coal#1B2028, steel#35454D, muted shop green#526861, buff brick#9A8064, fluorescent cream#D2D1AE, ochre#C5A044, ember#B65C3B, cold mist#A6B1B4.\nSETTING: an ordinary workers' coney restaurant in Flint Michigan near Van Slyke/Bristol around10:15pm before third shift, timeless late1980s/early1990s feeling. Fictional restaurant inspired by Capitol Coney Island's local position and factory clientele, not an exact reconstruction of its interior, logo, staff or hours. Grim financially tired functioning place, stale coffee, smoke and exhausted routine; not glamorous retro nostalgia.\nHERO LEFT: seated eye-level view from a cheap worn maroon vinyl booth across a scratched cream laminate tabletop toward a long practical service counter. Foreground off-white heavy coffee cup, folded plain paper menu with indistinct marks and glass ashtray with a few cigarette ends. Middle distance tired adult waitress around40, brown hair tied back, ordinary off-white blouse and faded burgundy apron, unglamorous drained neutral expression, holding a coffee pot and looking at the player. Keep her silhouette clear, no smiling service pose. A hunched adult worker in navy jacket sits further down the counter staring into coffee; another man in a worn coat sits alone near a window. Plain chrome-based stools, dark wood veneer panels, coffee warmer, stacked dishes and narrow working kitchen pass. One small specials board with illegible chalk marks. Weak cream fluorescent light gives everything a stale yellow cast; cold dark blue through wide windows, older boxy sedan outside and distant lit factory roofline/windows. Intact open building, ordinary scuffs, booth seam repair, jackets kept on, a little cigarette haze collecting near a ceiling light. No picturesque Americana chrome spectacle, kitschy memorabilia or cinematic warmth.\nRIGHT TOP, short label MATERIAL: close tabletop crop of heavy mug and cold coffee ring, metal-edged laminate, worn maroon vinyl seam and small ashtray. Four readable cheap aging surfaces.\nRIGHT MIDDLE, short label WAITRESS: restrained chest-up portrait of that same tired waitress with coffee pot, looking slightly past the viewer, downturned mouth and emotionally checked-out posture, cream blouse/burgundy apron. Ordinary unsexualized working adult, no exaggerated caricature or glamour.\nRIGHT BOTTOM, short label NIGHT LIGHT: the restaurant's modest window from inside, reflected fluorescent tube, low-lit booth edge, cold blue parking apron, older sedan and a few operating factory windows beyond. Quiet oppressive light contrast, not neon or a beautiful sunrise.\nNo real restaurant names or logos; header title is the only venue label. No modern screens, phones, QR codes, card-tap terminal, contemporary branded packaging, vaping, current cars, gore, supernatural horror or abandoned ruins. Draft multi-panel visual board, not final game assets; maintain calm readable composition and grounded pixel clusters.",
+          "reference_images_supplied": false
+        }
+      ],
+      "source_notes": "Original fictional coney restaurant inspired by Capitol's corridor position and worker clientele, following approved palette and earlier draft diner study06. No real business branding or staff. Specific interior, dishes, fictional waitress, hour, smoke, wear and window view are artistic proposals; later photographs do not authenticate1989 interiors or hours. Blue Collar's exact-copy direction concerns the store, not this fictional diner.",
+      "sources": []
+    },
+    {
+      "path": "art/boards/04-factory-arrival.png",
+      "title": "Factory Arrival",
+      "sha": "372427bb091d5ade12091d6b70f66998db3835cb",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 1948077,
+      "status": "draft",
+      "generation_steps": [
+        {
+          "tool": "imagegen",
+          "prompt": "Create an ORIGINAL pixel-art LOCATION DESIGN BOARD for THIRD SHIFT, a grim factory-worker game set in Flint Michigan with a timeless late1980s/early1990s feel. Wide16:9 landscape. Use a restrained editorial layout on charcoal: slim top title strip with large cream block lettering FACTORY ARRIVAL and small DRAFT tag; one large hero environment panel at left occupying60–65%width, three smaller detail panels vertically stacked at right, thin muted buff dividers and generous clear gutters; footer with eight square palette swatches. Only short large labels on the right: TIMECARD, MATERIAL, DECLINE. No paragraphs, tiny annotations, arrows, numbering or decorative scrapbook tape.\nAll panels are original carefully authored pixel art with hard chunky clusters, controlled limited colors, flat2–3tone shading and modest dithering. Suggest a480x270 native game image enlarged nearest-neighbor. Palette: coal #1B2028, blue-grey steel #35454D, shop green #526861, buff brick #9A8064, fluorescent cream #D2D1AE, ochre #C5A044, ember #B65C3B, cold mist #A6B1B4. Broad restrained visual grammar of Papers Please with entirely original layout/assets.\nHERO LEFT: arrive at a still-operating auto plant around10:50pm. Flint Van Slyke/Bristol corridor massing: broad buff-brick administration front with gently rounded projecting entrance and tall vertical greenish window divisions, attached long low grey manufacturing sheds. Industrial horizontal scale dwarfs people. A patched, worn, lightly wet asphalt employee lot with faded lines, old boxy sedans, one square-bodied pickup, chain-link employee gate, yellow bollards, simple lamp posts. Three small adult workers in plain navy/brown jackets, jeans/work trousers and boots walk hunched toward fluorescent doors carrying battered lunch pails. A tired worker in foreground seen from behind. Cold late-autumn night, bare branch at an edge, modest amber lot lights, no glamorous dramatic sky. Lit factory windows and plain steam convey ongoing production. Tired habit, job insecurity, institutional indifference; no smiles or heroic posed labor.\nRIGHT TOP TIMECARD: close detail of an analog punch clock and a rack of worn paper timecards, rubbed paint and a work-sleeved hand inserting a card. No readable text or actual employee names; no digital screen. RIGHT MIDDLE MATERIAL: cropped buff brick, deepgreen industrial window mullions, patched concrete and scuffed yellow bollard; a small stained coffee cup at the base. RIGHT BOTTOM DECLINE: small alternate view of the same running factory lot with several fewer parked cars and one far wing unlit, showing a possible fictional later state. The operating entrance remains bright. This is a proposed game cue, not a documented real closure.\nEverything functional but worn; people mentally checked out. No abandoned plant, ruin, broken windows, collapsed roofs, neon/cyberpunk, modern EVs, smartphones, QR codes, touchscreens, GM logos, readable corporate signs, gore or supernatural horror. This is an original draft fictional-composite board based on Flint factory massing and the project's approved arrival study, not a literal historical plant portrait or final sprite sheet. Keep strong simple shapes and readable pale doorway as arrival destination.",
+          "reference_images_supplied": false
+        }
+      ],
+      "source_notes": "Original fictional-composite art informed by approved project studies and art direction. No documentary photograph is reproduced. Modern factory sources inform massing/materials, not an authenticated1990layout.",
+      "sources": [
+        {
+          "title": "Earliest checked Van Slyke factory Street View",
+          "date": "September 2008",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=5ET-43AaYzl116PHacRbEQ&heading=262.83&pitch=0",
+          "supports": "Broad low industrial wings, buff/beige masonry, brick lower wall, rooftop vents and chain-link. Rounded entrance is outside the checked view; its period appearance remains unverified."
+        }
+      ]
+    },
+    {
+      "path": "art/boards/05-assembly-floor.png",
+      "title": "Assembly Floor",
+      "sha": "5093efda3a5ab2f96e43b5b714eba86e7e5904e1",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 1872245,
+      "status": "draft",
+      "generation_steps": [
+        {
+          "tool": "imagegen",
+          "prompt": "Create an ORIGINAL pixel-art LOCATION DESIGN BOARD for THIRD SHIFT, a grim factory-worker game set in Flint Michigan with a timeless late1980s/early1990s feel. Wide16:9 landscape. Restrained charcoal editorial layout: slim top title strip with large cream block lettering ASSEMBLY FLOOR and a small DRAFT tag; large hero environment panel at left occupying60–65%width, three smaller detail panels stacked at right, thin muted buff dividers and clear gutters; footer with eight square palette swatches. Only short large right-panel labels: FOUR BOLTS, AIR TOOL, PRESSURE. No tiny annotations, paragraphs, arrows, numbering or decorative tape.\nAll panels are original carefully authored pixel art, hard-edged chunky clusters with a480x270 native-game feeling enlarged nearest-neighbor. Controlled limited colors, flat2–3tone surfaces, restrained dithering and strong readable silhouettes. Palette: coal #1B2028, blue-grey steel #35454D, shop green #526861, buff brick #9A8064, fluorescent cream #D2D1AE, ochre #C5A044, ember #B65C3B, cold mist #A6B1B4. Broad restrained visual grammar of Papers Please with entirely original environments/assets/layout.\nHERO LEFT: slightly elevated first-person view across a plain dark metal engine cover clamped horizontally in a scuffed yellow industrial fixture on a roller conveyor. Exactly FOUR distinct large bright bolt heads sit at its four corner positions. Keep the four bolt points spacious, clear and unobscured as the main interaction area. One cream knit-gloved left hand rests near the fixture edge; the right hand holds a tethered orange-grey pneumatic nutrunner just to one side of the part, not over a bolt. Green parts bins and a socket tray flank the work surface. A coiled black air hose hangs from overhead. The background stretches into an oppressive active manufacturing hall: repeated steel columns/trusses, cream fluorescent strips, yellow rails and muted green machinery. Small worn-out adult workers in plain navy clothes are slumped, slow and emotionally checked out; the line keeps arriving regardless. No grand heroic worker silhouettes. Bright pale industrial lighting, greener and harder than any other game location. Grease on gloves, scratched paint, coffee residue and stale air; functioning machinery, not a ruin.\nRIGHT TOP FOUR BOLTS: a simpler close detail of the same cover and four bolt points in the yellow fixture, emphasizing a readable four-corner arrangement; no intricate realistic engineering claim. RIGHT MIDDLE AIR TOOL: close isolated study of a rubbed orange/grey pneumatic nutrunner, curled air hose, cream knit glove and a few worn sockets on steel. RIGHT BOTTOM PRESSURE: a tired adult worker leaning against a parts bin during a fleeting gap, one hand to forehead, plain paper coffee cup on the edge, a small anonymous brown bottle partly hidden behind a rag. His face conveys hangover and absence, no smile or celebratory drinking; repeated machinery still running behind him. These are fictional character and prop proposals.\nAvoid modern touchscreens, robots as main subjects, LED decorative lighting, smartphones, QR codes, branded bottles, corporate logos, futuristic equipment, gore, injuries, supernatural horror, abandoned machinery, glossy render or cinematic depth-of-field. This is a draft fictional-composite composition/material board based on the project's approved assembly study, not a literal1989 plant layout, mechanically accurate assembly diagram, final game interface or sprite sheet. Concentrate contrast on cover/bolts/hands, keep background lower contrast.",
+          "reference_images_supplied": false
+        }
+      ],
+      "source_notes": "Original fictional-composite art informed by approved project studies and art direction. No documentary photograph is reproduced. Modern factory sources inform massing/materials, not an authenticated1990layout.",
+      "sources": []
+    },
+    {
+      "path": "art/boards/06-smoke-break.png",
+      "title": "Smoke Break",
+      "sha": "c00c2438a75f46b18210a0a743b2e4c10c96d60f",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 1908362,
+      "status": "draft",
+      "generation_steps": [
+        {
+          "tool": "imagegen",
+          "prompt": "Create an ORIGINAL pixel-art LOCATION DESIGN BOARD for THIRD SHIFT, a grim factory-worker game in Flint Michigan with a timeless late1980s/early1990s feel. Wide16:9 landscape. Restrained charcoal editorial layout: slim top title strip with large cream block lettering SMOKE BREAK and small DRAFT tag; large hero environment panel at left occupying60–65%width, three smaller detail panels vertically stacked at right, thin muted buff dividers and clear gutters; footer with eight square palette swatches. Only short large detail labels: HABIT, POSTURE, LIGHT. No paragraphs, tiny annotations, arrows, numbering or scrapbook tape.\nAll panels are original carefully authored pixel art, hard-edged chunky clusters with a480x270 native-game-screen feeling enlarged nearest-neighbor. Controlled muted palette, flat2–3tone shading, modest dithering and readable silhouettes. Palette: coal #1B2028, blue-grey steel #35454D, shop green #526861, buff brick #9A8064, fluorescent cream #D2D1AE, ochre #C5A044, ember #B65C3B, cold mist #A6B1B4. Broad restrained visual grammar of Papers Please with entirely original environments/assets/layout.\nHERO LEFT: a working Flint factory's unremarkable brick side exit in the cold dark before dawn, around5am. A plain green metal side door stands ajar beneath a weak amber caged lamp, cream fluorescent light and a yellow rail visible just inside. Two exhausted adult men in navy/green work jackets, faded trousers and boots stand without facing one another: one leans heavily against the brick, cigarette near his mouth and a paper cup in his other hand; the second stares at the damp asphalt with hands low and shoulders sunk. Small lonely cigarette embers, breath and thin smoke; no grin, no friendship pose, no heroic stance. Long horizontal factory wall and active lit clerestory windows recede behind chain-link and old boxy sedans; distant power lines and modest roof vents. A faint flat grey-blue horizon, not a beautiful sunrise. Patched damp pavement catches small weak light patches. The break gives momentary private relief but nothing is fixed; exhaustion, hangover and detached absurd conversation are the mood. The plant keeps running behind them.\nRIGHT TOP HABIT: close detail of a rough work hand with a short cigarette beside a stained paper coffee cup on a chipped ledge, a few cold cigarette ends in a plain ashtray, tiny ember the warmest pixel. RIGHT MIDDLE POSTURE: waist-up study of an ordinary adult worker with tired heavy-lidded face, moustache, faded jacket collar and slumped shoulders, mouth slightly open mid-mutter, no smile. He is fictional, not a real employee likeness. RIGHT BOTTOM LIGHT: small atmospheric study of amber lamp and pale open doorway against cold brick and grey-blue air; haze catches light in a narrow strip while most space stays dark.\nMaintain a functioning ordinary factory, cheap worn materials and human damage through routine. No ruined plant, rubbish spectacle, gore, missing fingers, acute injury, supernatural figures, modern smartphones, QR codes, touchscreens, EVs, branded cigarettes, corporate logos, attractive lifestyle smoking advertisement, glamorous cinematic glow, smooth airbrush or3D finish. No dialogue text. This is a draft fictional-composite composition/material/character board inspired by the approved smoke-break study, not a documentary reconstruction, approved final asset or final sprite sheet.",
+          "reference_images_supplied": false
+        }
+      ],
+      "source_notes": "Original fictional-composite art informed by approved project studies and art direction. No documentary photograph is reproduced. Modern factory sources inform massing/materials, not an authenticated1990layout.",
+      "sources": []
+    },
+    {
+      "path": "art/boards/07-blue-collar-market.png",
+      "title": "Blue Collar Market",
+      "sha": "48569cd98ab6304f0ada9b9de281dea003487bb2",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 1854107,
+      "status": "draft",
+      "generation_steps": [
+        {
+          "tool": "imagegen",
+          "prompt": "Create an original wide16:9 visual ART-DIRECTION BOARD for THIRD SHIFT, a grim pixel-art factory-worker game in Flint Michigan with a timeless late1980s/early1990s feel. Use a consistent charcoal-and-buff editorial board layout: slim top title strip, one large environment hero panel at left about60percent width, three smaller right-side detail panels, eight square color swatches along the bottom. Only concise legible large labels, no tiny explanatory paragraphs. Title BLUE COLLAR MARKET and small DRAFT tag. Right panels titled SIGN, MATERIALS, MORNING. All illustrations should use carefully authored chunky crisp pixel clusters, hard edges, flat2or3tone shading, restrained dithering, as if a480x270 narrative game world enlarged nearest-neighbor. No smooth photographic painting or glossy3D. Primary palette coal#1B2028 steel#35454D mutedgreen#526861 buff#9A8064 cream#D2D1AE ochre#C5A044 ember#B65C3B mist#A6B1B4; add a restrained cobalt-blue architectural accent essential to this real shop's identity.\nThis board is a photo-informed concept of the ACTUAL Blue Collar Market at G3405 Van Slyke Rd. A verified GoogleMaps exterior photo by Michael H captioned April2022 shows the following frontage; reproduce these actual structural relationships faithfully rather than inventing a generic party store. A long very squat single-storey rectangular building with dark brown mottled brick facade and an oversized bright blue vertical-ribbed metal mansard-like fascia band running the entire front. The fascia has a flat upper edge and a slightly slanted projecting lower edge. A rectangular white sign is centered on the blue fascia, reading Blue Collar MARKET in dark blue letters, a small American flag graphic at its left and a plain circular emblem beside it. Keep the smaller strip below the name as indistinct pale letters, do not invent exact unreadable wording. Under the sign is a centered aluminum-framed glass entrance with a narrow fixed glass sidelight on the left and the main glass door on the right. Two squat square tinted windows sit to the left of the entrance and two to its right, spaced along the brown brick wall. The facade is broad, about four times as wide as its full height, not a narrow urban corner shop. There are small utilitarian floodlights above the fascia. A freestanding billboard structure rises behind the roof near the right half: show its framing and a blank dark advertisement panel, no modern ad, portrait or real person. A broad plain patched asphalt apron and modest parking spaces are directly in front, with a square-bodied brown1980s sedan parked off to one side. This photo establishes2022building geometry only; do not imply its fittings are proven1989facts. Put a small readable board footer label PHOTO-INFORMED EXTERIOR / PERIOD DRESSING DRAFT.\nHero scene: flat grey morning after third shift, weak cool light in whole windows, tired adult worker in navy jacket holding a lunch pail near the door, very small compared with the broad shop. Ordinary physical wear, intact and operating, not derelict or abandoned. No invented broken windows, threatening staff, crime, aggressive signs or gross filth. No view of an invented interior; the real interior layout is unverified. SIGN panel is a close pixel study of the actual blue ribbed fascia and centered white Blue Collar MARKET sign with flag. MATERIALS panel is a useful arranged study of blue ribbed metal, mottled brown brick, aluminum door frame and asphalt texture. MORNING panel repeats the same faithful facade at a smaller scale under cold early daylight, emphasizing the worker's drained posture rather than beautiful sunrise. Leave open room and quiet visual hierarchy. The emotional target is stale habit, an ordinary business still operating while workers are worn out. No cozy nostalgia, no cyberpunk neon, no modern vehicle, smartphone, QR code, vaping or modern storefront screens. Original pixel illustrations inspired by observed architecture, not a pasted photograph or copied GoogleMaps interface. No map logos or borders besides the board's editorial layout.",
+          "reference_images_supplied": false
+        },
+        {
+          "tool": "imagegen",
+          "prompt": "Edit this existing Blue Collar Market art-direction board. Preserve the illustrations, facade geometry, layout, palette, materials and draft status exactly. Change only two pieces of explanatory lettering: change the right-hand panel header SIGN to 2022 SIGN; replace the long footer inside the hero panel with the concise two-line caption 'FORM CHECKED: SEPT 2008 STREET VIEW' and '1990s SIGNAGE / INTERIOR UNVERIFIED'. The oldest available date in the checked Google StreetView viewpoint was September2008; it confirms the broad brick frontage and blue fascia, while the legible sign detail was observed in an April2022photo. Keep those dates as reference qualifications, not advertising on the actual building. Maintain the existing large clear pixel-letter style, no tiny text, no overlap, and keep the two-line footer comfortably inside its buff panel with enough padding. This is a draft reference board, not a historically exact1990storefront. Do not change any other part of the image.",
+          "reference_images_supplied": "Prior original board; labels updated after historical check"
+        }
+      ],
+      "source_notes": "Actual facade relationships inform this draft. Empty billboard, 1980s car, morning light and worker are proposed period dressing. Exact1989appearance and interior layout remain unverified. No source photograph or browser screenshot is copied into the project.",
+      "sources": [
+        {
+          "url": "https://www.google.com/maps/search/?api=1&query=Khirfans+Blue+Collar+Market+Flint&query_place_id=ChIJU5FVZfx4I4gRtN_M3FnUi4E",
+          "caption": "Michael H / April2022 storefront photograph"
+        },
+        {
+          "observed_on": "2026-12-19",
+          "oldest_at_checked_viewpoint": "September 2008",
+          "other_visible_dates": [
+            "June 2011",
+            "August 2016",
+            "March 2022",
+            "May 2025"
+          ],
+          "pano_id": "Clkjevs4S8rqGp5abMTo9A",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&pano=Clkjevs4S8rqGp5abMTo9A&heading=172.08&pitch=0",
+          "observations": "The broad brick frontage, blue fascia and central glass entry are visible in September2008. The image is low resolution; exact lettering,1990sappearance and interior layout are not established. The readable sign study is based on April2022photo."
+        }
+      ]
+    },
+    {
+      "path": "art/boards/08-morning-bar.png",
+      "title": "Morning bar",
+      "sha": "84fccd5952577a416f847e09a7c12e15d6282ce6",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 1667427,
+      "status": "draft",
+      "generation_steps": [
+        {
+          "tool": "imagegen",
+          "prompt": "Create an original visual art-direction BOARD, wide16:9 landscape, for the pixel-art game THIRD SHIFT. This is a polished environment design sheet, not a single full-bleed scene, not a photographic collage. A restrained charcoal/buff editorial board: narrow title strip across top, one large hero environment panel at left covering about60percent of the width, a right column with three smaller stacked rectangular detail panels, and eight square palette swatches in a slim bottom footer. Clean consistent gutters. Large top title exactly MORNING BAR. Smaller clearly readable subtitle exactly FICTIONAL BAR / DRAFT. The right panels have only short large labels PROPS, POSTURE, DAYLIGHT. No paragraphs, fake handwritten notes or decorative scribbles. All illustrations use carefully authored hard-edged chunky pixel clusters, like480x270 narrative game artwork enlarged nearest-neighbor, limited dithering, readable silhouettes, two or three flat shade tones per surface. Shared palette: coal#1B2028, blue-grey steel#35454D, muted shop green#526861, buff brick#9A8064, fluorescent cream#D2D1AE, ochre#C5A044, ember#B65C3B, cold morning mist#A6B1B4. Footer swatches follow that order. Broad visual restraint of Papers Please with entirely original layout and assets. Grounded Flint Michigan with a timeless late1980s/early1990s feel: industrial decline around a still-functioning factory.\nHERO PANEL: A fictional modest neighborhood bar in south Flint, seen in the grey morning after third shift from the end of a scratched darkwood counter. Four tired adult workers in plain navy/olive work jackets, faded trousers and boots sit far apart at simple worn vinyl stools; one man leans with an elbow on the bar and his head in his hand, another slumps over a brown beer bottle with his creased lunch pail beside his feet, a third steadies a hand on the counter as he moves to a stool. Hungover, emotionally absent, slightly unsteady, not cartoon grotesque or aggressive. An ordinary tired bartender farther back faces the counter, no smiling service pose. Short shelves of generic brown bottles and plain glassware, old analog cash register, worn wood veneer, a cheap round wall clock without legible time, ashtrays and cigarette smoke caught in a weak cream fluorescent tube. A broad window with half-closed horizontal blinds admits flat cold morning light. Distant industrial mass is only a dull suggestion outside, not an elaborate panorama. A dark unused pool table sits in the rear. Intact functioning venue, cheap finishes, no luxurious fixtures, no warm nostalgic refuge, no spectacle: people prolonging the workday because they do not want to go home. Alcohol and cigarette effects shown as exhaustion and habit, no celebrations or advertising. This is not a portrait of any named real bar or employee; no actual business branding.\nRIGHT DETAIL PANELS: PROPS shows a scuffed pay envelope with no writing, an unlabeled brown bottle, a cloudy tumbler, a used glass ashtray and a battered metal lunch pail in an economical still life. POSTURE shows a simple full-body worker silhouette on a stool, shoulders sunk, elbows heavy, work boots planted, a hand against forehead. DAYLIGHT shows cold horizontal blind-light strips across scratched counter wood and old yellowed wall paint, with a little smoke hanging low. Maintain flat oppressive light rather than cinematic golden sunlight. Avoid modern smartphones, QR codes, touchscreens, flat-screenTV, current beer labels, craft-beer taps, beautiful polished retro1950s diner styling, cheerful neon, film grain, photorealistic/3D/airbrush finish, gore or supernatural horror. Board should be visually useful and coherent with a grim factory-worker routine.",
+          "reference_images_supplied": false
+        }
+      ],
+      "source_notes": "Latina Restaurant & Pizzeria at1370W Bristol Rd is a nearby period-established restaurant with a bar and documented GM-area relationship; it is a contextual reference only.",
+      "sources": [
+        {
+          "title": "Latina official site",
+          "url": "https://www.latinarestaurant.com/",
+          "retrieved_on": "2026-12-19",
+          "source_date": "undated current page",
+          "supports": "Official site identifies1370WestBristolRoad, a1967 tradition, and a sports bar. Its current hours begin11am; it describes remodeled space, so current appearance is not period evidence."
+        },
+        {
+          "title": "Latina’s, a food family, for Flint families — Jake Carah, Flintside",
+          "url": "https://flintside.com/latina-restaurantand-pizzeria/",
+          "source_date": "2017-06-17",
+          "supports": "Original owner interview dates opening on Bristol Road toValentine'sDay1967 and records subsequent decor changes; later photographs do not authenticate1989 furnishings."
+        },
+        {
+          "title": "Brookings2020 article carrying Reuters/Brian Snyder photograph",
+          "url": "https://www.brookings.edu/articles/covid-19-will-upend-retail-but-there-are-steps-we-can-take-to-save-it/",
+          "source_date": "2020-03-24",
+          "photo_date": "2019-10-09",
+          "supports": "Caption identifies bartender JeanneBonner behind Latina's bar near GMFlintTruckAssembly during the2019 strike. This supplies a social/geographic connection and a dated later bar-image lead; no photograph is copied into the art."
+        }
+      ]
+    }
+  ]
+}
