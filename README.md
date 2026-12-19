@@ -23,6 +23,7 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 - [Design brief](DESIGN.md): Sean's concept and clearly marked prototype assumptions.
 - [Roadmap](ROADMAP.md): small, playable milestones.
 - [Art direction](docs/ART_DIRECTION.md): Flint references, the confirmed era, palette, and five approved concept studies.
+- [Diner and party-store references](docs/LOCATION_REFERENCES.md): period evidence, photo dates, two draft concepts, and proposed next art tasks.
 - [Flint worker-life research](docs/FLINT_WORKER_LIFE_RESEARCH.md): Rivethead, period worker/labor sources, access notes, and clearly labeled ideas for future content.
 - [Balance notes](docs/BALANCE_NOTES.md): proposed economy, timing and tuning.
 - [Assembly playtest plan](docs/PLAYTEST_PLAN.md): M1 repeatable cases and checks.

@@ -145,3 +145,16 @@ Only the original generated studies are stored in art/concepts/. The research ph
 10. [City of Flint 1977 comprehensive master plan](https://www.cityofflint.com/wp-content/uploads/2023/12/1977-Comprehensive-Master-Plan.pdf). Historical neighborhood and industrial-development context.
 
 The research and first five studies were prepared on 2026-12-18. Generation used the built-in image tool. Exact prompts and the era clarification are recorded in [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md).
+
+## Diner and party-store expansion — drafts
+
+Research dated 2026-12-19 identifies Capitol Coney Island at Bristol/Van Slyke as the strongest period diner anchor, and the two Khirfan stores as party-store references. See [LOCATION_REFERENCES.md](LOCATION_REFERENCES.md) for addresses, evidence dates, photo links, gaps and the proposed art queue. Later photographs are not proof of period furnishings or hours.
+
+Two additional original studies are **drafts awaiting Sean's creative feedback**; the five approved studies above remain the baseline. Both depict fictional composite businesses with invented staff, wear and surroundings.
+
+| Draft | Use |
+| --- | --- |
+| [06 — All-night diner](../art/concepts/06-all-night-diner.png) | Dialogue view: tired waitress, coffee, maroon booths and factory light through the window. |
+| [07 — Party store](../art/concepts/07-party-store.png) | Morning exterior: flat grey light, fluorescent window, payphone, boxy sedan and a separate empty storefront. |
+
+These are composition/palette studies, not native-resolution sprites. Their specific fixtures, fictional vacancy and staff have not been established as historical facts at the real venues. Prompts are recorded in [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md).
