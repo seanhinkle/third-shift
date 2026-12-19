@@ -2,13 +2,21 @@
 
 Research prepared 2026-12-19 for [task #15](https://github.com/seanhinkle/third-shift/issues/15). The target is timeless Flint with a late-1980s/early-1990s feel, around the functioning Van Slyke/Bristol plant corridor. Sean's grim workplace and industrial-decline direction governs the fiction.
 
+## Sean's confirmed store choice — 2026-12-19
+
+Sean explicitly approved using an **exact copy of Blue Collar Market**. The selected location is **Khirfan's Blue Collar Market, G3405 Van Slyke Rd**. Future store art should faithfully recreate its real name, storefront, signage and documented interior layout in the game's pixel style. This supersedes the earlier preference for a fictional composite store.
+
+Study 07 is the earlier generic mood study; it is not a portrait of Blue Collar and has not become an approved exact recreation. The existing Super-K photograph shows a different shop and cannot establish Blue Collar's layout. Missing visual details remain unresolved until verified; the historical evidence gaps below remain unchanged.
+
+A follow-up address-matched [Blue Collar profile](https://www.loc8nearme.com/michigan/flint/khirfans-blue-collar-market/3732829/) was retrieved on 2026-12-19. Its returned page surfaced no usable exterior/interior photographs. The next store-art pass needs a clear address-matched exterior view, readable signage and an interior/counter view; record each image's date rather than presenting a later view as 1989.
+
 ## Recommended anchors
 
 | Real reference | Location | What the period evidence supports | Use |
 | --- | --- | --- | --- |
 | **Capitol Coney Island** | **4021 Van Slyke Rd, at Bristol Rd** | Historian Dave Liske's address-specific chronology lists Philip Kosman, **1988–2005**; an earlier entry covers 1966–1984. The unexplained 1984–1988 gap prevents a claim of uninterrupted operation. | Strongest diner anchor: exact corridor, period presence and documented GM clientele. |
-| **Khirfan's Super-K** | **2013 W Bristol Rd** | Reuters reported in October 2019 that Brad Khirfan had run his shop beside the GM truck plant for **32 years**. That suggests **about 1987**, an arithmetic inference. Later reporting and a caption identify his business as Super-K; no retrieved 1989 directory fixes the name/address then. | Best period-linked party-store lead. |
-| **Khirfan's Blue Collar Market** | **G3405 Van Slyke Rd** | Fayez Khirfan's family obituary describes more than fifty years operating Blue Collar Markets in Flint. This supports a long family-business history, not this exact address in 1989. | Same-road geographic reference and a useful comparison with Super-K. |
+| **Khirfan's Super-K** | **2013 W Bristol Rd** | Reuters reported in October 2019 that Brad Khirfan had run his shop beside the GM truck plant for **32 years**. That suggests **about 1987**, an arithmetic inference. Later reporting and a caption identify his business as Super-K; no retrieved 1989 directory fixes the name/address then. | Supporting period/context reference; the game store is Blue Collar at G3405 Van Slyke. |
+| **Khirfan's Blue Collar Market** | **G3405 Van Slyke Rd** | Fayez Khirfan's family obituary describes more than fifty years operating Blue Collar Markets in Flint. This supports a long family-business history, not this exact address in 1989. | **Sean's selected store for faithful recreation.** Period visual details remain to be verified. |
 | **Sal's Party Store** | **3026 Fenton Rd** | Modern official address evidence; period name/address not established in this pass. | Secondary neighborhood comparison. |
 
 The **2021 Michigan Liquor Control Commission ledger** independently records both Khirfan addresses: business IDs 9882 and 12117, PDF pages 51–52 (one-based). It records Sal's on page 68. These are modern address checks, not period licenses. The plant occupies a large site: street-address proximity alone does not establish a worker's exact gate, parking exit or route. [Official ledger](https://www.michigan.gov/-/media/Project/Websites/lara/Folder15/Gaylord_qrt_1_2021-2022.pdf?rev=a759d57fdee8450c8d49e49e5f75e699).
@@ -38,14 +46,14 @@ No contemporaneous 1988–1993 interior, menu, hours advertisement or directory 
 
 ## Two new draft concepts
 
-Both studies are **original fictional composites awaiting Sean's creative feedback**, not approved replacements, exact venue portraits or finished sprites. Broad local setting and social use inform the compositions; invented wear, characters and decline cues belong to the game. Do not attach invented misconduct, injuries, drinking or closure events to actual businesses or staff.
+These existing studies are **original fictional composites awaiting Sean's creative feedback**, not approved replacements, exact venue portraits or finished sprites. Broad local setting and social use informed their compositions; invented wear, characters and decline cues belong to the game. Sean's subsequent Blue Collar choice above governs future store art; depicted characters and game events remain fiction.
 
 | Study | Composition and purpose | Next production decision |
 | --- | --- | --- |
 | [06 — All-night diner](../art/concepts/06-all-night-diner.png) | Seated booth view, waitress with coffee pot, hunched regulars, tired cream lighting and an operating plant beyond the window. Dialogue focus and foreground cup/menu/ashtray. | Confirm waitress silhouette and counter/booth relationship, then draw a true native-resolution background with dialogue-safe space. |
-| [07 — Party store](../art/concepts/07-party-store.png) | Cold morning, generic store fascia, fluorescent window, payphone, boxy sedan and worker with lunch pail. A separate dark storefront suggests decline. | Confirm exterior character; prepare a counter interior only after the store interaction needs are clearer. |
+| [07 — Party store](../art/concepts/07-party-store.png) | Cold morning, generic store fascia, fluorescent window, payphone, boxy sedan and worker with lunch pail. A separate dark storefront suggests decline. | Retain as a mood study; the next store drawing should match the real Blue Collar building and documented layout. |
 
-The diner furnishings, window view, party-store architecture, payphone and neighboring vacancy are **creative proposals**. Generic signage avoids claiming these are Capitol or Khirfan buildings. The new studies share the approved palette and broad pixel-cluster treatment. They are high-resolution generated studies; native pixel grids, prop specificity and interaction layers still require production work. Exact prompts: [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md). Existing approved studies stay unchanged.
+The diner furnishings, window view, party-store architecture, payphone and neighboring vacancy are **creative proposals**. The generic signage reflects the earlier composite brief; it does not set the final store identity. Future store art should use verified Blue Collar lettering, building proportions and door/window placement, with the documented counter/cooler layout for an interior. The new studies share the approved palette and broad pixel-cluster treatment. They are high-resolution generated studies; native pixel grids, prop specificity and interaction layers still require production work. Exact prompts: [CONCEPT_PROMPTS.md](../art/CONCEPT_PROMPTS.md). Existing approved studies stay unchanged.
 
 ## Useful work queue
 
