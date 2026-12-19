@@ -28,25 +28,39 @@ const START_BUTTON := Rect2(343, 363, 274, 48)
 const RESUME_BUTTON := Rect2(343, 324, 274, 48)
 const RESULT_BUTTON := Rect2(343, 430, 274, 48)
 const FRAME := Rect2(18, 88, 638, 356)
+const Portrait = preload("res://scripts/character_portrait.gd")
+const Cast = preload("res://scripts/character_catalog.gd")
 
 var model: ShiftModel = ShiftModel.new()
 var selected := 0
 var source := "" # Only the input that began a wrench hold is allowed to release it.
 var font: Font = ThemeDB.fallback_font
-var elapsed_visual := 0.0
+var break_portrait: Control
+var _showed_break: bool = false
 
 func _ready() -> void:
 	# A single fixed logical frame fits letterboxed at any supported aspect ratio.
 	# Only the model advances simulation clocks.
 	model.reset()
+	break_portrait = Portrait.new()
+	break_portrait.set_character(Cast.break_actor())
+	break_portrait.position = Vector2(290, 142)
+	break_portrait.size = Vector2(128, 128)
+	break_portrait.smoking = true
+	break_portrait.visible = false
+	add_child(break_portrait)
 	queue_redraw()
 
 func _process(delta: float) -> void:
 	model.advance(delta)
-	if not model.paused:
-		elapsed_visual += delta
 	if model.active_bolt < 0:
 		source = ""
+	var on_break: bool = model.phase == ShiftModel.Phase.BREAK
+	break_portrait.visible = on_break and not model.paused
+	break_portrait.animation_paused = model.paused
+	if on_break and not _showed_break:
+		break_portrait.play_smoke()
+	_showed_break = on_break
 	queue_redraw()
 
 func _notification(what: int) -> void:
@@ -61,6 +75,10 @@ func _input(event: InputEvent) -> void:
 		if event.echo:
 			return
 		if event.pressed:
+			if event.keycode == KEY_M:
+				Portrait.reduced_motion_enabled = not Portrait.reduced_motion_enabled
+				get_viewport().set_input_as_handled()
+				return
 			if event.keycode == KEY_ENTER:
 				if model.phase == ShiftModel.Phase.RESULTS:
 					_acknowledge_results()
@@ -494,7 +512,7 @@ func _draw_pause() -> void:
 	_button(RESUME_BUTTON, "ENTER / P  ·  RESUME", true, true)
 
 func _draw_break() -> void:
-	# Cold side door and smoking figure: muted color / no imported concept art.
+	# Cold side door; the same player portrait rig used in the cast preview.
 	var box := Rect2(120, 122, 520, 306)
 	_shade_and_panel(box)
 	_rect(131, 135, 498, 152, Color("27333c"))
@@ -510,17 +528,6 @@ func _draw_break() -> void:
 	for n in range(8):
 		_rect(325 + n * 39, 224, 3, 39, Color("5c6866"))
 	_line(Vector2(322, 235), Vector2(629, 235), Color("5c6866"), 3)
-	_rect(304, 210, 58, 54, Color("252c2e"))
-	_rect(309, 197, 18, 17, Color("9a8064"))
-	_rect(306, 195, 25, 6, STEEL)
-	_rect(307, 217, 16, 29, Color("455657"))
-	_rect(333, 216, 23, 7, Color("455657"))
-	_rect(350, 211, 9, 8, Color("9a8064"))
-	_rect(359, 213, 9, 2, CREAM)
-	_rect(368, 213, 3, 2, EMBER)
-	for n in range(4):
-		var drift := floori(sin(elapsed_visual * 1.8 + n) * 4.0)
-		_rect(370 + n * 4 + drift, 209 - n * 8, 5, 3, Color(0.7, 0.74, 0.68, 0.5 - n * 0.095))
 	_txt("SIDE DOOR", 146, 275, 12, MUTED)
 	_right("BREAK: %ds" % ceili(model.break_remaining), 610, 275, 16, YELLOW)
 	_center("SMOKE BREAK", box, 310, 18, CREAM)

@@ -3,6 +3,8 @@ name: Godot playtest
 on:
   push:
     branches: [main, feature/web-playtest]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -41,6 +43,7 @@ jobs:
           timeout 45s "$godot_bin" --headless --path . --script res://tests/test_station_input.gd
           timeout 45s "$godot_bin" --headless --path . --script res://tests/test_daily_model.gd
           timeout 45s "$godot_bin" --headless --path . --script res://tests/test_daily_loop.gd
+          timeout 45s "$godot_bin" --headless --path . --script res://tests/test_character_animation.gd
       - name: Export browser playtest
         run: python3 tools/export_web.py --godot Godot_v4.8-stable_linux.x86_64
       - name: Install browser test tools

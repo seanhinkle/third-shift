@@ -222,19 +222,7 @@ static func _diner(c: CanvasItem) -> void:
 	_r(c, 88, 147, 16, 18, COAL)
 	_r(c, 90, 149, 12, 12, Color("c5b28a"))
 	_r(c, 109, 148, 9, 17, Color("b8b8ac"))
-	# Waitress at the counter: anonymous, warm but tired.
-	_r(c, 237, 64, 34, 38, Color("3d3332"))
-	_r(c, 240, 69, 28, 33, Color("bd957e"))
-	_r(c, 240, 69, 28, 11, Color("443631"))
-	_r(c, 235, 75, 7, 24, Color("443631"))
-	_r(c, 248, 83, 3, 3, COAL)
-	_r(c, 260, 83, 3, 3, COAL)
-	_r(c, 251, 94, 11, 2, Color("855b55"))
-	_r(c, 218, 104, 72, 55, Color("8e5c62"))
-	_r(c, 234, 105, 37, 54, CREAM)
-	_r(c, 218, 116, 11, 40, Color("bd957e"))
-	_r(c, 281, 113, 10, 39, Color("bd957e"))
-	_r(c, 291, 141, 25, 12, Color("bd957e"))
+	# The shared animated cast view is placed here by day_loop.gd.
 	# Coffee urn and paper menu board.
 	_r(c, 365, 40, 132, 71, DARK_WOOD)
 	_r(c, 370, 45, 122, 61, Color("3f4b47"))

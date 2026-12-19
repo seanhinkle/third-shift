@@ -136,6 +136,10 @@ All nine sheets are drafts. Their names, exact ages, individual worker casting a
 
 These are large original concept sheets, not finished native-grid sprites or real employee portraits. Redraw selected designs on the game's eventual consistent pixel grid. Earlier generic people in location studies remain placeholders. [Prompts and cast metadata](../art/characters/prompts-and-cast.json) separate user constraints from proposals. No runtime or story implementation is part of this pass.
 
+## Runtime character motion
+
+The [shared portrait-animation pass](CHARACTER_ANIMATION.md) uses stable source artwork, one 64px portrait grid, fixed torso/head pivots, common timings and individual eye/mouth anchors. All nine characters can be compared in the cast preview; current scenes show the waitress, player smoke break and morning destination portraits. Keep the warm smoking service characters and the mixed factory identities consistent with their sheets. Walking and full-body role actions need separate assets.
+
 ## Source and provenance notes
 
 Only the original generated studies are stored in art/concepts/. The research photographs are linked as references.

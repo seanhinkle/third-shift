@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-20",
+  "tool": "OpenAI image generation",
+  "atlases": [
+    {
+      "id": "cast-a",
+      "prompt": "Adapt the supplied Third Shift character sheets into a single coherent runtime PORTRAIT ATLAS. Preserve the same fictional people, skin colors, faces, ages, hair and clothes. SQUARE canvas divided into TWO equal columns by TWO equal rows. Top row PLAYER then PATTY. Bottom row JOAN then LEON. PLAYER: white man38, dark messy curls/moustache, navy jacket/grey shirt. PATTY: white woman55, kind lined face, brown perm greying temples, cream collared work blouse. JOAN: white woman58, heavier round lined face, feathery bleached blonde bob, burgundy plaid/black shirt. LEON: Black man46, deep warm-brown skin, receding close hair and greying beard, faded blue coveralls/charcoal shirt. Each equal square cell contains ONE centered chest-up bust, generous transparent space, no labels, no border, no scene, no lettering. EXACTLY the specified people, no duplicates. Same head scale/framing in all cells: hair top at18percent cell height, chin at66percent, shoulders at80percent and horizontal chest crop at94percent; head centered on cell midpoint. Front-facing slight three-quarter portraits; eyes open, neutral relaxed CLOSED mouths. Keep older women warm/recognizable, crew tired. No hands, cigarettes, smoke or movable props baked into artwork; game animation adds these separately. Adult proportions and readable dark skin. Original crisp chunky square pixel clusters, hard edges, flat two/three-tone shading, small limited local color ramps. No gradient, painterly lighting, bloom, smooth vector contours or glossy3D. A clean shared sprite-art family. Fully TRANSPARENT background and gutters, no painted checkerboard. This is stable base artwork for small animation rigs: do not make expression variants or extra faces.",
+      "referenced_design_sheets": [
+        "01-player.png",
+        "02-patty-waitress.png",
+        "03-joan-bartender.png",
+        "04-leon-line-worker.png"
+      ],
+      "runtime_path": "assets/characters/cast-a.png",
+      "sha256": "c4c9c77894b0d4a975b2d6e42fce3cf76ae6fc73059a773c357dde83d3df2756"
+    },
+    {
+      "id": "cast-b",
+      "prompt": "Adapt the supplied Third Shift character sheets into a single coherent runtime PORTRAIT ATLAS. Preserve the same fictional people, skin colors, faces, ages, hair and clothes. LANDSCAPE 3:2 canvas divided into THREE equal columns by TWO equal rows, square cells. Top row DANNY then RUTH then LINDA. Bottom row FRANK then RAY then EMPTY transparent cell. DANNY: white lanky man28, sandy short mullet/faint moustache, blue vest/grey sweatshirt. RUTH: Black woman39, medium-deep brown skin, short natural tight curls, clear glasses, green overshirt/charcoal shirt. LINDA: white woman47, long weathered freckled face, grey-brown low ponytail, navy jacket/red plaid. FRANK: Black man54, short salt-pepper hair and moustache, pale blue-grey short sleeve collared shirt. RAY: Black man42, lean/narrow moustache, metal reading glasses low on nose, teal/olive overshirt/cream henley. Each equal square cell contains ONE centered chest-up bust, generous transparent space, no labels, no border, no scene, no lettering. EXACTLY the specified people, no duplicates. Same head scale/framing in all cells: hair top at18percent cell height, chin at66percent, shoulders at80percent and horizontal chest crop at94percent; head centered on cell midpoint. Front-facing slight three-quarter portraits; eyes open, neutral relaxed CLOSED mouths. Keep older women warm/recognizable, crew tired. No hands, cigarettes, smoke or movable props baked into artwork; game animation adds these separately. Adult proportions and readable dark skin. Original crisp chunky square pixel clusters, hard edges, flat two/three-tone shading, small limited local color ramps. No gradient, painterly lighting, bloom, smooth vector contours or glossy3D. A clean shared sprite-art family. Fully TRANSPARENT background and gutters, no painted checkerboard. This is stable base artwork for small animation rigs: do not make expression variants or extra faces.",
+      "referenced_design_sheets": [
+        "05-danny-line-worker.png",
+        "06-ruth-line-worker.png",
+        "07-linda-line-worker.png",
+        "08-frank-foreman.png",
+        "09-ray-store-clerk.png"
+      ],
+      "runtime_path": "assets/characters/cast-b.png",
+      "sha256": "dbceca6f6294f19c9b218554a8b0ed4532ab2a99d45b982218c261aff5588ba2"
+    }
+  ],
+  "purpose": "Stable runtime portrait bases, reused across all animation frames; identity references are the original fictional cast sheets."
+}
