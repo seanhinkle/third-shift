@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "view_size": [522, 266],
+  "note": "Original draft runtime staging. White Horse follows the approved materials/furniture board. Super-K's interior is fictional, using pink/teal exterior cues. No historical floorplan or staffing claim.",
+  "locations": {
+    "BAR": {
+      "background": "res://assets/locations/white-horse.png",
+      "portrait_position": [366, 68],
+      "portrait_size": 64,
+      "foreground_rects": [[0, 132, 522, 134]]
+    },
+    "STORE": {
+      "background": "res://assets/locations/super-k.png",
+      "portrait_position": [362, 40],
+      "portrait_size": 128,
+      "foreground_rects": [[277, 166, 245, 100], [332, 113, 80, 54]]
+    }
+  }
+}

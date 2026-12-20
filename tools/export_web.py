@@ -17,6 +17,7 @@ def main():
         parser.error(f"Expected 4.8.stable.official.6b1d9928d, got {version}.")
     output = root / "build" / "web"
     output.mkdir(parents=True, exist_ok=True)
+    (root / "build" / ".gdignore").touch()
     subprocess.run([args.godot, "--headless", "--editor", "--path", str(root), "--import", "--quit"], check=True)
     subprocess.run([args.godot, "--headless", "--path", str(root), "--export-release", "Web", str(output / "index.html")], check=True)
     for name in ("index.html", "index.js", "index.wasm", "index.pck"):

@@ -4,21 +4,23 @@ class_name DailyModel
 ## Content and stat effects live in data/daily.json. The choices and numbers are
 ## playtest proposals, not historical prices or finalized narrative canon.
 
-enum Phase { HOME, COMMUTE, DINER, SHIFT, MORNING, REST }
+enum Phase { HOME, COMMUTE, DINER, SHIFT, MORNING, REST, BAR, STORE }
 
 const DAILY_PATH := "res://data/daily.json"
-const SAVE_VERSION := 1
+const SAVE_VERSION := 2
 # JSON uses numeric values (typically floats); keep counters within the exactly
 # representable integer range of a JSON double to preserve saved money/day.
 const MAX_SAFE_INT := 9007199254740991
-const PHASE_KEYS := ["HOME", "COMMUTE", "DINER", "SHIFT", "MORNING", "REST"]
+const PHASE_KEYS := ["HOME", "COMMUTE", "DINER", "SHIFT", "MORNING", "REST", "BAR", "STORE"]
 const TRANSITIONS := {
 	"HOME": ["COMMUTE"],
 	"COMMUTE": ["DINER", "SHIFT"],
 	"DINER": ["SHIFT"],
 	"SHIFT": [],
-	"MORNING": ["REST"],
-	"REST": ["HOME"]
+	"MORNING": ["REST", "BAR", "STORE"],
+	"REST": ["HOME"],
+	"BAR": ["BAR", "REST"],
+	"STORE": ["STORE", "REST"]
 }
 
 var config: Dictionary = {}
@@ -30,6 +32,7 @@ var health: float = 100.0
 var feedback: String = ""
 var last_shift: Dictionary = {}
 var _active_shift: ShiftModel = null
+var _used_choices: Array[String] = []
 
 
 func _init() -> void:
@@ -54,6 +57,7 @@ func reset() -> void:
 	feedback = str(config.get("new_day_feedback", "Daily content unavailable."))
 	last_shift = {}
 	_active_shift = null
+	_used_choices.clear()
 
 
 func phase_title() -> String:
@@ -65,7 +69,7 @@ func phase_time() -> String:
 
 
 func phase_description() -> String:
-	return str(_screen().get("description", "Daily content unavailable."))
+	return str(_variant().get("description", _screen().get("description", "Daily content unavailable.")))
 
 
 ## Copies prevent a UI's hover/preview changes from mutating game content.
@@ -77,12 +81,15 @@ func choices() -> Array:
 		option["cost"] = int(option["cost"])
 		option["focus_delta"] = float(option["focus_delta"])
 		option["health_delta"] = float(option["health_delta"])
+		option["used"] = str(option["id"]) in _used_choices
 	return result
 
 
 func can_choose(id: String) -> bool:
 	var option := _find_choice(id)
 	if option.is_empty() or not _valid_choice(option, PHASE_KEYS[phase]):
+		return false
+	if id in _used_choices:
 		return false
 	if money < int(option["cost"]):
 		return false
@@ -98,10 +105,16 @@ func choose(id: String) -> bool:
 	money -= int(option["cost"])
 	focus = clampf(focus + float(option["focus_delta"]), 0.0, 100.0)
 	health = clampf(health + float(option["health_delta"]), 0.0, 100.0)
-	feedback = str(option["response"])
+	var responses: Dictionary = _variant().get("responses", {})
+	feedback = str(responses.get(id, option["response"]))
 	if phase == Phase.REST:
 		day += 1
-	phase = PHASE_KEYS.find(str(option["next"])) as Phase
+	var next_phase := PHASE_KEYS.find(str(option["next"])) as Phase
+	if next_phase != phase:
+		_used_choices.clear()
+	elif bool(option.get("once_per_visit", false)):
+		_used_choices.append(id)
+	phase = next_phase
 	return true
 
 
@@ -163,7 +176,8 @@ func snapshot() -> Dictionary:
 		"focus": focus,
 		"health": health,
 		"feedback": feedback,
-		"last_shift": last_shift.duplicate(true)
+		"last_shift": last_shift.duplicate(true),
+		"used_choices": _used_choices.duplicate()
 	}
 
 
@@ -171,9 +185,11 @@ func snapshot() -> Dictionary:
 ## malformed snapshots completely before changing anything. Restoring SHIFT
 ## clears the owned instance so make_shift() creates a fresh READY station.
 func restore(saved: Dictionary) -> bool:
-	if not _whole_number(saved.get("version"), SAVE_VERSION, SAVE_VERSION):
+	if not _whole_number(saved.get("version"), 1, SAVE_VERSION):
 		return false
-	if not _whole_number(saved.get("phase"), Phase.HOME, Phase.REST):
+	# Existing v1 enum values stay unchanged. New visit IDs are appended.
+	var maximum_phase := Phase.REST if int(saved["version"]) == 1 else Phase.STORE
+	if not _whole_number(saved.get("phase"), Phase.HOME, maximum_phase):
 		return false
 	if not _whole_number(saved.get("day"), 1, MAX_SAFE_INT):
 		return false
@@ -188,7 +204,7 @@ func restore(saved: Dictionary) -> bool:
 	var summary: Dictionary = saved["last_shift"]
 	# The morning and rest screens follow a settled shift on this day. Earlier
 	# phases may only show the last completed shift, on a prior day.
-	if saved_phase == Phase.MORNING or saved_phase == Phase.REST:
+	if saved_phase in [Phase.MORNING, Phase.REST, Phase.BAR, Phase.STORE]:
 		if not _valid_summary(summary) or int(summary["day"]) != saved_day:
 			return false
 	elif not summary.is_empty():
@@ -196,6 +212,21 @@ func restore(saved: Dictionary) -> bool:
 			return false
 	elif saved_day > int(config.get("start", {}).get("day", 1)):
 		return false
+	var used: Variant = saved.get("used_choices", []) if int(saved["version"]) == 2 else []
+	if not (used is Array) or used.size() > 3 or (int(saved["version"]) == 2 and not saved.has("used_choices")):
+		return false
+	var restored_used: Array[String] = []
+	var options: Array = config.get("screens", {}).get(PHASE_KEYS[saved_phase], {}).get("choices", [])
+	for id: Variant in used:
+		if not (id is String) or id in restored_used:
+			return false
+		var found := false
+		for option: Dictionary in options:
+			if option["id"] == id and bool(option.get("once_per_visit", false)):
+				found = true
+		if not found:
+			return false
+		restored_used.append(id)
 	phase = saved_phase
 	day = saved_day
 	money = int(saved["money"])
@@ -204,12 +235,21 @@ func restore(saved: Dictionary) -> bool:
 	feedback = str(saved["feedback"])
 	last_shift = _copy_summary(summary)
 	_active_shift = null
+	_used_choices = restored_used
 	return true
 
 
 func _screen() -> Dictionary:
 	var screens: Dictionary = config.get("screens", {})
 	return screens.get(PHASE_KEYS[phase], {})
+
+
+func _variant() -> Dictionary:
+	var variants: Array = _screen().get("variants", [])
+	if variants.is_empty():
+		return {}
+	# The last authored day remains in use, rather than resetting the decline.
+	return variants[mini(day - 1, variants.size() - 1)]
 
 
 func _find_choice(id: String) -> Dictionary:
@@ -239,6 +279,17 @@ static func _valid_choice(option: Dictionary, key: String) -> bool:
 	if not _number_in(option.get("focus_delta"), -100.0, 100.0):
 		return false
 	if not _number_in(option.get("health_delta"), -100.0, 100.0):
+		return false
+	if option.has("once_per_visit") and not (option["once_per_visit"] is bool):
+		return false
+	# A self-transition is a single, free, stat-neutral conversation, never a
+	# repeatable purchase or an accidental focus/health farming loop.
+	if option["next"] == key:
+		if not bool(option.get("once_per_visit", false)) or int(option["cost"]) != 0:
+			return false
+		if float(option["focus_delta"]) != 0.0 or float(option["health_delta"]) != 0.0:
+			return false
+	elif bool(option.get("once_per_visit", false)):
 		return false
 	return option["next"] in TRANSITIONS.get(key, [])
 
@@ -274,10 +325,22 @@ static func _valid_config(candidate: Dictionary) -> bool:
 			if seen.has(option["id"]):
 				return false
 			seen[option["id"]] = true
-			if int(option["cost"]) == 0:
+			if int(option["cost"]) == 0 and option["next"] != key:
 				has_free_choice = true
 		if key != "SHIFT" and not has_free_choice:
 			return false
+		if not (screen.get("variants", []) is Array):
+			return false
+		for variant: Variant in screen.get("variants", []):
+			if not (variant is Dictionary):
+				return false
+			if variant.has("description") and (not (variant["description"] is String) or str(variant["description"]).is_empty()):
+				return false
+			if not (variant.get("responses", {}) is Dictionary):
+				return false
+			for id: Variant in variant.get("responses", {}):
+				if not seen.has(id) or not (variant["responses"][id] is String) or str(variant["responses"][id]).is_empty():
+					return false
 	return true
 
 

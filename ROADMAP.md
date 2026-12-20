@@ -40,7 +40,8 @@ Exit condition: play two or more complete days, confirm savings and stats carry 
 
 ## M3: three-shift demo
 
-- Changing diner interactions.
+- [x] First-pass changing diner interactions across three authored days (draft lines).
+- [x] Actual White Horse and Super-K visits, with optional dialogue, purchases/free exits and checkpoint resume; see [MORNING_VISITS.md](docs/MORNING_VISITS.md).
 - One purchasable upgrade and a small promotion step.
 - One scripted workplace event.
 - Introduce the decline arc through changing notices, rosters or route details connected to plant closures and disappearing jobs; concrete beats remain proposals.

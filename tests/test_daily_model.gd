@@ -170,8 +170,8 @@ func _test_affordability() -> void:
 
 	var morning := _at_morning()
 	morning.money = 0
-	_check(not morning.can_choose("bar") and not morning.choose("bar"), "Reject unaffordable bar stop")
-	_check(not morning.can_choose("liquor_store") and not morning.choose("liquor_store"), "Reject unaffordable liquor stop")
+	_check(morning.can_choose("bar"), "A bar visit is free before deciding whether to buy")
+	_check(morning.can_choose("liquor_store"), "A store visit is free before deciding whether to buy")
 	_choose(morning, "go_home")
 	_check(morning.money == 0 and morning.phase == Daily.Phase.REST, "Free home option remains possible")
 
@@ -208,6 +208,8 @@ func _test_linked_shifts() -> void:
 	_check(model.make_shift() == null, "Morning cannot create a fresh factory shift")
 	_check(model.money == after_pay, "Repeated settlement never adds money")
 	_choose(model, "bar")
+	_expect_state(model, Daily.Phase.BAR, 1, after_pay, shift.focus, shift.health, "Bar arrival is free")
+	_choose(model, "bar_drink")
 	_expect_state(model, Daily.Phase.REST, 1, after_pay - 4, maxf(0.0, shift.focus - 10.0), maxf(0.0, shift.health - 4.0), "Bar stop")
 	var sleep_focus := minf(100.0, model.focus + 35.0)
 	var sleep_health := minf(100.0, model.health + 2.0)
@@ -227,6 +229,8 @@ func _test_linked_shifts() -> void:
 	_check(model.settle_shift(shift2), "Day 2 settles once")
 	_expect_state(model, Daily.Phase.MORNING, 2, after_pay - 4 + pay2, shift2.focus, shift2.health, "Day 2 payout")
 	_choose(model, "liquor_store")
+	_expect_state(model, Daily.Phase.STORE, 2, after_pay - 4 + pay2, shift2.focus, shift2.health, "Store arrival is free")
+	_choose(model, "store_bottle")
 	_expect_state(model, Daily.Phase.REST, 2, after_pay - 4 + pay2 - 6, maxf(0.0, shift2.focus - 8.0), maxf(0.0, shift2.health - 5.0), "Liquor store stop")
 	var final_focus := minf(100.0, model.focus + 35.0)
 	var final_health := minf(100.0, model.health + 2.0)
@@ -308,6 +312,8 @@ func _test_snapshot_roundtrips() -> void:
 	restored = _roundtrip(model, "MORNING after pay")
 	_check(not restored.settle_shift(shift), "Reopening an already-paid morning cannot credit shift again")
 	_choose(model, "liquor_store")
+	_roundtrip(model, "STORE before purchase")
+	_choose(model, "store_bottle")
 	_roundtrip(model, "REST")
 	_choose(model, "sleep")
 	_roundtrip(model, "HOME day 2")

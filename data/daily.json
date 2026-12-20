@@ -1,5 +1,5 @@
 {
-  "note": "M2 prototype proposals only. Prices, stat effects, times, and dialogue are fictional playtest values, not historical wage or price claims. Edit these values to tune the daily routine. The station still uses data/balance.json.",
+  "note": "M2 prototype proposals only. Prices, stat effects, times, and dialogue are fictional playtest values, not historical wage or price claims. Edit these values to tune the daily routine. The station still uses data/balance.json. Morning visits and day-varying dialogue are draft M3 content; no actual business/staff history or fixed closure event is claimed.",
   "start": {
     "day": 1,
     "money": 12,
@@ -108,6 +108,25 @@
           "response": "“See you around, then.” The radio plays on behind the counter.",
           "next": "SHIFT"
         }
+      ],
+      "variants": [
+        {},
+        {
+          "description": "The waitress taps ash into a saucer. “Oh, hon. You look like they left you on the line. Coffee?”",
+          "responses": {
+            "breakfast": "“Eat while it’s hot, hon. They can wait two minutes.” She lights another cigarette.",
+            "just_coffee": "“Heard they’re cutting shifts somewhere else. Everybody says it won’t be their place.”",
+            "leave_diner": "“All right, hon. Don’t let them work you to death.” The coffee pot keeps hissing."
+          }
+        },
+        {
+          "description": "The waitress is already pouring when you sit down. The booth by the window stays empty.",
+          "responses": {
+            "breakfast": "“Same breakfast, same hour. At least I still know what to put on.” She smiles around her cigarette.",
+            "just_coffee": "“Used to need a fresh pot every ten minutes. Now I keep reheating the same one.”",
+            "leave_diner": "“See you tomorrow, hon.” She says it like a habit she doesn’t want to lose."
+          }
+        }
       ]
     },
     "SHIFT": {
@@ -133,23 +152,23 @@
         },
         {
           "id": "bar",
-          "label": "One drink at the bar",
-          "description": "Sit for a little while with the after-shift crowd.",
-          "cost": 4,
-          "focus_delta": -10,
-          "health_delta": -4,
-          "response": "Everyone talks about work, even now. You finish your drink and head home.",
-          "next": "REST"
+          "label": "Visit the White Horse",
+          "description": "Stop in, talk or leave. A drink costs $4.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "The room smells like old smoke. The bartender looks up.",
+          "next": "BAR"
         },
         {
           "id": "liquor_store",
-          "label": "Stop at the liquor store",
-          "description": "Buy a drink and have it back at home.",
-          "cost": 6,
-          "focus_delta": -8,
-          "health_delta": -5,
-          "response": "You put the empty glass in the sink and pull the curtains.",
-          "next": "REST"
+          "label": "Stop at Super-K",
+          "description": "Look in, talk or leave. A bottle costs $6.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "The door chime catches the clerk halfway through a yawn.",
+          "next": "STORE"
         }
       ]
     },
@@ -167,6 +186,112 @@
           "health_delta": 2,
           "response": "The clock radio goes off. Another evening, another shift.",
           "next": "HOME"
+        }
+      ]
+    },
+    "BAR": {
+      "title": "White Horse Tavern",
+      "time": "Morning · 7:20 AM",
+      "description": "The bartender has a cigarette going. “Morning, hon. Pull up a chair. You look finished.”",
+      "choices": [
+        {
+          "id": "bar_drink",
+          "label": "A drink, then home",
+          "description": "Stay for one. The work talk follows you here.",
+          "cost": 4,
+          "focus_delta": -10,
+          "health_delta": -4,
+          "response": "You finish your drink. Somebody is still arguing about the line when you leave.",
+          "next": "REST"
+        },
+        {
+          "id": "bar_chat",
+          "label": "How has the morning been?",
+          "description": "Talk with the bartender for a minute.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "“Half your shift was here before work, hon. Same drinks either side of the time clock.”",
+          "next": "BAR",
+          "once_per_visit": true
+        },
+        {
+          "id": "leave_bar",
+          "label": "Head home",
+          "description": "Leave without buying anything.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "“Get some sleep, hon.” She turns back to the glasses.",
+          "next": "REST"
+        }
+      ],
+      "variants": [
+        {},
+        {
+          "description": "A few work coats hang on the same chairs. The bartender wipes a clean patch into the counter.",
+          "responses": {
+            "bar_chat": "“They cut hours over there, they cut tabs over here. Funny how that works.”"
+          }
+        },
+        {
+          "description": "The twinkle lights are still on. The bartender nudges an empty ashtray toward your stool.",
+          "responses": {
+            "bar_chat": "“Used to be two rows deep at this hour. Now I can hear the clock.”"
+          }
+        }
+      ]
+    },
+    "STORE": {
+      "title": "Khirfan’s Super-K",
+      "time": "Morning · 7:30 AM",
+      "description": "Fluorescents buzz over the coolers. The clerk looks up from a pile of paper slips. “Morning.”",
+      "choices": [
+        {
+          "id": "store_bottle",
+          "label": "Buy a bottle and go home",
+          "description": "Take something home for before bed.",
+          "cost": 6,
+          "focus_delta": -8,
+          "health_delta": -5,
+          "response": "The clerk bags it. At home, you finish a glass and pull the curtains.",
+          "next": "REST"
+        },
+        {
+          "id": "store_chat",
+          "label": "Ask how things are going",
+          "description": "A few words across the counter.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "“Still open. Keep the lights on and people figure things must be fine.”",
+          "next": "STORE",
+          "once_per_visit": true
+        },
+        {
+          "id": "leave_store",
+          "label": "Leave and go home",
+          "description": "Keep the money and head to bed.",
+          "cost": 0,
+          "focus_delta": 0,
+          "health_delta": 0,
+          "response": "The door chime sounds louder on the way out.",
+          "next": "REST"
+        }
+      ],
+      "variants": [
+        {},
+        {
+          "description": "A cooler motor clicks off. For a moment you can hear traffic through the front door.",
+          "responses": {
+            "store_chat": "“Guy from the plant asked if I’d cash his check. Then he asked if I had any jobs.”"
+          }
+        },
+        {
+          "description": "New price cards cover old ones. Nothing has moved from the window display.",
+          "responses": {
+            "store_chat": "“New padlock on the shop down the street. Nobody even bothered taking the sign down.”"
+          }
         }
       ]
     }

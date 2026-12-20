@@ -190,3 +190,7 @@ Sean requested a board for each main location and an overall mood board. The [ni
 Sean requested 1990s references or earliest Street View. Super-K's pink canopy and teal band were checked against September 2008 at the selected viewpoint; the closer architectural/sign details use the supplied October 2017 photo. Exact 1990s lettering/interior are unverified. Other location boards retain their source-date and fictional-layout qualifications. Exact prompts and provenance accompany the PNGs in [prompts-and-sources.json](../art/boards/prompts-and-sources.json).
 
 The factory's checked Van Slyke frontage also reaches September 2008 in Street View: broad low wings, brick, vents and fencing are visible. The rounded entry is outside that checked view and remains unverified there. The board index links the selected historical panorama; this is not evidence that the entry was absent.
+
+## Playable morning-location adaptations
+
+The [runtime location backgrounds](../art/locations/README.md) adapt the approved White Horse materials and Super-K identity into playable visits. These new room layouts are drafts. No people are baked into them: existing speaker rigs are placed behind same-image counter/register regions. Super-K’s interior remains fictional. Original boards, source dates and cast identities are unchanged.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "note": "Working names and exact ages are proposals. Runtime portrait adaptation of the nine original character sheets. Coordinates are on one shared 64x64 logical grid; region coordinates are source texels.",
-  "screen_speakers": {"DINER": "patty"},
+  "screen_speakers": {"DINER": "patty", "BAR": "joan", "STORE": "ray"},
   "choice_portraits": {"go_home": "player", "bar": "joan", "liquor_store": "ray"},
   "smoke_break_actor": "player",
   "characters": {

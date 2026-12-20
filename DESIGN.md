@@ -44,7 +44,7 @@ The diner waitress should support many different interactions. Sean will expand 
 
 Sean requested a mixed Black and white cast, with the factory workers more mixed. The diner waitress and bartender are white. The waitress is in her 50s, smokes cigarettes constantly and is warmly talkative in a familiar Midwestern way. The bartender can have a similar manner.
 
-The [first character-design pass](art/characters/README.md) proposes nine people: player, waitress, bartender, four line coworkers, foreman and fictional Super-K clerk. Names, exact ages, the bartender being a woman, individual appearances and the future foreman role remain proposals. All sheets are drafts awaiting Sean's feedback; no personal backstories, runtime portraits or new dialogue are established.
+The [first character-design pass](art/characters/README.md) proposes nine people: player, waitress, bartender, four line coworkers, foreman and fictional Super-K clerk. Names, exact ages, the bartender being a woman, individual appearances and the future foreman role remain proposals. All sheets are drafts awaiting Sean's feedback; these sheets do not lock personal backstories. Runtime adaptations and draft service dialogue are described below.
 
 ### Main assembly task
 
@@ -99,10 +99,14 @@ The first daily loop starts on evening of day one with a small wallet and provis
 
 - Home: coffee and toast; coffee and cigarette; or leave without breakfast.
 - Commute: stop at a 24/7 diner or drive directly to the plant.
-- Diner: an unnamed waitress, one exchange, breakfast or coffee or leave. Preserving and expanding remembered conversations is future work.
+- Diner: the existing waitress rig, breakfast/coffee/leave and three authored daily variants. Deeper relationships and remembered conversation branches remain future work.
 - Work: the existing M1 assembly station receives campaign health/focus. Shift results update the campaign once when acknowledged.
-- Morning: go straight home, have a drink at the bar, or buy a drink at the liquor store and have it at home. Those paid choices are presently narrative texture with a mechanical cost; a later comfort/story/relationship benefit is an open design question.
+- Morning: go straight home, visit White Horse, or visit Super-K. Entry is free. Each venue offers one optional conversation, an existing-price purchase or a free exit to the bedroom. Costs and condition effects apply only when buying. A later comfort/story/relationship benefit remains open.
 - Rest: sleep restores limited focus/health; day and wallet carry forward. The campaign does not end at zero health yet.
 - Saves: phase-level checkpoints; quitting during the line restarts that shift from its initial stats. No mid-shift save or additional earnings. Exact story beats, historical accuracy, habit/long-term health consequences, promotion and endings remain open.
 
 The daily screens are distinct original pixel-cluster placeholders based on the approved Flint art direction. No final production art or external assets are claimed. See the [daily-loop playtest](docs/DAILY_PLAYTEST.md).
+
+## Morning-visit content extension - draft
+
+[White Horse and Super-K visits](docs/MORNING_VISITS.md) now use the shared bartender/clerk rigs and original room backgrounds. One optional free conversation is remembered for the current visit; a purchase leads home, and leaving without buying remains available. The first three authored days vary diner and venue lines, with tired warmth, drinking around shift work and decline in the surrounding town. These are editable fictional proposals, not new confirmed backstories, historical claims or a fixed closure plot. Costs/effects remain the earlier prototype values. Version 1 saves migrate without changing their values; version 2 adds current-visit conversation state. Assembly, volume priority and scoring are unchanged.
