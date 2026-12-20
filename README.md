@@ -94,10 +94,11 @@ godot --headless --path . --script res://tests/test_daily_model.gd
 godot --headless --path . --script res://tests/test_daily_loop.gd
 godot --headless --path . --script res://tests/test_character_animation.gd
 godot --headless --path . --script res://tests/test_morning_visits.gd
+godot --headless --path . --script res://tests/test_playtest_bridge.gd
 godot --headless --path . --quit-after 10
 ```
 
-Verification on Godot 4.8.stable.official.6b1d9928d: **1,033 checks, zero failures** across 192 shift-model, 26 station-input, 498 daily-model, 46 daily-scene, 62 character-animation and 209 morning-visit checks. Editor import/startup and native visual review support the result. The suites include real model-owned shift settlement, original v1 save migration, new venue reloads, free exits, purchase safety and four-day dialogue behavior. Browser tests exercise the full day and both venue routes separately. These checks do not establish human enjoyment or final balance; see the [daily playtest plan](docs/DAILY_PLAYTEST.md).
+Verification on Godot 4.8.stable.official.6b1d9928d: **1,047 checks, zero failures** across 192 shift-model, 26 station-input, 498 daily-model, 46 daily-scene, 62 character-animation, 209 morning-visit and 14 private-playtest bridge checks. Editor import/startup and native visual review support the result. The suites include real model-owned shift settlement, original v1 save migration, new venue reloads, free exits, purchase safety and four-day dialogue behavior. Browser tests exercise the full day and both venue routes separately. These checks do not establish human enjoyment or final balance; see the [daily playtest plan](docs/DAILY_PLAYTEST.md).
 
 ### Character animation preview
 
