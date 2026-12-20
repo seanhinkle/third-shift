@@ -10,8 +10,14 @@ import subprocess
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--godot", default="godot", help="Godot 4.8 stable executable")
+    parser.add_argument("--playtest", action="store_true", help="Build the private feedback-enabled test copy in isolation")
+    parser.add_argument("--source-ref", default="", help="Optional verified GitHub source ref for the playtest receipt")
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
+    if args.playtest:
+        from playtest_export import export_playtest
+        export_playtest(root, args.godot, args.source_ref)
+        return
     version = subprocess.check_output([args.godot, "--version"], text=True).strip()
     if version != "4.8.stable.official.6b1d9928d":
         parser.error(f"Expected 4.8.stable.official.6b1d9928d, got {version}.")
