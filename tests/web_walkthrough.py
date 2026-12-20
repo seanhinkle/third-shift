@@ -169,7 +169,51 @@ try:
         morning = capture(page, "14-morning")
         checkpoint_saved(page, morning, 4)
         changed(results, morning, (235, 125, 725, 435), "acknowledging the shift opens morning choices", 1000)
-        page.keyboard.press("1")  # Home.
+        # Exercise alternative venues from the same real, paid checkpoint.
+        # Restoring this test fixture changes no runtime clock or scoring code.
+        morning_checkpoint = page.evaluate("localStorage.getItem('third-shift:user://third_shift_m2.json')")
+        morning_money = page.evaluate("JSON.parse(localStorage.getItem('third-shift:user://third_shift_m2.json')).money")
+        for route_key, phase, chat_id, prefix, cost in [("2", 6, "bar_chat", "white-horse", 4), ("3", 7, "store_chat", "super-k", 6)]:
+            if prefix == "super-k":
+                page.evaluate("value => localStorage.setItem('third-shift:user://third_shift_m2.json', value)", morning_checkpoint)
+                page.reload(wait_until="networkidle")
+                page.locator("#status").wait_for(state="detached", timeout=90000)
+                page.wait_for_timeout(150)
+            page.keyboard.press(route_key)
+            arrival = capture(page, "19-" + prefix + "-arrival")
+            checkpoint_saved(page, arrival, phase)
+            saved = page.evaluate("JSON.parse(localStorage.getItem('third-shift:user://third_shift_m2.json'))")
+            if saved["money"] != morning_money:
+                raise AssertionError("A venue visit charged before a purchase")
+            page.keyboard.press("2")
+            talked = capture(page, "20-" + prefix + "-conversation")
+            checkpoint_saved(page, talked, phase)
+            talked_checkpoint = page.evaluate("localStorage.getItem('third-shift:user://third_shift_m2.json')")
+            if chat_id not in page.evaluate("JSON.parse(localStorage.getItem('third-shift:user://third_shift_m2.json')).used_choices"):
+                raise AssertionError("Conversation use was not saved")
+            page.reload(wait_until="networkidle")
+            page.locator("#status").wait_for(state="detached", timeout=90000)
+            page.wait_for_timeout(150)
+            page.keyboard.press("2")  # Already-used conversation is disabled.
+            after_repeat = capture(page, "21-" + prefix + "-resumed")
+            checkpoint_saved(page, after_repeat, phase)
+            if page.evaluate("localStorage.getItem('third-shift:user://third_shift_m2.json')") != talked_checkpoint:
+                raise AssertionError("Repeated conversation changed the restored checkpoint")
+            page.keyboard.press("3")  # A genuinely free exit.
+            left = capture(page, "22-" + prefix + "-free-exit")
+            checkpoint_saved(page, left, 5)
+            if page.evaluate("JSON.parse(localStorage.getItem('third-shift:user://third_shift_m2.json')).money") != morning_money:
+                raise AssertionError("Leaving without purchase charged money")
+            page.evaluate("value => localStorage.setItem('third-shift:user://third_shift_m2.json', value)", talked_checkpoint)
+            page.reload(wait_until="networkidle")
+            page.locator("#status").wait_for(state="detached", timeout=90000)
+            page.wait_for_timeout(150)
+            page.keyboard.press("1")
+            purchased = capture(page, "23-" + prefix + "-purchased")
+            checkpoint_saved(page, purchased, 5)
+            if page.evaluate("JSON.parse(localStorage.getItem('third-shift:user://third_shift_m2.json')).money") != morning_money - cost:
+                raise AssertionError("Venue purchase did not charge exactly once")
+            print(f"Verified {prefix}: free entry/exit, conversation reload and one purchase", flush=True)
         bedroom = capture(page, "15-bedroom")
         changed(morning, bedroom, (22, 125, 545, 392), "going home leads to the bedroom", 1000)
         page.keyboard.press("1")  # Daytime sleep.

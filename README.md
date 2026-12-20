@@ -6,7 +6,7 @@ Sean directs the game. ChatGPT/Codex coordinates development; Claude, Gemini, an
 
 ## Status
 
-M2 connects the original M1 assembly station to a repeatable day: evening at home, optional diner visit, timed shift, morning destination and daytime sleep. Day, money, focus and health persist across days and safe saved checkpoints. The approved art studies remain a visual baseline. A first shared portrait-animation pass now appears in the diner, smoke break and morning destination cards; the full cast has a standalone preview. Human gameplay enjoyment and balance testing remain pending for both milestones.
+The daily loop connects the original M1 assembly station to a repeatable day: evening at home, optional diner visit, timed shift, morning destination and daytime sleep. White Horse and Super-K now have their own visits with optional conversation, a purchase or a free exit; service dialogue varies over the first three authored days. Day, money, focus and health persist across days and safe saved checkpoints. The approved art studies remain a visual baseline. A first shared portrait-animation pass now appears in the diner, smoke break and morning destination cards; the full cast has a standalone preview. Human gameplay enjoyment and balance testing remain pending for both milestones.
 
 Engine pinned for this implementation: **Godot 4.8 stable** (standard GDScript build; tested on 4.8.stable.official.6b1d9928d).
 
@@ -24,6 +24,7 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 - [Roadmap](ROADMAP.md): small, playable milestones.
 - [Character designs](art/characters/README.md): nine first-pass cast sheets with views, expressions, props and proposed names.
 - [Character animation](docs/CHARACTER_ANIMATION.md): shared portrait states, runtime art contract and cast preview.
+- [Morning visits](docs/MORNING_VISITS.md): White Horse/Super-K scenes, changing dialogue, purchases, free exits and old-save migration.
 - [Location boards and mood board](art/boards/README.md): nine visual boards with dated references and prompt provenance.
 - [Art direction](docs/ART_DIRECTION.md): Flint references, the confirmed era, palette, and five approved concept studies.
 - [Diner and party-store references](docs/LOCATION_REFERENCES.md): period evidence, photo dates, two draft concepts, and proposed next art tasks.
@@ -62,9 +63,9 @@ godot --path .
 
 ### Daily routine
 
-Choose a numbered option with the mouse or number keys (1–3). Preparations and meals have visible focus, health and money effects; you can always take a free route. At the plant, click Clock In or press Enter. Choose Continue to Morning when the shift result is shown to collect the earnings and move on. Morning choices lead to the bedroom; sleep starts the next evening.
+Choose a numbered option with the mouse or number keys (1–3). Preparations and meals have visible focus, health and money effects; you can always take a free route. At the plant, click Clock In or press Enter. Choose Continue to Morning when the shift result is shown to collect the earnings and move on. Morning choices lead home or into White Horse/Super-K. Talk, buy something or leave without buying; the visit then leads to the bedroom. Sleep starts the next evening.
 
-The game saves progress at safe daily checkpoints. Reopening at the plant replays the shift from its pre-work state, rather than saving unfinished bolts or giving earnings twice. After acknowledging shift results, it resumes from the paid morning. The New Game action requires confirmation. All daily content and tuning live in `data/daily.json` (currently at most three options per location); assembly balance still lives in `data/balance.json`.
+The game saves progress at safe daily checkpoints. Reopening at the plant replays the shift from its pre-work state, rather than saving unfinished bolts or giving earnings twice. After acknowledging shift results, it resumes from the paid morning. Venue checkpoints also remember a used conversation, so reloading cannot repeat it. Original version 1 saves still load; new checkpoints use version 2 with appended venue phase IDs. The New Game action requires confirmation. All daily content and tuning live in `data/daily.json` (currently at most three options per location); assembly balance still lives in `data/balance.json`.
 
 For standalone M1 practice without changing daily progress, open `scenes/station.tscn` in the Godot editor and press **F6**, or run `godot --path . --scene res://scenes/station.tscn`.
 
@@ -90,16 +91,17 @@ godot --headless --path . --script res://tests/test_station_input.gd
 godot --headless --path . --script res://tests/test_daily_model.gd
 godot --headless --path . --script res://tests/test_daily_loop.gd
 godot --headless --path . --script res://tests/test_character_animation.gd
+godot --headless --path . --script res://tests/test_morning_visits.gd
 godot --headless --path . --quit-after 10
 ```
 
-Integrated M2 verification on Godot 4.8.stable.official.6b1d9928d: editor import and 10-frame campaign startup passed; **720 checks, zero failures** across 192 M1 model, 26 M1 standalone station-input, 459 M2 daily model and 43 M2 integrated scene/checkpoint checks. The integrated runner uses a disposable save file and synthetic keyboard/mouse events, not physical hardware. Native assembly screens have also been rendered and inspected. Browser testing exercises the full daily cycle separately; human rhythm/enjoyment evaluation is still pending. See the [M1 playtest plan](docs/PLAYTEST_PLAN.md) and [M2 playtest plan](docs/DAILY_PLAYTEST.md).
+Verification on Godot 4.8.stable.official.6b1d9928d: **1,033 checks, zero failures** across 192 shift-model, 26 station-input, 498 daily-model, 46 daily-scene, 62 character-animation and 209 morning-visit checks. Editor import/startup and native visual review support the result. The suites include real model-owned shift settlement, original v1 save migration, new venue reloads, free exits, purchase safety and four-day dialogue behavior. Browser tests exercise the full day and both venue routes separately. These checks do not establish human enjoyment or final balance; see the [daily playtest plan](docs/DAILY_PLAYTEST.md).
 
 ### Character animation preview
 
 Open `scenes/character_preview.tscn` and press F6, or run `godot --path . --scene res://scenes/character_preview.tscn`. The whole cast shares idle, talk, listen, tired and smoke states. Use 1-5 to compare them, Space to pause, M to reduce motion and Esc to return to the game. The preview does not load or write a campaign save; returning to the game resumes its normal checkpoint flow. M also toggles reduced motion during normal play. See the [animation guide](docs/CHARACTER_ANIMATION.md).
 
-Animation verification adds **62 focused checks, zero failures** to the existing 720 gameplay checks. Native OpenGL review captures cover the cast states, facial alignment, diner, morning destinations, smoke break and pause. These are engineering/visual checks; human enjoyment and art feedback remain open.
+The animation checks are included in the verification total above. Native OpenGL review captures cover the cast states, facial alignment, diner, morning destinations, smoke break and pause. These are engineering/visual checks; human enjoyment and art feedback remain open.
 
 ### Browser playtest
 
@@ -121,4 +123,4 @@ The workflow also runs `tests/web_walkthrough.py` in Chromium and saves screensh
 
 ### Prototype limitations
 
-The repository contains Godot source and a reproducible browser-export workflow; generated builds stay in workflow artifacts. No controller support, finished full-body sprites/audio, explorable maps, deep diner relationships, promotion system or endings yet. The bar and liquor-store choices currently provide story texture and costs but no mechanical advantage over going home; later character interactions or relief systems can give them a distinct purpose. Daily health does not yet trigger illness or death. Numbers are playtest proposals rather than a historical wage model. Edit `data/balance.json` for iterative tuning (the station currently has four bolt targets).
+The repository contains Godot source and a reproducible browser-export workflow; generated builds stay in workflow artifacts. No controller support, finished full-body sprites/audio, explorable maps, deep diner relationships, promotion system or endings yet. The venue visits offer draft dialogue and an optional purchase; drinking still gives no mechanical advantage over going home. Full relationships and later relief systems remain open. Daily health does not yet trigger illness or death. Numbers are playtest proposals rather than a historical wage model. Edit `data/balance.json` for iterative tuning (the station currently has four bolt targets).

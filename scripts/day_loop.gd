@@ -7,6 +7,7 @@ const DailyArt = preload("res://scripts/daily_art.gd")
 const StationScene = preload("res://scenes/station.tscn")
 const Portrait = preload("res://scripts/character_portrait.gd")
 const Cast = preload("res://scripts/character_catalog.gd")
+const VisitScene = preload("res://scripts/location_scene.gd")
 const COAL := Color("1b2028")
 const BLACK := Color("15191d")
 const STEEL := Color("35454d")
@@ -32,6 +33,7 @@ var confirm_reset: bool = false
 var font: Font = ThemeDB.fallback_font
 var diner_portrait: Control
 var destination_portraits: Dictionary = {}
+var location_scene: Control
 var _portrait_phase: int = -1
 var _presentation_focused: bool = true
 
@@ -54,6 +56,12 @@ func _notification(what: int) -> void:
 		_presentation_focused = true
 
 func _create_portraits() -> void:
+	location_scene = VisitScene.new()
+	location_scene.background_in_parent = true
+	location_scene.position = Vector2(22, 125)
+	location_scene.size = Vector2(522, 266)
+	location_scene.visible = false
+	add_child(location_scene)
 	diner_portrait = Portrait.new()
 	diner_portrait.set_character(Cast.speaker("DINER"))
 	diner_portrait.position = Vector2(231, 155)
@@ -72,12 +80,18 @@ func _sync_portraits() -> void:
 	if diner_portrait == null:
 		return
 	var showing := station == null and not confirm_reset
+	var visiting := daily.phase in [DailyModel.Phase.BAR, DailyModel.Phase.STORE]
+	location_scene.visible = showing and visiting
+	location_scene.set_animation_paused(not _presentation_focused)
 	diner_portrait.visible = showing and daily.phase == DailyModel.Phase.DINER
 	diner_portrait.animation_paused = not _presentation_focused
 	if daily.phase != _portrait_phase:
 		_portrait_phase = daily.phase
 		if daily.phase == DailyModel.Phase.DINER:
 			diner_portrait.talk_for(3.2)
+		elif visiting:
+			location_scene.set_location(DailyModel.PHASE_KEYS[daily.phase])
+			location_scene.speak()
 	for id in destination_portraits:
 		var actor: Control = destination_portraits[id]
 		actor.visible = false
@@ -96,12 +110,16 @@ func choose_option(id: String) -> bool:
 	# while the shift is active, and confirmation blocks accidental choices.
 	if station != null or confirm_reset:
 		return false
+	var previous_phase := daily.phase
 	if not daily.can_choose(id) or not daily.choose(id):
 		queue_redraw()
 		return false
 	_save_checkpoint()
 	if daily.phase == DailyModel.Phase.SHIFT:
 		_open_station()
+	_sync_portraits()
+	if previous_phase == daily.phase and daily.phase in [DailyModel.Phase.BAR, DailyModel.Phase.STORE]:
+		location_scene.speak()
 	queue_redraw()
 	return true
 
@@ -267,6 +285,11 @@ func _input(event: InputEvent) -> void:
 				choose_option(str(options[index].get("id", "")))
 			return
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.double_click:
+			# The second press must not activate a new scene's button at the
+			# same position (for example buying a drink, then instantly sleeping).
+			get_viewport().set_input_as_handled()
+			return
 		var pos: Vector2 = get_global_transform_with_canvas().affine_inverse() * event.position
 		if confirm_reset:
 			if RESET_RECT.has_point(pos):
@@ -365,7 +388,10 @@ func _draw_stat(label: String, value: float, x: float, tint: Color) -> void:
 func _draw_location() -> void:
 	_txt(_fit(daily.phase_title(), 522, 24), 22, 111, 24, CREAM)
 	draw_set_transform(Vector2(22, 125))
-	DailyArt.paint(self, daily.phase)
+	if daily.phase in [DailyModel.Phase.BAR, DailyModel.Phase.STORE]:
+		location_scene.paint_background(self)
+	else:
+		DailyArt.paint(self, daily.phase)
 	draw_set_transform(Vector2.ZERO)
 	_outline(Rect2(21, 124, 524, 268), STEEL, 2)
 	_r(22, 402, 522, 126, BLACK)
@@ -409,8 +435,10 @@ func _draw_effects(option: Dictionary, box: Rect2, enabled: bool) -> void:
 	var effect_y := box.position.y + 92
 	var price_text := "Free" if price == 0 else "$%d" % price
 	if not enabled:
-		price_text = "Need $%d" % price if daily.money < price else "Unavailable"
+		price_text = "Already talked" if bool(option.get("used", false)) else ("Need $%d" % price if daily.money < price else "Unavailable")
 	_txt(_fit(price_text, 100, 13), box.position.x + 13, effect_y, 13, CREAM if enabled else LOW)
+	if str(option.get("next", "")) == DailyModel.PHASE_KEYS[daily.phase]:
+		return # A stat-neutral conversation needs no focus/health clutter.
 	var focus_tint := GOOD if fd > 0 else (LOW if fd < 0 else MUTED)
 	var health_tint := GOOD if hd > 0 else (LOW if hd < 0 else MUTED)
 	_txt("Focus %s" % _signed(fd), box.position.x + 118, effect_y, 13, focus_tint if enabled else MUTED)

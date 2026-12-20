@@ -76,3 +76,7 @@ The deterministic review script captures all five cast states, a forced blink-al
 5. Run the focused and gameplay checks, update prompt/source provenance, and review the change through a scoped PR.
 
 Full-body assets should follow the same identity/palette and fixed-pivot discipline, with independently authored role actions. Keep the current portrait renderer small rather than stretching it into a skeletal character system or adding gameplay events to cosmetic clips.
+
+## Morning-visit integration
+
+The [morning-visit extension](MORNING_VISITS.md) now uses the same bartender/clerk rigs in actual venue scenes. Background/actor/foreground composition is data-driven; conversation and purchase state stay in the daily model. This later extension introduces backwards-compatible version 2 checkpoints for current-visit conversations, independently of the earlier browser acknowledgment correction.

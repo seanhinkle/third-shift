@@ -1,0 +1,35 @@
+{
+  "prepared": "2026-12-20",
+  "tool": "OpenAI image generation",
+  "people_baked_into_backgrounds": false,
+  "sources": [
+    {
+      "id": "white-horse",
+      "file": "assets/locations/white-horse.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "cfdadca70f94c64ac396c4d605d1b7646352c52b20c89273cab06f056ee238c1",
+      "reference_board": "art/boards/08-white-horse.png",
+      "reference_board_git_blob_sha": "c69e70944a14fc80af64b0b2ca73cff9768a20ae",
+      "prompt": "Adapt the supplied approved Third Shift White Horse direction board into ONE clean original GAME BACKGROUND, without any board layout. Very wide landscape2:1 composition intended for a522x266 pixel-art dialogue view. It is the shabby White Horse-inspired Flint morning dive bar, timeless late1980s/early1990s. Match the reference materials/colors precisely: chipped black curved spindle-back chairs, dull red vinyl seat pads, flat rust/reddish-brown floor (not checker tile), crowded glossy black tables, dirty olive-black ceiling and dark wood, many dense strings of small warm twinkle lights, a cluttered mirrored back-bar with bottles and hanging glassware. Low dirty gold/green light; a little flat pale morning daylight through the far-left entrance. Worn and smoky but functioning, not a clean rustic lodge or ruined building. No huge decorative pristine beams. A small old CRT television with an unreadable grey picture. CAMERA: seated eye-level across the room toward the bar on the right, with several empty black/red chairs and tables in the left/foreground. Reserve an EMPTY bartender spot in the right quarter (center around75percent image width); the horizontal counter front runs around67percent image height there, so a separate game-character bust can be overlaid above it. Do not draw any people, faces, silhouettes or human figures. Coats draped over one/two chairs and ring-marked cups/ashtrays add routine. Crisp chunky pixel clusters, hard edges, flat two/three-tone material ramps and restrained dithering; use broad readable shapes suited to a small game background. No smooth photographic gradients, bloom, 3D or glossy modern rendering. No captions, title, labels, frame, swatches, UI or border. A single full-bleed room view. This is original fictional game staging; preserve the reference identity and shabby furniture.",
+      "status": "new runtime staging draft; source appearance direction approved",
+      "historical_scope": "Original fictional room staging; not an exact historical floorplan or real staff portrait"
+    },
+    {
+      "id": "super-k",
+      "file": "assets/locations/super-k.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "b56b7151ffd49567bc2cca48ec9b1225ffe1957713111ca13dcfc01db927fc10",
+      "reference_board": "art/boards/07-super-k.png",
+      "reference_board_git_blob_sha": "a370361baf47b784d21c9749fdeb901955810f17",
+      "prompt": "Adapt the supplied Third Shift Super-K exterior direction board into ONE original clean GAME BACKGROUND for an INTERIOR CONVERSATION at a small Flint party/liquor store. Very wide landscape2:1 composition intended for a522x266 pixel-art dialogue view. This is a FICTIONAL PERIOD INTERIOR informed by the selected exterior, not a historical floorplan claim. Timeless late1980s/early1990s, early grey morning after third shift. From the customer side, a worn laminate checkout counter occupies the right third, its top around70percent image height. Reserve a completely EMPTY clerk position centered near75percent width above the right counter for a separate character bust. On the left, corner glass doors and adjacent glass-block window show flat grey-blue morning and the underside/edge of the distinctive dusty PINK rounded canopy with TEAL trim outside, tying the scene to Khirfan's Super-K. Modest beige/brown masonry and cheap fluorescent ceiling; narrow aisles, old glass cooler doors, ordinary unbranded bottles/cans, small metal cash register, paper lotto slips, handwritten price cards too small to read, receipt pad and a worn mat. Keep it cluttered and tired, working, ordinary, without fantasy decay or abandoned ruin. Muted shop green, nicotine cream, tan, charcoal, faded pink/teal accents and cold morning light. No modern screens, smartphones or current branding. No people, faces, human silhouettes, captions, title, design-sheet panels, swatches, UI, borders or explanatory text. One full-bleed room view with depth. Crisp chunky square pixel clusters, hard edges, flat two/three-tone shading, restrained dithering, readable props at small game scale. No smooth photo gradients, soft illustration, cinematic bloom or glossy3D.",
+      "status": "new runtime staging draft; source appearance direction approved",
+      "historical_scope": "Original fictional room staging; not an exact historical floorplan or real staff portrait"
+    }
+  ]
+}
