@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Coordinator fallback for the private Site. Credentials arrive on hidden stdin.
 
-Prefer the connected Site tools. This helper uses the same /mcp endpoint when
-those tools have not appeared in a conversation. Never pass a token in argv.
+Prefer the connected Site tools. This helper supports conversations where the private tool plugin has not loaded. The owner-private service route
+uses the same operations; /mcp itself requires the plugin's OAuth. Never pass a
+token in argv.
 """
 import base64
 import gzip
@@ -38,8 +39,7 @@ def main():
             with urllib.request.urlopen(req, timeout=45) as response:
                 return response.read(), {k.lower():v for k,v in response.headers.items()}
         def rpc(name, values):
-            raw, _ = request('/mcp', {'jsonrpc':'2.0','id':1,'method':'tools/call',
-                                      'params':{'name':name,'arguments':values}})
+            raw, _ = request('/api/coordinator', {'name':name,'arguments':values})
             result = json.loads(raw)
             if result.get('error') or result.get('result', {}).get('isError'):
                 raise RuntimeError(json.dumps(result))
