@@ -45,14 +45,20 @@ jobs:
           timeout 45s "$godot_bin" --headless --path . --script res://tests/test_daily_loop.gd
           timeout 45s "$godot_bin" --headless --path . --script res://tests/test_character_animation.gd
           timeout 45s "$godot_bin" --headless --path . --script res://tests/test_morning_visits.gd
+          timeout 45s "$godot_bin" --headless --path . --script res://tests/test_playtest_bridge.gd
       - name: Export browser playtest
-        run: python3 tools/export_web.py --godot Godot_v4.8-stable_linux.x86_64
+        run: |
+          python3 tools/export_web.py --godot Godot_v4.8-stable_linux.x86_64
+          python3 tools/check_release.py
+          python3 tools/export_web.py --godot Godot_v4.8-stable_linux.x86_64 --playtest --source-ref "$GITHUB_SHA"
       - name: Install browser test tools
         run: |
           python3 -m pip install playwright pillow
           python3 -m playwright install --with-deps chromium
       - name: Render and exercise the browser build
-        run: python3 tests/web_walkthrough.py
+        run: |
+          python3 tests/web_walkthrough.py
+          python3 tests/web_playtest_bridge.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

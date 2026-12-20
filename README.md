@@ -50,6 +50,8 @@ Start external agents in their own coding tools. GitHub comments are a shared re
 
 ## Running the game
 
+Sean's hosted test copy: **[Play Third Shift privately](https://third-shift-playtest.recentzebra512.chatgpt.site)**. Click **Talk to Codex / F8** for screenshot-linked feedback; resume our ChatGPT conversation to have the coordinator read and reply. See [private playtest instructions](docs/PRIVATE_PLAYTEST.md). The default release excludes this test harness.
+
 1. Install the standard Godot 4.8 stable editor (not the .NET version).
 2. Download or clone this repository. Open Godot, choose **Import**, and select `project.godot` in the repository root.
 3. Press **F5** to launch the daily routine. Select preparations and a route to work, then clock in when ready.

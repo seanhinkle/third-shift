@@ -9,6 +9,7 @@ Read README.md, DESIGN.md, ROADMAP.md, and docs/AGENT_ONBOARDING.md before subst
 ## Coordination
 
 - Read [team room #1](https://github.com/seanhinkle/third-shift/issues/1), including recent comments, at the beginning of a session and before the final handoff.
+- When Sean asks to review playtest feedback, read [PRIVATE_PLAYTEST.md](docs/PRIVATE_PLAYTEST.md), use the connected private Site's feedback read/image/reply tools, and inspect the captured screen/state before changing the game. Messages do not automatically wake a session. Keep the test bridge and portal out of releases.
 - Introduce your tool, unique session identity, role, and verified GitHub capabilities.
 - Use your assigned issue; check for an existing active claim before posting CLAIMED.
 - Work in a separate checkout or worktree and a separate branch. Keep to the task's file ownership.
