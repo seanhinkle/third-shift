@@ -70,6 +70,9 @@ try:
         assert resumed['context']['daily'] == work['context']['daily']
         page.evaluate('window.ThirdShiftPlaytest.resume()')
         page.keyboard.press('p')
+        # Godot drains browser input on its next frame. Observe that frame
+        # before freezing the tree again, rather than racing the queued P key.
+        page.evaluate('() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))')
         paused = capture(page, '28-playtest-manual-pause')
         assert paused['context']['shift']['paused']
         page.evaluate('window.ThirdShiftPlaytest.resume()')
