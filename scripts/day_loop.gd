@@ -8,6 +8,7 @@ const StationScene = preload("res://scenes/station.tscn")
 const Portrait = preload("res://scripts/character_portrait.gd")
 const Cast = preload("res://scripts/character_catalog.gd")
 const VisitScene = preload("res://scripts/location_scene.gd")
+const DetailsView = preload("res://scripts/scene_details_view.gd")
 const COAL := Color("1b2028")
 const BLACK := Color("15191d")
 const STEEL := Color("35454d")
@@ -36,10 +37,15 @@ var destination_portraits: Dictionary = {}
 var location_scene: Control
 var _portrait_phase: int = -1
 var _presentation_focused: bool = true
+var detail_view: Control
 
 func _ready() -> void:
 	_create_portraits()
 	_load_checkpoint()
+	detail_view = DetailsView.new()
+	detail_view.daily = daily
+	detail_view.activated.connect(interact_detail)
+	add_child(detail_view)
 	if daily.phase == DailyModel.Phase.SHIFT:
 		_open_station()
 	queue_redraw()
@@ -80,6 +86,9 @@ func _sync_portraits() -> void:
 	if diner_portrait == null:
 		return
 	var showing := station == null and not confirm_reset
+	if detail_view != null:
+		detail_view.visible = showing
+		detail_view.animation_paused = not _presentation_focused
 	var visiting := daily.phase in [DailyModel.Phase.BAR, DailyModel.Phase.STORE]
 	location_scene.visible = showing and visiting
 	location_scene.set_animation_paused(not _presentation_focused)
@@ -108,7 +117,7 @@ func _sync_portraits() -> void:
 func choose_option(id: String) -> bool:
 	# A choice can only be made from its own phase. The station owns all input
 	# while the shift is active, and confirmation blocks accidental choices.
-	if station != null or confirm_reset:
+	if station != null or confirm_reset or (detail_view != null and detail_view.is_open()):
 		return false
 	var previous_phase := daily.phase
 	if not daily.can_choose(id) or not daily.choose(id):
@@ -122,6 +131,24 @@ func choose_option(id: String) -> bool:
 		location_scene.speak()
 	queue_redraw()
 	return true
+
+func interact_detail(id: String) -> bool:
+	if station != null or confirm_reset:
+		return false
+	var result := daily.interact_detail(id)
+	if result.is_empty():
+		return false
+	_save_checkpoint()
+	detail_view.show_response(result)
+	if str(result.get("speaker", "")) == "DINER":
+		diner_portrait.talk_for(2.4)
+	elif str(result.get("speaker", "")) in ["BAR", "STORE"]:
+		location_scene.speak(2.4)
+	queue_redraw()
+	return true
+
+func detail_context() -> Dictionary:
+	return detail_view.context() if detail_view != null else {}
 
 func _open_station() -> void:
 	if station != null or daily.phase != DailyModel.Phase.SHIFT:
@@ -243,6 +270,9 @@ func _web_checkpoint(write: bool) -> Variant:
 	return bridge.call("eval", code, true)
 
 func _new_game() -> void:
+	if detail_view != null:
+		detail_view.close()
+		detail_view.visible = false
 	confirm_reset = true
 	queue_redraw()
 
@@ -259,6 +289,12 @@ func _choice_rect(index: int) -> Rect2:
 
 func _input(event: InputEvent) -> void:
 	if station != null:
+		return
+	var pointer := Vector2.ZERO
+	if event is InputEventMouse:
+		pointer = get_global_transform_with_canvas().affine_inverse() * event.position
+	if not confirm_reset and detail_view != null and detail_view.handle_input(event,pointer):
+		get_viewport().set_input_as_handled()
 		return
 	if event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode == KEY_M:
@@ -386,7 +422,7 @@ func _draw_stat(label: String, value: float, x: float, tint: Color) -> void:
 	_r(x, 58, 112.0 * clampf(value / 100.0, 0, 1), 6, tint)
 
 func _draw_location() -> void:
-	_txt(_fit(daily.phase_title(), 522, 24), 22, 111, 24, CREAM)
+	_txt(_fit(daily.phase_title(), 376 if detail_view != null and not detail_view.available().is_empty() else 522, 24), 22, 111, 24, CREAM)
 	draw_set_transform(Vector2(22, 125))
 	if daily.phase in [DailyModel.Phase.BAR, DailyModel.Phase.STORE]:
 		location_scene.paint_background(self)

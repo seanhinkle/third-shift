@@ -112,3 +112,7 @@ The daily screens are distinct original pixel-cluster placeholders based on the 
 ## Morning-visit content extension - draft
 
 [White Horse and Super-K visits](docs/MORNING_VISITS.md) now use the shared bartender/clerk rigs and original room backgrounds. One optional free conversation is remembered for the current visit; a purchase leads home, and leaving without buying remains available. The first three authored days vary diner and venue lines, with tired warmth, drinking around shift work and decline in the surrounding town. These are editable fictional proposals, not new confirmed backstories, historical claims or a fixed closure plot. Costs/effects remain the earlier prototype values. Version 1 saves migrate without changing their values; version 2 adds current-visit conversation state. Assembly, volume priority and scoring are unchanged.
+
+## Curated scene details — implemented prototype
+
+Sean requested a long idea list, a separate interest director and coordinator integration. The [72-item catalogue](docs/INTERACTION_IDEAS.md) and [selection record](docs/INTERACTION_DIRECTION.md) preserve that process. The first eight add home fridge/papers, bedroom curtains, diner stool/bell, one bar light strand/coaster stack and a store bottle label. Their small physical changes, responses and earned later-day cues are playable. They remain fictional authored drafts; other candidate props/story outcomes are not implemented. Scene details do not change the production/stat/economy rules or add fixed backstories.

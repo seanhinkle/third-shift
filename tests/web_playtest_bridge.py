@@ -46,6 +46,14 @@ try:
         still = capture(page, '24-playtest-home-paused')
         assert still['context']['daily'] == home['context']['daily'], 'Feedback allowed a campaign choice'
         page.evaluate('window.ThirdShiftPlaytest.resume()')
+        page.mouse.click(109, 250)
+        page.wait_for_timeout(200)
+        detail = capture(page, '24-playtest-fridge-context')
+        assert detail['context']['scene_details']['response']['id'] == 'H01'
+        assert detail['context']['daily']['details']['visit']['H01'] == 1
+        assert 'light' in detail['context']['scene_details']['response']['text'].lower()
+        page.evaluate('window.ThirdShiftPlaytest.resume()')
+        page.keyboard.press('Escape')
         page.keyboard.press('3')
         page.wait_for_timeout(200)
         page.keyboard.press('2')

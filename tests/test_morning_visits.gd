@@ -88,7 +88,7 @@ func _run() -> void:
 		var migrated := Daily.new()
 		_check(migrated.restore(JSON.parse_string(JSON.stringify(saved))), "Original v1 phase %s migrates" % saved["phase"])
 		_check(migrated.phase == saved["phase"] and migrated.money == saved["money"] and migrated.day == saved["day"] and migrated.feedback == saved["feedback"], "Migration preserves checkpoint values")
-		_check(migrated.snapshot()["version"] == 2 and migrated.snapshot()["used_choices"].is_empty(), "Next write uses v2 with empty visit state")
+		_check(migrated.snapshot()["version"] == Daily.SAVE_VERSION and migrated.snapshot()["used_choices"].is_empty(), "Next write uses current schema with empty visit state")
 	var visit := _morning()
 	_choose(visit, "bar")
 	_choose(visit, "bar_chat")

@@ -114,6 +114,8 @@ func context() -> Dictionary:
 	}
 	if FileAccess.file_exists("res://playtest/build.json"):
 		result["build"] = JSON.parse_string(FileAccess.get_file_as_string("res://playtest/build.json"))
+	if scene.has_method("detail_context"):
+		result["scene_details"] = scene.detail_context()
 	var station: Variant = scene.get("station")
 	if is_instance_valid(station):
 		var m: Variant = station.model

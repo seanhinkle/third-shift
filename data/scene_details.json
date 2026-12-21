@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "note": "Eight original first-pass details chosen from the 72-item catalogue. Fictional staging/dialogue; no historical staff quote or new debt/family canon. All actions are stat-neutral.",
+  "props": [
+    {
+      "id": "H01", "phase": "HOME", "label": "Refrigerator", "style": "fridge",
+      "rect": [34, 41, 106, 170], "action": "Open / close", "actions": ["Open the door", "Close the door"],
+      "states": ["Closed", "Light on"],
+      "responses": ["You close the door. Leave some cold for later.", "The door opens, the magnet judders, and the light comes on. Cold air. The light works. Good."],
+      "later": "Same shelves. You check anyway."
+    },
+    {
+      "id": "H02", "phase": "HOME", "label": "Pay envelope and bills", "style": "papers",
+      "rect": [180, 203, 54, 27], "action": "Spread / cover", "actions": ["Spread the papers", "Cover the bill"],
+      "states": ["Bill covered", "Papers spread"],
+      "responses": ["You cover the bill with the pay envelope. There. Out of sight. Impressive financial work.", "You spread the papers across the table. Overtime money. Already spoken for."],
+      "later": "You know what's in there. You open it again."
+    },
+    {
+      "id": "H05", "phase": "REST", "label": "Bedroom curtains", "style": "curtains",
+      "rect": [276, 25, 194, 118], "action": "Open / close", "actions": ["Open the curtains", "Close the curtains"],
+      "states": ["Curtains closed", "Morning light"],
+      "responses": ["You pull the curtains together. There. The sun can manage without you.", "You open the curtains. Everybody else's morning spills across the bed."],
+      "later": "Same light. Less patience."
+    },
+    {
+      "id": "D06", "phase": "DINER", "label": "Wobbling stool", "style": "stool",
+      "rect": [39, 200, 58, 65], "action": "Check the stool", "actions": ["Steady the stool", "Check your repair"],
+      "persistent": true, "saturate": true,
+      "states": ["Wobbling", "Napkin shim in place"],
+      "responses": ["The stool rocks against the floor.", "The stool rocks once. You tuck a folded napkin under its foot. It settles. Patty: 'There. Engineering.'"],
+      "repeat": "Still steady. Patty: 'Don't make a career out of it.'",
+      "later": "The shim is still there. Patty: 'Day shift is taking credit for your stool.'", "later_replaces": true,
+      "speaker": "DINER"
+    },
+    {
+      "id": "D12", "phase": "DINER", "label": "Service bell", "style": "bell",
+      "rect": [166, 137, 35, 27], "action": "Ring the bell", "saturate": true, "quiet_repeat": true,
+      "states": ["Quiet", "Ding", "Another ding", "A brief ring"],
+      "responses": ["The bell sits beside Patty.", "Ding. Patty looks at the bell, then at you. 'Goodness. I wonder who that could be for.'", "Ding. Patty: 'You're getting very good at that.'", "The bell gives one unimpressive ding. Patty raises an eyebrow."],
+      "repeat": "Ding. The eyebrow has not gone down.",
+      "later": "A little card beside the bell reads YES. IT WORKS. Patty: 'I put up instructions. Just for you.'", "later_replaces": true,
+      "speaker": "DINER"
+    },
+    {
+      "id": "B03", "phase": "BAR", "label": "Near strand of lights", "style": "lights",
+      "rect": [18, 38, 26, 34], "action": "Switch the strand", "actions": ["Switch this strand off", "Switch this strand on"],
+      "states": ["Near strand on", "Near strand off"],
+      "responses": ["The near strand glows again. Joan: 'There. Renovated.'", "One close strand goes dark. Joan: 'Turn those back on. They're doing most of the decorating.'"],
+      "later": "Joan: 'Want the lights, or do you want to inspect the paint?'", "speaker": "BAR"
+    },
+    {
+      "id": "B04", "phase": "BAR", "label": "Coaster tower", "style": "coasters",
+      "rect": [225, 171, 44, 32], "action": "Add one", "actions": ["Add one", "Add one", "Add one", "Start again"],
+      "remember_last": true, "later_requires_milestone": true,
+      "states": ["One coaster", "Two coasters", "Three: a little wobble", "Collapsed"],
+      "responses": ["One coaster. A sensible foundation.", "You add a coaster. Joan: 'Big project?'", "You add another. The stack wobbles. Joan: 'I can get you a hard hat.'", "One more. The coasters slide apart. Joan: 'I'll tell them it was structural.'"],
+      "later": "A single coaster has been set aside for you. Joan: 'Start small today.'", "speaker": "BAR"
+    },
+    {
+      "id": "S10", "phase": "STORE", "label": "Crooked bottle label", "style": "label",
+      "rect": [431, 143, 28, 44], "action": "Turn the bottle",
+      "states": ["Crooked again", "Label faced out"],
+      "responses": ["You turn it back. Ray: 'Leave one crooked. I need something for the afternoon.'", "You face the label out. Ray: 'You on the clock again?'"],
+      "later": "Somebody turned it crooked again. You face it out. Ray: 'Morning shift starts whenever you're ready.'", "later_replaces": true,
+      "speaker": "STORE"
+    }
+  ]
+}
