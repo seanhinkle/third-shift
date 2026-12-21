@@ -4,6 +4,8 @@ Research brief, 21 December 2026. Sean named **Disco Elysium** and **The Excavat
 
 The useful direction is a small, familiar world with objects worth noticing: private thoughts, worn habits, a response from somebody nearby, and changes between repeated visits. The assembly job and daily routine stay central.
 
+Sean subsequently asked for interactions in the home as well. Include the house in the first proposed interaction pass, with further domestic objects available for later content. The specific props and responses below remain drafts.
+
 ## Findings and adaptations
 
 | Source finding | Proposed use in Third Shift |
@@ -43,9 +45,28 @@ These can be independent. Looking does not need to spend money or change a stat 
 
 All sounds, bulletins, headlines and dialogue would be authored for Third Shift. No source-game dialogue, puzzles, characters, soundtrack or layouts are being copied. Physical props need production art; concept boards are references rather than ready-made animation layers.
 
+## Home interactions — requested expansion
+
+The home should feel lived in: a modest detached house with working appliances, cheap finishes and ordinary clutter. Follow the [approved house/kitchen studies](ART_DIRECTION.md) and [home board](../art/boards/01-workers-home.png). These objects can be staged within the existing evening kitchen and morning rest screens; a new explorable house map is not needed for this pass. TV/phone placement and any later living-room view remain layout proposals.
+
+| Object | Click response | Possible change between visits | State and scope |
+| --- | --- | --- | --- |
+| Refrigerator | Open the door; the light comes on, a magnet rattles and the compressor hums. Close it again. | A short remark changes with fatigue or the authored day. It continues to function. | Brief prop animation; door state local to the visit. Looking gives no food or stat effect. |
+| Pay envelope and bills | Inspect a few papers and a private thought about where the money will go. | An authored later visit adds a letter or a different reaction. Paperwork changes on story days, not automatically every shift. | One remembered observation can support later conversation; inspecting never pays a bill or spends cash. |
+| CRT television | Switch it on, change a channel or turn it off; a small screen glow changes the room. | An original local bulletin, advertisement or rerun caption can vary over authored days. | Local room/ambience state. Captions first; original audio later. Reduced motion uses a steady image. |
+| Answering machine | The message light blinks; press Play for a short original message with text. | Later messages can hint at a missed connection or a change at work. Sender, relationship and plot remain open. | Acknowledging a message can be remembered. Listening again gives no repeated reward or automatic commitment. |
+| Bedroom curtains | Open or close them; morning daylight changes the room. | After work, the same room feels different from the evening preparation screen. | Local visual state. Initial proposal leaves the existing sleep result intact; no hidden health/focus penalty. |
+| Work boots by the door | Nudge a boot, inspect worn soles, or get a dry private remark. | The text can reflect fatigue or something that happened at work. | Small prop reaction; no new equipment/inventory system in this pass. |
+
+Draft original lines could include “Overtime money. Already somebody else's.” at the papers and “Should've dried these out.” at the boots. These are sample writing, not established character history or final dialogue.
+
+The house can change gently across repeated days: a new message, a rearranged paper stack, a different television bulletin, a familiar object provoking a harsher reaction. Preserve its functioning structure and ordinary domestic appearance. Any future relationship, debt event or habit consequence needs its own authored decision; this prop list does not establish a spouse, children, lender or fixed personal crisis.
+
+Keep preparation and rest choices clear. Coffee, cigarettes, food and sleep retain their explicit model-owned effects. An ashtray, appliance or mug animation must not silently repeat those effects. The first implementation should reuse the existing screens, readable interaction labels and shared pause/reduced-motion behavior.
+
 ## First prototype recommendation
 
-Start with **the diner radio, pre-shift noticeboard and White Horse chair**. They exercise a small visible animation/room state, an observation leading to a coworker question, and a familiar detail changing between visits. Use captions, simple prop states and existing portrait reactions first. A jukebox with a new music system can follow later if the smaller pass works.
+Start the interaction layer with **the home refrigerator and pay-envelope/bills**, alongside **the diner radio, pre-shift noticeboard and White Horse chair**. The home pair gives the opening screen a small physical response and a personal observation; the other objects cover room state, a coworker question and a familiar place changing between visits. Use captions, simple prop states and existing portrait reactions first. A jukebox with a new music system can follow later if the smaller pass works.
 
 The noticeboard should connect to #32's coworker encounter rather than creating a separate conversation engine. Conveyor clarity and coworker activity in [#32](https://github.com/seanhinkle/third-shift/issues/32) remain the next gameplay priority. This research supplies optional content for that work and the later daily scenes; it adds no new mandatory puzzle or milestone exit condition.
 
