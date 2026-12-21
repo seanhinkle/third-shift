@@ -1,0 +1,6 @@
+# Initial corpus: project text, supported configuration and Python tooling.
+art/
+assets/
+licenses/
+.codex/
+graphify-out/

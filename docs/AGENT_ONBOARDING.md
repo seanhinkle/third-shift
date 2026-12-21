@@ -42,7 +42,7 @@ Ordinary Claude chat's [GitHub integration](https://support.claude.com/en/articl
 
 Use the product's authentication flow. Keep access tokens out of chat messages, repository files, and issues. If the selected tool cannot authenticate, a file handoff to Codex is an alternative.
 
-For task #2, the implementer chooses and documents one exact stable Godot version. There is no previously pinned engine version to discover in this foundation-only repository.
+Use the existing pinned engine: **Godot 4.8 stable** (`4.8.stable.official.6b1d9928d`), standard GDScript build. The playable daily loop and assembly station are already implemented; check the current issue status and team-room handoff before taking an assignment. Do not select a new engine version as part of onboarding.
 
 ### Copy/paste prompt for Claude
 

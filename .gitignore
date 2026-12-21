@@ -17,3 +17,11 @@ __pycache__/
 .env
 .env.*
 !.env.example
+
+# Optional local Graphify environment and rebuild caches
+.venv-graphify/
+graphify-out/*
+!graphify-out/.gdignore
+!graphify-out/graph.json
+!graphify-out/graph.html
+!graphify-out/GRAPH_REPORT.md

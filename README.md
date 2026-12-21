@@ -34,6 +34,7 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 - [Daily-loop playtest plan](docs/DAILY_PLAYTEST.md): M2 choices, save checkpoints and complete-cycle testing.
 - [Shared agent instructions](AGENTS.md): coordination and engineering rules.
 - [Agent onboarding](docs/AGENT_ONBOARDING.md): Claude, Gemini, and other tools; includes copy/paste prompts.
+- [Project knowledge map](docs/GRAPHIFY.md): optional Graphify navigation for documentation and supported tooling, with explicit Godot coverage limits.
 
 ## Shared workspace
 
