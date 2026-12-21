@@ -7,7 +7,8 @@ class_name DailyModel
 enum Phase { HOME, COMMUTE, DINER, SHIFT, MORNING, REST, BAR, STORE }
 
 const DAILY_PATH := "res://data/daily.json"
-const SAVE_VERSION := 2
+const Details = preload("res://scripts/scene_details.gd")
+const SAVE_VERSION := 3
 # JSON uses numeric values (typically floats); keep counters within the exactly
 # representable integer range of a JSON double to preserve saved money/day.
 const MAX_SAFE_INT := 9007199254740991
@@ -33,6 +34,7 @@ var feedback: String = ""
 var last_shift: Dictionary = {}
 var _active_shift: ShiftModel = null
 var _used_choices: Array[String] = []
+var details = Details.new()
 
 
 func _init() -> void:
@@ -58,6 +60,7 @@ func reset() -> void:
 	last_shift = {}
 	_active_shift = null
 	_used_choices.clear()
+	details.reset()
 
 
 func phase_title() -> String:
@@ -112,10 +115,19 @@ func choose(id: String) -> bool:
 	var next_phase := PHASE_KEYS.find(str(option["next"])) as Phase
 	if next_phase != phase:
 		_used_choices.clear()
+		details.leave_room()
 	elif bool(option.get("once_per_visit", false)):
 		_used_choices.append(id)
 	phase = next_phase
 	return true
+
+
+## Details are free observations/prop states, never purchases or production.
+## The controller additionally blocks them while any station owns input.
+func interact_detail(id: String) -> Dictionary:
+	if phase == Phase.SHIFT:
+		return {}
+	return details.interact(PHASE_KEYS[phase], id, day)
 
 
 ## The station owns the clock and bolt interaction, unchanged from M1. Cache
@@ -161,6 +173,7 @@ func settle_shift(shift: ShiftModel) -> bool:
 	last_shift = outcome.duplicate(true)
 	_active_shift = null
 	phase = Phase.MORNING
+	details.leave_room()
 	feedback = str(config.get("shift_settled_feedback", "Shift complete."))
 	return true
 
@@ -177,7 +190,8 @@ func snapshot() -> Dictionary:
 		"health": health,
 		"feedback": feedback,
 		"last_shift": last_shift.duplicate(true),
-		"used_choices": _used_choices.duplicate()
+		"used_choices": _used_choices.duplicate(),
+		"details": details.snapshot()
 	}
 
 
@@ -212,8 +226,8 @@ func restore(saved: Dictionary) -> bool:
 			return false
 	elif saved_day > int(config.get("start", {}).get("day", 1)):
 		return false
-	var used: Variant = saved.get("used_choices", []) if int(saved["version"]) == 2 else []
-	if not (used is Array) or used.size() > 3 or (int(saved["version"]) == 2 and not saved.has("used_choices")):
+	var used: Variant = saved.get("used_choices", []) if int(saved["version"]) >= 2 else []
+	if not (used is Array) or used.size() > 3 or (int(saved["version"]) >= 2 and not saved.has("used_choices")):
 		return false
 	var restored_used: Array[String] = []
 	var options: Array = config.get("screens", {}).get(PHASE_KEYS[saved_phase], {}).get("choices", [])
@@ -227,6 +241,10 @@ func restore(saved: Dictionary) -> bool:
 		if not found:
 			return false
 		restored_used.append(id)
+	var restored_details = Details.new()
+	if int(saved["version"]) >= 3:
+		if not (saved.get("details") is Dictionary) or not restored_details.restore(saved["details"], PHASE_KEYS[saved_phase], saved_day):
+			return false
 	phase = saved_phase
 	day = saved_day
 	money = int(saved["money"])
@@ -236,6 +254,7 @@ func restore(saved: Dictionary) -> bool:
 	last_shift = _copy_summary(summary)
 	_active_shift = null
 	_used_choices = restored_used
+	details = restored_details
 	return true
 
 

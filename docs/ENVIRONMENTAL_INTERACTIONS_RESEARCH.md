@@ -1,6 +1,6 @@
 # Observation, routine and small scene interactions
 
-Research brief, 21 December 2026. Sean named **Disco Elysium** and **The Excavation of Hob's Barrow** as thematic influences and suggested clickable things that sometimes animate and sometimes affect a location. A dedicated research agent examined developer material; the coordinator checked the sources and adapted the findings to Third Shift. This document proposes future content. No interactions below are implemented by this research task.
+Research brief, 21 December 2026. Sean named **Disco Elysium** and **The Excavation of Hob's Barrow** as thematic influences and suggested clickable things that sometimes animate and sometimes affect a location. A dedicated research agent examined developer material; the coordinator checked the sources and adapted the findings to Third Shift. This document records the initial research and proposals. The later [interest-director selection and coordinator implementation](INTERACTION_DIRECTION.md) now deliver eight details; other suggestions here remain proposals.
 
 The useful direction is a small, familiar world with objects worth noticing: private thoughts, worn habits, a response from somebody nearby, and changes between repeated visits. The assembly job and daily routine stay central.
 
@@ -64,7 +64,7 @@ The house can change gently across repeated days: a new message, a rearranged pa
 
 Keep preparation and rest choices clear. Coffee, cigarettes, food and sleep retain their explicit model-owned effects. An ashtray, appliance or mug animation must not silently repeat those effects. The first implementation should reuse the existing screens, readable interaction labels and shared pause/reduced-motion behavior.
 
-## First prototype recommendation
+## Initial prototype recommendation (superseded by the director selection)
 
 Start the interaction layer with **the home refrigerator and pay-envelope/bills**, alongside **the diner radio, pre-shift noticeboard and White Horse chair**. The home pair gives the opening screen a small physical response and a personal observation; the other objects cover room state, a coworker question and a familiar place changing between visits. Use captions, simple prop states and existing portrait reactions first. A jukebox with a new music system can follow later if the smaller pass works.
 

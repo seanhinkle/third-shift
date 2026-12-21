@@ -10,6 +10,8 @@ The daily loop connects the original M1 assembly station to a repeatable day: ev
 
 Engine pinned for this implementation: **Godot 4.8 stable** (standard GDScript build; tested on 4.8.stable.official.6b1d9928d).
 
+The first optional room-detail pass adds eight clickable props across the house, diner, bedroom, White Horse and Super-K. Open a fridge, spread papers, steady a stool, ring a bell, change one light strand, build a coaster tower, turn a bottle label and open/close curtains. Some actions earn a later-day reaction. These are authored prototype interactions; see the [selection and implementation record](docs/INTERACTION_DIRECTION.md).
+
 ## The game
 
 Wake in the evening, make choices about food, coffee and cigarettes, visit a 24/7 diner, work an overnight assembly shift, choose a morning stop, and sleep during the day.
@@ -29,6 +31,7 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 - [Art direction](docs/ART_DIRECTION.md): Flint references, the confirmed era, palette, and five approved concept studies.
 - [Diner and party-store references](docs/LOCATION_REFERENCES.md): period evidence, photo dates, two draft concepts, and proposed next art tasks.
 - [Flint worker-life research](docs/FLINT_WORKER_LIFE_RESEARCH.md): Rivethead, period worker/labor sources, access notes, and clearly labeled ideas for future content.
+- [Full 72-idea catalogue](docs/INTERACTION_IDEAS.md) and [interest-director selection](docs/INTERACTION_DIRECTION.md): implemented first eight, later candidates and cuts/merges.
 - [Environmental interaction research](docs/ENVIRONMENTAL_INTERACTIONS_RESEARCH.md): Disco Elysium/Hob's Barrow influences and original proposals for small clickable details across the daily locations.
 - [Balance notes](docs/BALANCE_NOTES.md): proposed economy, timing and tuning.
 - [Assembly playtest plan](docs/PLAYTEST_PLAN.md): M1 repeatable cases and checks.
@@ -69,9 +72,13 @@ godot --path .
 
 Choose a numbered option with the mouse or number keys (1–3). Preparations and meals have visible focus, health and money effects; you can always take a free route. At the plant, click Clock In or press Enter. Choose Continue to Morning when the shift result is shown to collect the earnings and move on. Morning choices lead home or into White Horse/Super-K. Talk, buy something or leave without buying; the visit then leads to the bedroom. Sleep starts the next evening.
 
-The game saves progress at safe daily checkpoints. Reopening at the plant replays the shift from its pre-work state, rather than saving unfinished bolts or giving earnings twice. After acknowledging shift results, it resumes from the paid morning. Venue checkpoints also remember a used conversation, so reloading cannot repeat it. Original version 1 saves still load; new checkpoints use version 2 with appended venue phase IDs. The New Game action requires confirmation. All daily content and tuning live in `data/daily.json` (currently at most three options per location); assembly balance still lives in `data/balance.json`.
+The game saves progress at safe daily checkpoints. Reopening at the plant replays the shift from its pre-work state, rather than saving unfinished bolts or giving earnings twice. After acknowledging shift results, it resumes from the paid morning. Venue checkpoints also remember a used conversation, so reloading cannot repeat it. Original version 1 saves still load; new checkpoints use version 3 with bounded prop state and the existing venue phase IDs. Versions 1 and 2 still migrate without changing campaign values. The New Game action requires confirmation. All daily content and tuning live in `data/daily.json` (currently at most three options per location); assembly balance still lives in `data/balance.json`.
 
 For standalone M1 practice without changing daily progress, open `scenes/station.tscn` in the Godot editor and press **F6**, or run `godot --path . --scene res://scenes/station.tscn`.
+
+### Look around the rooms
+
+Hover and click an object, or click **Look around / I** for the same actions in a keyboard list. Use 1–3 or Tab/arrows and Enter in that list. The response panel leaves the room visible; Enter repeats its visible action and Esc leaves it. You can leave the coaster stack before adding another. S toggles quiet prop sounds while a detail panel is open; M retains reduced motion. Details are free and do not alter stats or earnings. The list/modal owns its keys while open; normal preparation/purchase/sleep choices return when it closes. Assembly keeps its own controls.
 
 ### Assembly controls
 
@@ -97,10 +104,11 @@ godot --headless --path . --script res://tests/test_daily_loop.gd
 godot --headless --path . --script res://tests/test_character_animation.gd
 godot --headless --path . --script res://tests/test_morning_visits.gd
 godot --headless --path . --script res://tests/test_playtest_bridge.gd
+godot --headless --path . --script res://tests/test_scene_details.gd
 godot --headless --path . --quit-after 10
 ```
 
-Verification on Godot 4.8.stable.official.6b1d9928d: **1,047 checks, zero failures** across 192 shift-model, 26 station-input, 498 daily-model, 46 daily-scene, 62 character-animation, 209 morning-visit and 14 private-playtest bridge checks. Editor import/startup and native visual review support the result. The suites include real model-owned shift settlement, original v1 save migration, new venue reloads, free exits, purchase safety and four-day dialogue behavior. Browser tests exercise the full day and both venue routes separately. These checks do not establish human enjoyment or final balance; see the [daily playtest plan](docs/DAILY_PLAYTEST.md).
+Verification on Godot 4.8.stable.official.6b1d9928d: **1,145 checks, zero failures** across 192 shift-model, 26 station-input, 498 daily-model, 46 daily-scene, 62 character-animation, 209 morning-visit 14 private-playtest bridge and 98 scene-detail checks. Editor import/startup and native visual review support the result. The suites include real model-owned shift settlement, original v1 save migration, new venue reloads, free exits, purchase safety and four-day dialogue behavior. Browser tests exercise the full day and both venue routes separately. These checks do not establish human enjoyment or final balance; see the [daily playtest plan](docs/DAILY_PLAYTEST.md).
 
 ### Character animation preview
 
