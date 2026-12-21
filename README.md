@@ -29,6 +29,7 @@ Money, upgrades, promotions, relationships, accidents, and branching endings dev
 - [Art direction](docs/ART_DIRECTION.md): Flint references, the confirmed era, palette, and five approved concept studies.
 - [Diner and party-store references](docs/LOCATION_REFERENCES.md): period evidence, photo dates, two draft concepts, and proposed next art tasks.
 - [Flint worker-life research](docs/FLINT_WORKER_LIFE_RESEARCH.md): Rivethead, period worker/labor sources, access notes, and clearly labeled ideas for future content.
+- [Environmental interaction research](docs/ENVIRONMENTAL_INTERACTIONS_RESEARCH.md): Disco Elysium/Hob's Barrow influences and original proposals for small clickable details across the daily locations.
 - [Balance notes](docs/BALANCE_NOTES.md): proposed economy, timing and tuning.
 - [Assembly playtest plan](docs/PLAYTEST_PLAN.md): M1 repeatable cases and checks.
 - [Daily-loop playtest plan](docs/DAILY_PLAYTEST.md): M2 choices, save checkpoints and complete-cycle testing.
