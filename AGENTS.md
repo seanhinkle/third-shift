@@ -54,3 +54,12 @@ Report new assumptions and known limitations. Leave unrelated user work intact.
 ## Project layout
 
 As implemented, use project.godot at the repository root, with scenes/, scripts/, data/, assets/, and focused tests/ when needed. Planning lives in the root documents and docs/. Ignore generated Godot caches; commit source assets and required UID files.
+
+## Graphify navigation
+
+Sean requested Graphify; the project-scoped Codex skill is in `.codex/skills/graphify/`. Read [docs/GRAPHIFY.md](docs/GRAPHIFY.md) for the pinned optional install, query/update commands and coverage.
+
+- Use the committed `graphify-out/` map to navigate supported Python tooling and project documents when helpful. Verify its revision and scope before relying on an answer. Normal `rg` and source reads remain available.
+- Graphify 0.9.132 does not parse GDScript, Godot scenes or resources. For gameplay work, inspect those files directly; no graph result or missing node replaces Godot source review or tests. Pass this limitation to any agent using the map.
+- Keep semantic document relationships distinct from AST evidence. Refresh supported ASTs with `graphify update .`; reread changed documents through the skill for semantic updates. Never describe an AST-only update as a full documentation refresh.
+- Keep analysis artifacts outside runtime resources, with relative source paths and explicit corpus/provenance. Do not enable provider uploads, watchers or hooks merely to query the map.
